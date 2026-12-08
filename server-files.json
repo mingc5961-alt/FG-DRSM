@@ -3039,6 +3039,11 @@
     "sha256": "2168cea155447a7e850b472b00c87eca57e78c831feb269b684d8eccfb8f74aa",
     "source": "git"
   },
+  "work/credit-src/src/signals.py": {
+    "size": 11139,
+    "sha256": "bfd39488feff83ea1ccbac4ac602aaff6950befa91b106e6d723bc89a3031582",
+    "source": "git"
+  },
   "work/five-mpc/editions/routeclock-stages-20261123/files.csv": {
     "size": 12516882,
     "sha256": "58436a8269413fdf670026b828c7ff83922356869a07bdeb1685cf0be14263a3",

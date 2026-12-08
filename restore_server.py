@@ -23,10 +23,16 @@ def fetch(cache, tag, part):
     name=part['name']
     dst=cache/name
     if matches(dst,part):return dst
-    tmp=dst.with_suffix('.partial')
-    req=urllib.request.Request(ORIGIN+tag+'/'+name,headers={'User-Agent':'FG-DRSM-server-restore'})
-    with urllib.request.urlopen(req,timeout=120) as source,tmp.open('wb') as target:
-        shutil.copyfileobj(source,target,length=1024*1024)
+    tmp=dst.with_name(dst.name+'.partial')
+    url=ORIGIN+tag+'/'+name
+    curl=shutil.which('curl')
+    if curl:
+        subprocess.run([curl,'--fail','--silent','--show-error','--location','--retry','3',
+                        '--connect-timeout','20','--output',str(tmp),url],check=True)
+    else:
+        req=urllib.request.Request(url,headers={'User-Agent':'FG-DRSM-server-restore'})
+        with urllib.request.urlopen(req,timeout=120) as source,tmp.open('wb') as target:
+            shutil.copyfileobj(source,target,length=1024*1024)
     if not matches(tmp,part):raise RuntimeError(f'Part checksum mismatch: {name}')
     tmp.replace(dst)
     return dst

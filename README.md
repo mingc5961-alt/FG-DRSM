@@ -1,15 +1,15 @@
 # FG-DRSM · WCL v6 服务器交接包
 
-模型为 `KF-PS-Centered`，使用未平滑的旧 IMM 中心、在线 CV-KF 动态误差底座、平坦时距剖面和双源路线记忆。仓库保留工作区的原始相对路径。代码、计划与轻量表格可直接浏览；大型数组、轨迹和逐笔回执通过同版本 GitHub Release 分片分发。
+模型为 `KF-PS-Centered`，使用未平滑的旧 IMM 中心、在线 CV-KF 动态误差底座、平坦时距剖面和双源路线记忆。仓库保留工作区的原始相对路径。代码、计划与轻量表格可直接浏览；大型数组、轨迹和逐笔回执通过 [GitHub 数据 Release](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-v6-server-20261208) 分片分发。
 
 ## Linux 服务器还原
 
-使用 Python 3.11 或更高版本。还原脚本只依赖 Python 标准库，按分片和原文件逐级核对 SHA-256。请预留约 8 GB 磁盘空间。
+使用 Python 3.11 或更高版本。还原脚本使用 Python 标准库，系统安装 curl 时优先用它下载，按分片和原文件逐级核对 SHA-256。请预留约 8 GB 磁盘空间。
 
 ```bash
 git clone https://github.com/mingc5961-alt/FG-DRSM.git
 cd FG-DRSM
-git checkout wcl-v6-server-20261208
+git checkout wcl-v6-server-20261208-r1
 python3 -B restore_server.py
 export AMOVFLY_LOCAL_DIR="$PWD/datasets/multilap_audit"
 ```
