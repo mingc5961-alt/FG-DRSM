@@ -1,0 +1,19 @@
+{
+  "version": "WCL-v6-20261208",
+  "parent_seeds": 48,
+  "worlds": 96,
+  "world_budget_shards": 192,
+  "policy_worlds": 4704,
+  "closed_loop_receipts": 3833952,
+  "edf_selections_verified": 3833952,
+  "default_433_unclassified_zero": 0,
+  "fixed_prefix_count": 13824,
+  "amov_candidates": 270,
+  "amov_eligible": 181,
+  "idf_dates": 8,
+  "idf_logs": 18,
+  "latency_observations": 15282,
+  "bootstrap_unit": "parent seed / acquisition day",
+  "bootstrap_repetitions": 4000,
+  "bootstrap_seed": 12072026
+}

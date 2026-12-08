@@ -1,0 +1,3854 @@
+{
+  "UavY_P0A30S2_2": {
+    "flight_id": "UavY_P0A30S2_2",
+    "route": "FAFS",
+    "session": "2024/11/22 13:29",
+    "uav": "Y",
+    "first_t": 36.019999980926514,
+    "ground_z": 0.415546834469,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "27b0eb13d87146841992368f420f65af6cf5815aeb1b38a0974e97a23bb95087"
+  },
+  "UavY_P0A30S4_2": {
+    "flight_id": "UavY_P0A30S4_2",
+    "route": "FAFS",
+    "session": "2024/11/22 13:54",
+    "uav": "Y",
+    "first_t": 44.19000005722046,
+    "ground_z": 1.1366263628,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "8ef6cb1c387b334f6f69040c00669015aba4db5a1fe1b7fb9ef57e1856af4faf"
+  },
+  "UavY_P0A30S6_2": {
+    "flight_id": "UavY_P0A30S6_2",
+    "route": "FAFS",
+    "session": "2024/11/22 14:20",
+    "uav": "Y",
+    "first_t": 15.59000015258789,
+    "ground_z": 1.06016218662,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "7fdfe28be52429dfe3a271f9e2153cb3914319bd4a351b9e1c1f4c07b4f1b118"
+  },
+  "UavY_P0A30S8_2": {
+    "flight_id": "UavY_P0A30S8_2",
+    "route": "FAFS",
+    "session": "2024/11/22 14:39",
+    "uav": "Y",
+    "first_t": 145.67999982833862,
+    "ground_z": 0.3373708426955,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "f4c76bacc3e367abd10d8f0aa586b6589c246a768c79d2f5b87f06938fba9a00"
+  },
+  "UavY_P0A10S2_1": {
+    "flight_id": "UavY_P0A10S2_1",
+    "route": "FAFS",
+    "session": "2024/11/21 13:09",
+    "uav": "Y",
+    "first_t": 211.79999995231628,
+    "ground_z": 0.684180468321,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "9e39535a96e2debe23763380b848b7aae9f090522256fd31ed8aebdf4c8cb86b"
+  },
+  "UavY_P0A10S4_1": {
+    "flight_id": "UavY_P0A10S4_1",
+    "route": "FAFS",
+    "session": "2024/11/21 13:33",
+    "uav": "Y",
+    "first_t": 29.610000133514404,
+    "ground_z": 0.446407049894,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "d0add81442815a7ad1ee4156c4dd7c54a4242435b9f725b1858a0f3fd8128f73"
+  },
+  "UavY_P0A10S6_1": {
+    "flight_id": "UavY_P0A10S6_1",
+    "route": "FAFS",
+    "session": "2024/11/21 13:50",
+    "uav": "Y",
+    "first_t": 25.609999895095825,
+    "ground_z": 0.434552669525,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "5390ee892e933c703c7f6c7cde9acb4e2aabf2038ab41787dbd00020f4c32682"
+  },
+  "UavY_P0A10S8_1": {
+    "flight_id": "UavY_P0A10S8_1",
+    "route": "FAFS",
+    "session": "2024/11/21 14:11",
+    "uav": "Y",
+    "first_t": 17.58999991416931,
+    "ground_z": 1.9339748621,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "737273ef887d1c4706e2a4d86926d3e80de4e367532a5871258c0b7c8efdf74b"
+  },
+  "UavY_P0A20S2_1": {
+    "flight_id": "UavY_P0A20S2_1",
+    "route": "FAFS",
+    "session": "2024/11/9 14:37",
+    "uav": "Y",
+    "first_t": 48.59000015258789,
+    "ground_z": 1.22713923454,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "9ca77be6b9581753e892fcabd41a3de5bb29069419c88aea838fd8f89c378c7b"
+  },
+  "UavY_P0A20S2_2": {
+    "flight_id": "UavY_P0A20S2_2",
+    "route": "FAFS",
+    "session": "2024/11/9 14:53",
+    "uav": "Y",
+    "first_t": 18.59999990463257,
+    "ground_z": 0.49876460433,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "d71a83db873375140d08f21a5b20a56228e53ef5ba771be6699a5bc3fa59e1cb"
+  },
+  "UavY_P0A20S2_3": {
+    "flight_id": "UavY_P0A20S2_3",
+    "route": "FAFS",
+    "session": "2024/11/9 15:08",
+    "uav": "Y",
+    "first_t": 14.799999952316284,
+    "ground_z": -0.841281712055,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "90899bb224623d269773c00e39255ec286a6c1c10996d058fb08b2f3fa6a41d8"
+  },
+  "UavY_P0A20S2_4": {
+    "flight_id": "UavY_P0A20S2_4",
+    "route": "FAFS",
+    "session": "2024/11/21 14:42",
+    "uav": "Y",
+    "first_t": 32.60000014305115,
+    "ground_z": 0.611795127392,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "fe75faef99119831437cc60b42a12d413084c64615beed48021f42c7eebf3fb9"
+  },
+  "UavY_P0A20S4_2": {
+    "flight_id": "UavY_P0A20S4_2",
+    "route": "FAFS",
+    "session": "2024/11/9 15:48",
+    "uav": "Y",
+    "first_t": 46.609999895095825,
+    "ground_z": 0.204881429672,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "fc39587aec2b946d4baec06dcf871b8ade49b4b0a32ee244b00f91820284695b"
+  },
+  "UavY_P0A20S4_3": {
+    "flight_id": "UavY_P0A20S4_3",
+    "route": "FAFS",
+    "session": "2024/11/9 16:00",
+    "uav": "Y",
+    "first_t": 34.78999996185303,
+    "ground_z": -0.8743586540225,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "7660eed3c4fa70f282f5cf2b1c2bb616b086bd592ea3be5488732031ca7c67e7"
+  },
+  "UavY_P0A20S4_4": {
+    "flight_id": "UavY_P0A20S4_4",
+    "route": "FAFS",
+    "session": "2024/11/21 15:01",
+    "uav": "Y",
+    "first_t": 24.41000008583069,
+    "ground_z": 0.199159756303,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "b95ebddb2fe0c9d33580f18ee3f02f0f1f2a391cd76fab4eff6db0a4c3ae24b8"
+  },
+  "UavY_P0A20S6_1": {
+    "flight_id": "UavY_P0A20S6_1",
+    "route": "FAFS",
+    "session": "2024/11/9 16:15",
+    "uav": "Y",
+    "first_t": 17.789999961853027,
+    "ground_z": 0.1424261927605,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "f4305f02f08e0ec27cc7bff4a87ebab417e2170359e830c75747943488722ff1"
+  },
+  "UavY_P0A20S6_2": {
+    "flight_id": "UavY_P0A20S6_2",
+    "route": "FAFS",
+    "session": "2024/11/9 16:40",
+    "uav": "Y",
+    "first_t": 69.88000011444092,
+    "ground_z": 0.0352711901069,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "9e35f178d7241bcd8471918590d80302ad2a32a0d9873efab627de664bbdc74e"
+  },
+  "UavY_P0A20S6_3": {
+    "flight_id": "UavY_P0A20S6_3",
+    "route": "FAFS",
+    "session": "2024/11/9 16:55",
+    "uav": "Y",
+    "first_t": 20.799999952316284,
+    "ground_z": -0.283395260572,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "3dcbe4218dea329d7814024dc979d323d035c7487a19a862658bd1e9546fe53e"
+  },
+  "UavY_P0A20S6_4": {
+    "flight_id": "UavY_P0A20S6_4",
+    "route": "FAFS",
+    "session": "2024/11/21 15:16",
+    "uav": "Y",
+    "first_t": 18.610000133514404,
+    "ground_z": 1.97134482861,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "0cc710ba6a99447cb29e5142279c77c407b1dcba21685398925404c13036284a"
+  },
+  "UavY_P0A20S8_1": {
+    "flight_id": "UavY_P0A20S8_1",
+    "route": "FAFS",
+    "session": "2024/11/9 17:14",
+    "uav": "Y",
+    "first_t": 206.25,
+    "ground_z": -2.43916082382,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "c3fc6bb08f7bd307af682d51ec3a4802e8bc18c957e8399a95a9dacbeedf6315"
+  },
+  "UavY_P0A20S8_3": {
+    "flight_id": "UavY_P0A20S8_3",
+    "route": "FAFS",
+    "session": "2024/11/9 17:47",
+    "uav": "Y",
+    "first_t": 129.8199999332428,
+    "ground_z": -0.504120409489,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "e7305060104480dbfc7d906d7deae76cb42e28a56e8d66b9a1eba9a6266c4dd2"
+  },
+  "UavY_P0A20S8_4": {
+    "flight_id": "UavY_P0A20S8_4",
+    "route": "FAFS",
+    "session": "2024/11/21 15:32",
+    "uav": "Y",
+    "first_t": 19.59999990463257,
+    "ground_z": 0.473778665066,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "0a1ac166df97e59c3f6172b7218bbae293a4f0968206be34b2575c43cfc4c2cf"
+  },
+  "UavY_P0A30S4_1": {
+    "flight_id": "UavY_P0A30S4_1",
+    "route": "FAFS",
+    "session": "2024/11/20 17:45",
+    "uav": "Y",
+    "first_t": 15.22000002861023,
+    "ground_z": -0.0628938749433,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "bae309b3da09c82d70963442a6486900d6f390d7f8062df7983d71194a331c73"
+  },
+  "UavY_P0A30S6_1": {
+    "flight_id": "UavY_P0A30S6_1",
+    "route": "FAFS",
+    "session": "2024/11/20 17:28",
+    "uav": "Y",
+    "first_t": 15.809999942779541,
+    "ground_z": -0.0264396183193,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "9e2f72f9c89efafde3e61f89e4a243754d397e2005d6f7c0c06c4704bf6ee80a"
+  },
+  "UavY_P0A30S8_1": {
+    "flight_id": "UavY_P0A30S8_1",
+    "route": "FAFS",
+    "session": "2024/11/20 17:12",
+    "uav": "Y",
+    "first_t": 27.59999990463257,
+    "ground_z": 0.0693737119436,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "cf90ef745ea15f5c5ecbaf478a79fe2aed44de32ef21954cda3d14d3666d6546"
+  },
+  "UavY_P0A40S2_1": {
+    "flight_id": "UavY_P0A40S2_1",
+    "route": "FAFS",
+    "session": "2024/11/20 16:00",
+    "uav": "Y",
+    "first_t": 29.789999961853027,
+    "ground_z": 0.0993730053306,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "3ad2ad89afce2f3863f6cdee3bb2828d5eb655497fcfb7ac7edcb600283b3218"
+  },
+  "UavY_P0A40S8_1": {
+    "flight_id": "UavY_P0A40S8_1",
+    "route": "FAFS",
+    "session": "2024/11/20 16:52",
+    "uav": "Y",
+    "first_t": 26.820000171661377,
+    "ground_z": -0.00576174957678,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "b03e9a14c425f17d069896dda368ddb4de48e53fa72828deb9a3bd5b595ea5fd"
+  },
+  "UavR_P0Random_1": {
+    "flight_id": "UavR_P0Random_1",
+    "route": "Manal Random",
+    "session": "2024/11/20 14:40",
+    "uav": "R",
+    "first_t": 114.0,
+    "ground_z": 1.96283626556,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "f536950a06b428131e41bb3cc8bf088f440836b8ff7db4aecb796f8dd2decfd8"
+  },
+  "UavR_P0Random_4": {
+    "flight_id": "UavR_P0Random_4",
+    "route": "Manal Random",
+    "session": "2024/11/22 10:46",
+    "uav": "R",
+    "first_t": 35.39999985694885,
+    "ground_z": 0.73419034481,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "cb147ed21f7d19950cd571f65f4226b8cd6a478a0f101f73b82d926073af5c2e"
+  },
+  "UavR_P200Random_1": {
+    "flight_id": "UavR_P200Random_1",
+    "route": "Manal Random",
+    "session": "2024/11/20 14:15",
+    "uav": "R",
+    "first_t": 161.78999996185303,
+    "ground_z": 0.713758587837,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "73375302e316c583ac91023925dab61370a52f2be80970058e3b73e3a8b3057f"
+  },
+  "UavR_P400Random_1": {
+    "flight_id": "UavR_P400Random_1",
+    "route": "Manal Random",
+    "session": "2024/11/20 13:48",
+    "uav": "R",
+    "first_t": 225.00999999046326,
+    "ground_z": 1.49341773987,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "74fbd7fde305c1192e839d5f8884b5f90d7aa4828cc7a3671eed8ceb4e9de838"
+  },
+  "UavR_P0Random_3": {
+    "flight_id": "UavR_P0Random_3",
+    "route": "Manal Random",
+    "session": "2024/11/21 12:55",
+    "uav": "R",
+    "first_t": 23.199999809265137,
+    "ground_z": 1.6939047575,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "43d92a09509ff572f7ebd97767fcd6b2e42db117bfa1ecc82798b38613891943"
+  },
+  "UavR_P200Random_3": {
+    "flight_id": "UavR_P200Random_3",
+    "route": "Manal Random",
+    "session": "2024/11/21 12:22",
+    "uav": "R",
+    "first_t": 43.41000008583069,
+    "ground_z": 0.722631812096,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "4de2adab68412579e473b992b6e66616ccd979d10eba0e0912e8287b0b7f7300"
+  },
+  "UavR_P200Random_4": {
+    "flight_id": "UavR_P200Random_4",
+    "route": "Manal Random",
+    "session": "2024/11/22 11:58",
+    "uav": "R",
+    "first_t": 26.609999895095825,
+    "ground_z": 0.818448662758,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "00eb860ec23ed2cd666e180792951266c7dbb236ae11f81b9a401525e5a50690"
+  },
+  "UavR_P400Random_3": {
+    "flight_id": "UavR_P400Random_3",
+    "route": "Manal Random",
+    "session": "2024/11/21 11:59",
+    "uav": "R",
+    "first_t": 42.209999799728394,
+    "ground_z": 0.395384132862,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "11a9d75d7c1b83b16f1565051f0e2e27c951ef2176992830e4c7bedb4f0b06b5"
+  },
+  "UavR_P400Random_4": {
+    "flight_id": "UavR_P400Random_4",
+    "route": "Manal Random",
+    "session": "2024/11/22 12:38",
+    "uav": "R",
+    "first_t": 72.98000001907349,
+    "ground_z": 1.12212336063,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "0dc87e9abea586352de54d2db3714006fa8ef0aa935bd296aba08f9c8f1fa88d"
+  },
+  "UavY_P0Random_2": {
+    "flight_id": "UavY_P0Random_2",
+    "route": "Manal Random",
+    "session": "2024/11/29 15:58",
+    "uav": "Y",
+    "first_t": 365.02999997138977,
+    "ground_z": 2.6680970192,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "40ec0fecb57bc832e25d7faaff40ca7673325f6987610a86a1628bbb72864a2f"
+  },
+  "UavY_P0Random_3": {
+    "flight_id": "UavY_P0Random_3",
+    "route": "Manal Random",
+    "session": "2024/11/30 14:50",
+    "uav": "Y",
+    "first_t": 50.799999952316284,
+    "ground_z": 0.0776227712631,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "51791cc09ccc30acbc19497e20420447e2255139b31639c4264ff805d819a92d"
+  },
+  "UavR_P0VarAVarS4_3": {
+    "flight_id": "UavR_P0VarAVarS4_3",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 17:18",
+    "uav": "R",
+    "first_t": 127.38000011444092,
+    "ground_z": -0.09138941392305,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "1c7d22aafa11eb18c83087783d6315efd6c0509ab9171a369c47f3f04fd4e80d"
+  },
+  "UavR_P0VarAVarS4_5": {
+    "flight_id": "UavR_P0VarAVarS4_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/29 13:53",
+    "uav": "R",
+    "first_t": 20.799999952316284,
+    "ground_z": -0.334980368614,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "e953c12e46efe50ae6f082159907ea2d4d609cae9db6f0e48866d243306bba28"
+  },
+  "UavR_P0VarAVarS8_1": {
+    "flight_id": "UavR_P0VarAVarS8_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/20 13:09",
+    "uav": "R",
+    "first_t": 90.23000001907349,
+    "ground_z": 1.45384609699,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "741be77bc706113f38a8fd217d3d7d87631aca69e253516d1e3d1e271c3f9f17"
+  },
+  "UavR_P0VarAVarS8_3": {
+    "flight_id": "UavR_P0VarAVarS8_3",
+    "route": "VAVS_R1",
+    "session": "2024/11/21 10:44",
+    "uav": "R",
+    "first_t": 89.78999996185303,
+    "ground_z": 0.668368399143,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "30a1948a7e43945a45c4ce6ab505afae105492d4c53b274501e7014552ad75a4"
+  },
+  "UavR_P0VarAVarS8_4": {
+    "flight_id": "UavR_P0VarAVarS8_4",
+    "route": "VAVS_R1",
+    "session": "2024/11/22 10:09",
+    "uav": "R",
+    "first_t": 26.600000143051147,
+    "ground_z": 0.434455156326,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "602bc1628bd9b1cef8f7651a8c83ba8fff0a39f863b4d5bd900759037d2c9dd8"
+  },
+  "UavR_P0VarAVarS8_6": {
+    "flight_id": "UavR_P0VarAVarS8_6",
+    "route": "VAVS_R2",
+    "session": "2024/11/29 13:39",
+    "uav": "R",
+    "first_t": 18.230000019073486,
+    "ground_z": 1.44335639477,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "2c20537145e1d99a4f7cf48af0e8e82801f195ba1696103d2a2312fcae76e3ff"
+  },
+  "UavR_P0VarAVarS8_7": {
+    "flight_id": "UavR_P0VarAVarS8_7",
+    "route": "VAVS_R2",
+    "session": "2024/12/2 17:33",
+    "uav": "R",
+    "first_t": 19.58999991416931,
+    "ground_z": -0.1624325960875,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "156c46b9e35bda32eb652de1febb12aa8521666f34cd7f9c02d6ebe55716d9fa"
+  },
+  "UavR_P200VarAVarS4_1": {
+    "flight_id": "UavR_P200VarAVarS4_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/29 17:24",
+    "uav": "R",
+    "first_t": 166.25999999046326,
+    "ground_z": -0.0801845863461,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "8edbdde5258750d37d3b67057abbb27e2d79addc7cd9cfd83ca64d2f451afe03"
+  },
+  "UavR_P200VarAVarS4_2": {
+    "flight_id": "UavR_P200VarAVarS4_2",
+    "route": "VAVS_R1",
+    "session": "2024/11/29 17:36",
+    "uav": "R",
+    "first_t": 23.019999980926514,
+    "ground_z": 0.0602897629142,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "697d614ec3c6ab0e2cda8354314d18ec0ce6529c9ec7f35a7fab4f06ffbf118e"
+  },
+  "UavR_P200VarAVarS4_3": {
+    "flight_id": "UavR_P200VarAVarS4_3",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 16:58",
+    "uav": "R",
+    "first_t": 28.390000104904175,
+    "ground_z": -0.01061563286932,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "233374e3d7a627eb0cd2967cf063019dec16573f574f812766f3789f653926e2"
+  },
+  "UavR_P200VarAVarS4_5": {
+    "flight_id": "UavR_P200VarAVarS4_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/29 15:44",
+    "uav": "R",
+    "first_t": 31.019999980926514,
+    "ground_z": -2.17373418808,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "94d91ec0f62b7f2d7146319f61289a3878f89a4b3fcb4423e4c1280d66418fdc"
+  },
+  "UavR_P200VarAVarS8_3": {
+    "flight_id": "UavR_P200VarAVarS8_3",
+    "route": "VAVS_R1",
+    "session": "2024/11/21 11:24",
+    "uav": "R",
+    "first_t": 35.21000003814697,
+    "ground_z": 2.17912054062,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "da10056e47783825f5b09968b01801a79017bc976b82bb9243a27a5da36cb95c"
+  },
+  "UavR_P200VarAVarS8_4": {
+    "flight_id": "UavR_P200VarAVarS8_4",
+    "route": "VAVS_R1",
+    "session": "2024/11/22 11:38",
+    "uav": "R",
+    "first_t": 18.819999933242798,
+    "ground_z": -0.668053686619,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "ba2fcef7e85a2c122b79eaf2d2c2eb06e03a5df3ccb7061c24df3a560d4dd406"
+  },
+  "UavR_P200VarAVarS8_6": {
+    "flight_id": "UavR_P200VarAVarS8_6",
+    "route": "VAVS_R2",
+    "session": "2024/11/29 15:57",
+    "uav": "R",
+    "first_t": 213.22000002861023,
+    "ground_z": -0.484017908573,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "a2d987faf63743beec2876b4ef643c1a07a607ca1a98781c56bc37ff91012d70"
+  },
+  "UavR_P200VarAVarS8_7": {
+    "flight_id": "UavR_P200VarAVarS8_7",
+    "route": "VAVS_R2",
+    "session": "2024/12/2 16:45",
+    "uav": "R",
+    "first_t": 178.67000007629395,
+    "ground_z": 0.566412091255,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "729b0f05eba125625b37b02a3e46bacd48e5627407cf26684f3abaf50e37bd3f"
+  },
+  "UavR_P400VarAVarS4_1": {
+    "flight_id": "UavR_P400VarAVarS4_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/29 16:45",
+    "uav": "R",
+    "first_t": 179.89999985694885,
+    "ground_z": 0.581700623035,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "6eedb2f5e171da9ba27f5e700d3e210995f680c92a07b84cccbfbfd6277eabfa"
+  },
+  "UavR_P400VarAVarS4_2": {
+    "flight_id": "UavR_P400VarAVarS4_2",
+    "route": "VAVS_R1",
+    "session": "2024/11/29 16:58",
+    "uav": "R",
+    "first_t": 180.6600000858307,
+    "ground_z": 0.614445924759,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "b968bc42e0c9a51a02020c8356293004229979824d0b95f1b81ed727abfe1de3"
+  },
+  "UavR_P400VarAVarS4_5": {
+    "flight_id": "UavR_P400VarAVarS4_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/29 16:30",
+    "uav": "R",
+    "first_t": 20.59999990463257,
+    "ground_z": 0.727286934853,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "e49dfc6929d8b3575fb55cddab3a39ed1cba31301fa1c414250f2094543e5ad1"
+  },
+  "UavR_P400VarAVarS8_1": {
+    "flight_id": "UavR_P400VarAVarS8_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/20 13:32",
+    "uav": "R",
+    "first_t": 28.789999961853027,
+    "ground_z": 1.88264679909,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "83d4b58a92a8d92b97bf12a5ee86cf368d43edd12b22b785e7da051b7ef5070e"
+  },
+  "UavR_P400VarAVarS8_3": {
+    "flight_id": "UavR_P400VarAVarS8_3",
+    "route": "VAVS_R1",
+    "session": "2024/11/21 11:43",
+    "uav": "R",
+    "first_t": 31.58999991416931,
+    "ground_z": 3.12104392052,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "8465bb7ec70f713f27cc43f78255cfc982727cfd560a4071611fe56de3adbdc8"
+  },
+  "UavR_P400VarAVarS8_7": {
+    "flight_id": "UavR_P400VarAVarS8_7",
+    "route": "VAVS_R2",
+    "session": "2024/12/2 17:55",
+    "uav": "R",
+    "first_t": 18.600000143051147,
+    "ground_z": 0.379798620939,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "2dd180df97a83b070b9c264e6300585413a6d9896fa393c69f98a1d5b11eca64"
+  },
+  "UavR_P0VarAS4_1": {
+    "flight_id": "UavR_P0VarAS4_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/30 13:41",
+    "uav": "R",
+    "first_t": 221.20000004768372,
+    "ground_z": 0.494162738323,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "074751fc2ec624e5eab2e5661ee7307c2e3c185f88ad7465e8e0ba78561887fe"
+  },
+  "UavR_P0VarAS4_2": {
+    "flight_id": "UavR_P0VarAS4_2",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 15:03",
+    "uav": "R",
+    "first_t": 76.79999995231628,
+    "ground_z": -0.883138120174,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "816abe588f2562be207034df81817652380e1e841ca9133f3e16913f7c2579f9"
+  },
+  "UavR_P0VarAS4_7": {
+    "flight_id": "UavR_P0VarAS4_7",
+    "route": "VAVS_R2",
+    "session": "2024/12/2 15:27",
+    "uav": "R",
+    "first_t": 39.80999994277954,
+    "ground_z": 0.413116782904,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "50d3af0a5f2a5bfe66f27c1362e8b42a4cc7621f8332d730d9593ca0f7f1dcdf"
+  },
+  "UavR_P0VarAS8_1": {
+    "flight_id": "UavR_P0VarAS8_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/30 13:54",
+    "uav": "R",
+    "first_t": 25.19000005722046,
+    "ground_z": 0.12316891551,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "0c3b7d8c4dcb3485ce1c58176d6dadc2b269c24b9bf7a63e0f89200f19931b82"
+  },
+  "UavR_P0VarAS8_2": {
+    "flight_id": "UavR_P0VarAS8_2",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 15:40",
+    "uav": "R",
+    "first_t": 18.009999990463257,
+    "ground_z": -0.189961418509,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "5a74ba161031005b587da6fe08fc0785c25378f5741fcd443fa91921ccf9a4c3"
+  },
+  "UavR_P0VarAS8_5": {
+    "flight_id": "UavR_P0VarAS8_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 14:35",
+    "uav": "R",
+    "first_t": 36.38000011444092,
+    "ground_z": 0.586288034916,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "bed01afa092047a0335b9535b299b5bd32c2d02849f74362092ff51489d50fbd"
+  },
+  "UavR_P0VarAS8_7": {
+    "flight_id": "UavR_P0VarAS8_7",
+    "route": "VAVS_R2",
+    "session": "2024/12/2 15:15",
+    "uav": "R",
+    "first_t": 24.799999952316284,
+    "ground_z": 0.47440752387,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "110c2ad26b369fff9d2bd03de8f457d45ddd42e50a7c292ef84bb2b70c5741e9"
+  },
+  "UavR_P200VarAS4_1": {
+    "flight_id": "UavR_P200VarAS4_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/30 13:29",
+    "uav": "R",
+    "first_t": 17.380000114440918,
+    "ground_z": 0.16519869864,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "1a4aa16f82fe705a0a55ddf3c7b3149a8da3c0417dc4b2d4c8ad2870c7e86dbf"
+  },
+  "UavR_P200VarAS4_2": {
+    "flight_id": "UavR_P200VarAS4_2",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 16:06",
+    "uav": "R",
+    "first_t": 39.170000076293945,
+    "ground_z": 0.907151281834,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "07df5982d3951369d506f8fc82244b3d47596819bc2bd83515985153792408aa"
+  },
+  "UavR_P200VarAS4_5": {
+    "flight_id": "UavR_P200VarAS4_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 14:50",
+    "uav": "R",
+    "first_t": 13.589999914169312,
+    "ground_z": 0.682441532612,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "c5c9c6f1472c2bbead9990ddd39fc9fae00c0222c370dd09ee5fb22de3a2cdac"
+  },
+  "UavR_P200VarAS8_1": {
+    "flight_id": "UavR_P200VarAS8_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/30 13:17",
+    "uav": "R",
+    "first_t": 33.62000012397766,
+    "ground_z": 1.78451824188,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "1967407323c2a2ce5fcaeaca7b185af13789c06227a216804cd74b50e670477f"
+  },
+  "UavR_P200VarAS8_2": {
+    "flight_id": "UavR_P200VarAS8_2",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 15:54",
+    "uav": "R",
+    "first_t": 83.00999999046326,
+    "ground_z": -0.736007988453,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "4a5ddc528b2ebcd04abd0224511ac521df6c3ce19d1334c3aca95fd4874cc8eb"
+  },
+  "UavR_P200VarAS8_5": {
+    "flight_id": "UavR_P200VarAS8_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 15:04",
+    "uav": "R",
+    "first_t": 24.0,
+    "ground_z": 0.30931250751,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "b949d43dd32c261116c4466cdb5701872e9ff2ef399b7468391ba1d03c0a9b35"
+  },
+  "UavR_P400VarAS4_2": {
+    "flight_id": "UavR_P400VarAS4_2",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 14:49",
+    "uav": "R",
+    "first_t": 14.809999942779541,
+    "ground_z": 0.3074100762605,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "1d205db4c255a8be2f4b607715d0165842afc6d8bb3ee4a520c03213c728c63e"
+  },
+  "UavR_P400VarAS4_5": {
+    "flight_id": "UavR_P400VarAS4_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 15:19",
+    "uav": "R",
+    "first_t": 23.80999994277954,
+    "ground_z": 0.581049740314,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "49979a35d57c2a3584b2219e8654badd1fc058097596c016e3395daa81ccd6e9"
+  },
+  "UavR_P400VarAS4_6": {
+    "flight_id": "UavR_P400VarAS4_6",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 16:22",
+    "uav": "R",
+    "first_t": 92.18999981880188,
+    "ground_z": 1.8914192915,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "06d43b6266bdec1fafc06d3cbf62313f57a9e22b772c86d29980e0fa14e9bb09"
+  },
+  "UavR_P400VarAS4_7": {
+    "flight_id": "UavR_P400VarAS4_7",
+    "route": "VAVS_R2",
+    "session": "2024/12/2 13:39",
+    "uav": "R",
+    "first_t": 174.64000010490417,
+    "ground_z": 0.328236937523,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "826471e54891e58550b81c5b21f428554f4ce53103b03e9884ea6366b6e068ab"
+  },
+  "UavR_P400VarAS8_1": {
+    "flight_id": "UavR_P400VarAS8_1",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 13:54",
+    "uav": "R",
+    "first_t": 16.210000038146973,
+    "ground_z": 0.846631407738,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "a2f8c33831775be4181a343e29d609763a8be8d4be512187751b28603379ced9"
+  },
+  "UavR_P400VarAS8_2": {
+    "flight_id": "UavR_P400VarAS8_2",
+    "route": "VAVS_R1",
+    "session": "2024/12/2 14:32",
+    "uav": "R",
+    "first_t": 274.5199999809265,
+    "ground_z": 0.280776500702,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "1722fa147e4d9fe27f1e7987dc2203d495e4a29592099454ef5de6a31f0e24c2"
+  },
+  "UavR_P400VarAS8_5": {
+    "flight_id": "UavR_P400VarAS8_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 15:45",
+    "uav": "R",
+    "first_t": 64.6100001335144,
+    "ground_z": -0.233995616436,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "ae8e779492d72b374d2225a55b9f8baedc9024100c1d71490f7c3186ab8a4c7d"
+  },
+  "UavR_P400VarAS8_6": {
+    "flight_id": "UavR_P400VarAS8_6",
+    "route": "VAVS_R2",
+    "session": "2024/12/2 14:19",
+    "uav": "R",
+    "first_t": 42.02999997138977,
+    "ground_z": -0.0683155655861,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "994f8a74a252d7e38623afe61fdd3e52dbcd1c44e10525fd2d1922296b29c938"
+  },
+  "UavY_P0VarAS4_1": {
+    "flight_id": "UavY_P0VarAS4_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/30 14:22",
+    "uav": "Y",
+    "first_t": 30.799999952316284,
+    "ground_z": 1.53543353081,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "ea07083e3ec371462d0300ad00f0e608152764a382910e7830f21b43273d1f38"
+  },
+  "UavY_P0VarAS8_1": {
+    "flight_id": "UavY_P0VarAS8_1",
+    "route": "VAVS_R1",
+    "session": "2024/11/22 15:16",
+    "uav": "Y",
+    "first_t": 47.799999952316284,
+    "ground_z": 1.04465901852,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "f6313d0a1b5a56867de6196fd44e82954824501e525e0321cd11b42fa77a9938"
+  },
+  "UavY_P0VarAS8_2": {
+    "flight_id": "UavY_P0VarAS8_2",
+    "route": "VAVS_R1",
+    "session": "2024/11/22 15:30",
+    "uav": "Y",
+    "first_t": 158.35000014305115,
+    "ground_z": 1.62400120497,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "9ea0b21e83ce85c29b2e095fceef2bfea0c5572147d4fd177cea1e7b6c0ca8d2"
+  },
+  "UavY_P0VarAS8_7": {
+    "flight_id": "UavY_P0VarAS8_7",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 14:34",
+    "uav": "Y",
+    "first_t": 66.60000014305115,
+    "ground_z": 0.722463905811,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "2a0dede2d35b4029bc43e929d0eb412446afb7ee30ef28e8a52f1456eab077b8"
+  },
+  "UavY_P200VarAS4_5": {
+    "flight_id": "UavY_P200VarAS4_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 15:02",
+    "uav": "Y",
+    "first_t": 104.42000007629395,
+    "ground_z": 0.687381148338,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "bd7a01a904a714bb0952b8015ff22f50a0ca924f931197248ddf599ec92cfe08"
+  },
+  "UavY_P400VarAS4_5": {
+    "flight_id": "UavY_P400VarAS4_5",
+    "route": "VAVS_R2",
+    "session": "2024/11/30 15:33",
+    "uav": "Y",
+    "first_t": 67.79999995231628,
+    "ground_z": 0.35118477046450003,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "b7af0d91889173557452c8e18562e4e3be86222e6ec0a58fb432ce3b07664e43"
+  },
+  "UavG_P0A10VarS4_1": {
+    "flight_id": "UavG_P0A10VarS4_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 13:04",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A10VarS4_1.csv",
+    "source_sha256": "509ed162dc976d4638a010e875bed89fdf36793f42846c30b19ad16436ae964a",
+    "first_t": 254.79999995231628,
+    "warm_end": 434.7999999523163,
+    "score_end": 614.7999999523163,
+    "truth_end": 624.8199999523163,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 1.3232088089,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.955443956466856,
+    "score_lap_equivalents": 7.1460604799334435
+  },
+  "UavG_P0A10VarS4_2": {
+    "flight_id": "UavG_P0A10VarS4_2",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 13:39",
+    "uav": "G",
+    "first_t": 138.79999995231628,
+    "ground_z": 2.31491661072,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "953585a941d0fa947db7643419afbfd67d5d3d9bf849c5f86a3985def69071e1"
+  },
+  "UavG_P0A10VarS4_3": {
+    "flight_id": "UavG_P0A10VarS4_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 13:56",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A10VarS4_3.csv",
+    "source_sha256": "4ba6a1c9c18394cc513cf9d8f7adadbaea1125c9f6acc63142ce07a23cf45ce1",
+    "first_t": 24.19000005722046,
+    "warm_end": 204.19000005722046,
+    "score_end": 384.19000005722046,
+    "truth_end": 394.21000005722044,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.948963969946,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.774610051498396,
+    "score_lap_equivalents": 6.0165603853192176
+  },
+  "UavG_P0A10VarS6_1": {
+    "flight_id": "UavG_P0A10VarS6_1",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 14:12",
+    "uav": "G",
+    "first_t": 246.67000007629395,
+    "ground_z": -0.571237325668,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "9d2c918d9cb73c32573699352494bc5a925709fd3bff4db023d2ff467526f3bf"
+  },
+  "UavG_P0A10VarS6_3": {
+    "flight_id": "UavG_P0A10VarS6_3",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 14:52",
+    "uav": "G",
+    "first_t": 35.389999866485596,
+    "ground_z": -0.151350006461,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "eb065c9b1ff72c442c9cc0b2e636867368bd1341054a5632e61dec0b9bb32d04"
+  },
+  "UavG_P0A10VarS8_3": {
+    "flight_id": "UavG_P0A10VarS8_3",
+    "route": "FAVS_R1",
+    "session": "2024/10/28 17:35",
+    "uav": "G",
+    "first_t": 240.5899999141693,
+    "ground_z": -0.721250593662,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "4fac79059566c0a1026b82f22997b4544515789db0b13f262edc7e36f4418d6a"
+  },
+  "UavG_P0A20VarS8_1": {
+    "flight_id": "UavG_P0A20VarS8_1",
+    "route": "FAVS_R1",
+    "session": "2024/10/28 18:05",
+    "uav": "G",
+    "first_t": 311.2699999809265,
+    "ground_z": -0.2467261850835,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "303e3baa53af1d119e64087eed028e831ca223c601212ea2dd6f7d0f72897413"
+  },
+  "UavG_P0A20VarS8_2": {
+    "flight_id": "UavG_P0A20VarS8_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/10/29 10:40",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A20VarS8_2.csv",
+    "source_sha256": "df5f7059b759b78e2ba75c65ed4b735ab415c344073c9848857494428af5d560",
+    "first_t": 140.78999996185303,
+    "warm_end": 320.789999961853,
+    "score_end": 500.789999961853,
+    "truth_end": 510.809999961853,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 0.394890993834,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.04113615703044,
+    "score_lap_equivalents": 6.032240383840035
+  },
+  "UavG_P0A20VarS8_4": {
+    "flight_id": "UavG_P0A20VarS8_4",
+    "route": "FAVS_R1",
+    "session": "2024/10/23 15:09",
+    "uav": "G",
+    "first_t": 240.05979328200002,
+    "ground_z": -0.054196741432,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "c5860d42c86353797831f8533dfe7f68243a255e9e83d5d8fbe58b8e5582c0da"
+  },
+  "UavG_P0A40VarS2_1": {
+    "flight_id": "UavG_P0A40VarS2_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 15:44",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A40VarS2_1.csv",
+    "source_sha256": "813a7a45248c350902a5bbff4335eeade0e4edb65965c884de0d8637c7026491",
+    "first_t": 28.6052902222,
+    "warm_end": 208.6052902222,
+    "score_end": 388.6052902222,
+    "truth_end": 398.62529022219996,
+    "gap_max": 0.24299359299999423,
+    "ground_z": -0.048152390867500006,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.7970105113958628,
+    "score_lap_equivalents": 3.9778391278245984
+  },
+  "UavG_P0A40VarS6_1": {
+    "flight_id": "UavG_P0A40VarS6_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 15:50",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A40VarS6_1.csv",
+    "source_sha256": "372086f12e497d25c13359cc8a5e7caf3babe2116fa1c0a540687cc876b11b3f",
+    "first_t": 172.6100001335144,
+    "warm_end": 352.6100001335144,
+    "score_end": 532.6100001335144,
+    "truth_end": 542.6300001335144,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.073106944561,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.013790447287636,
+    "score_lap_equivalents": 7.971588123974397
+  },
+  "UavG_P0A40VarS6_2": {
+    "flight_id": "UavG_P0A40VarS6_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 16:07",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A40VarS6_2.csv",
+    "source_sha256": "22c0fcea1fe698f5578816891dd243425f960c52564e7803bdafa76bd44d1d25",
+    "first_t": 131.39999985694885,
+    "warm_end": 311.39999985694885,
+    "score_end": 491.39999985694885,
+    "truth_end": 501.41999985694883,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.756567418575,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.18511103328663,
+    "score_lap_equivalents": 7.8070142444706665
+  },
+  "UavG_P0A40VarS8_2": {
+    "flight_id": "UavG_P0A40VarS8_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/1 15:47",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A40VarS8_2.csv",
+    "source_sha256": "25e489788822088b5e098745074e3cb24dd5f9123a7ac4fac6ae1d86baca5fcc",
+    "first_t": 59.78999996185303,
+    "warm_end": 239.78999996185303,
+    "score_end": 419.789999961853,
+    "truth_end": 429.809999961853,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.109727881849,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.4498716695862415,
+    "score_lap_equivalents": 6.028431471431497
+  },
+  "UavG_P0A40VarS8_3": {
+    "flight_id": "UavG_P0A40VarS8_3",
+    "route": "FAVS_R1",
+    "session": "2024/11/1 16:17",
+    "uav": "G",
+    "first_t": 34.799999952316284,
+    "ground_z": 0.249340251088,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "d049991dd09ad5bf27c71c15539af642b0387962133f23a23a2fbd76fe73b667"
+  },
+  "UavG_P200A10VarS2_1": {
+    "flight_id": "UavG_P200A10VarS2_1",
+    "route": "FAVS_R2",
+    "session": "2024/11/1 16:34",
+    "uav": "G",
+    "first_t": 303.72000002861023,
+    "ground_z": 0.927113890648,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "94ea7d2dce3b92a3a4369a3a18a3eb6dcf6b977597d72e50901b0ee339355d72"
+  },
+  "UavG_P200A10VarS2_2": {
+    "flight_id": "UavG_P200A10VarS2_2",
+    "route": "FAVS_R2",
+    "session": "2024/11/1 16:59",
+    "uav": "G",
+    "first_t": 232.4800000190735,
+    "ground_z": -0.467986851931,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "a956b7e2edd9ea718c794a770f7c59e2dd744a779cb5da788ad03c767bab2d73"
+  },
+  "UavG_P200A10VarS2_3": {
+    "flight_id": "UavG_P200A10VarS2_3",
+    "route": "FAVS_R2",
+    "session": "2024/11/1 17:14",
+    "uav": "G",
+    "first_t": 233.19000005722046,
+    "ground_z": -0.481829971075,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "f4f9f2df1ac61004062a1acd77dedcd1ba33d1672682c25533560e654169ae07"
+  },
+  "UavG_P200A10VarS4_2": {
+    "flight_id": "UavG_P200A10VarS4_2",
+    "route": "FAVS_R2",
+    "session": "2024/11/1 17:40",
+    "uav": "G",
+    "first_t": 362.39999985694885,
+    "ground_z": 0.0184226538986,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "e45466b3c30fa2b8d5c10bc3dc35d77c25fac3c73b57a5b0cdb0a757e7b49816"
+  },
+  "UavG_P200A10VarS4_3": {
+    "flight_id": "UavG_P200A10VarS4_3",
+    "route": "FAVS_R2",
+    "session": "2024/11/1 17:53",
+    "uav": "G",
+    "first_t": 117.52999997138977,
+    "ground_z": 0.267502814531,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "40515b43ed5c5dadd656bde736fd3d01dbd887fcf3d03344fa4a51084d74c60d"
+  },
+  "UavG_P200A10VarS6_1": {
+    "flight_id": "UavG_P200A10VarS6_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/2 13:45",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P200A10VarS6_1.csv",
+    "source_sha256": "8e32f616a8d730196b5e0b288f4e2675a7d71735c4ab3eafd9f97fe1ed64b914",
+    "first_t": 116.26999998092651,
+    "warm_end": 296.2699999809265,
+    "score_end": 476.2699999809265,
+    "truth_end": 486.2899999809265,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 1.6511040926,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.066913996569686,
+    "score_lap_equivalents": 8.188983108901954
+  },
+  "UavG_P200A10VarS6_2": {
+    "flight_id": "UavG_P200A10VarS6_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/2 13:59",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P200A10VarS6_2.csv",
+    "source_sha256": "5ab76512459ebf6d16f14fee92610a8e5a19fb950cbd3850fcfe7cf51d8f555b",
+    "first_t": 96.27999997138977,
+    "warm_end": 276.27999997138977,
+    "score_end": 456.27999997138977,
+    "truth_end": 466.29999997138975,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 0.588557898998,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.234122125221044,
+    "score_lap_equivalents": 8.094869763463793
+  },
+  "UavG_P200A10VarS8_1": {
+    "flight_id": "UavG_P200A10VarS8_1",
+    "route": "FAVS_R1",
+    "session": "2024/11/2 14:42",
+    "uav": "G",
+    "first_t": 264.789999961853,
+    "ground_z": 0.68757134676,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "7532a1243972ddb7464b9946af2c26add62302ca25cf3355b9061d9246a9f089"
+  },
+  "UavG_P200A10VarS8_2": {
+    "flight_id": "UavG_P200A10VarS8_2",
+    "route": "FAVS_R1",
+    "session": "2024/11/2 14:56",
+    "uav": "G",
+    "first_t": 211.99000000953674,
+    "ground_z": 0.309545040131,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "1c932e0206a80a63e392a4f0d2a3d79f0463dc06b988f05bc5b096e59b89d8e8"
+  },
+  "UavG_P200A10VarS8_3": {
+    "flight_id": "UavG_P200A10VarS8_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/2 15:17",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P200A10VarS8_3.csv",
+    "source_sha256": "5e0196cc7e5e5dd3ea5c47bbbd7c0852aceb02dd24529b0f91ea4ba1f5012bf1",
+    "first_t": 175.85999989509583,
+    "warm_end": 355.8599998950958,
+    "score_end": 535.8599998950958,
+    "truth_end": 545.8799998950958,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.118062093854,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.2022660980156745,
+    "score_lap_equivalents": 6.009191563540552
+  },
+  "UavG_P200A20VarS6_2": {
+    "flight_id": "UavG_P200A20VarS6_2",
+    "route": "FAVS_R2",
+    "session": "2024/11/2 15:33",
+    "uav": "G",
+    "first_t": 187.9800000190735,
+    "ground_z": -0.383690625429,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "58c65bce65e2ed30ac19cfa9a306e37bd6ca119a44a52db6e8712c740c1c6966"
+  },
+  "UavG_P200A20VarS8_3": {
+    "flight_id": "UavG_P200A20VarS8_3",
+    "route": "FAVS_R1",
+    "session": "2024/11/4 13:29",
+    "uav": "G",
+    "first_t": 224.80000019073486,
+    "ground_z": 0.975197434425,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "f002c7df0f735ab88e37034c76f838bec3ef6ee2cb3a422a92979e68d78f5386"
+  },
+  "UavG_P200A40VarS2_1": {
+    "flight_id": "UavG_P200A40VarS2_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/2 16:02",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P200A40VarS2_1.csv",
+    "source_sha256": "36249ceca86fed402083d242c232788506fc65872ba410a9cb897771ea5706f8",
+    "first_t": 49.15999984741211,
+    "warm_end": 229.1599998474121,
+    "score_end": 409.1599998474121,
+    "truth_end": 419.1799998474121,
+    "gap_max": 0.25,
+    "ground_z": 0.960764110088,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.404373165059786,
+    "score_lap_equivalents": 3.938622305925613
+  },
+  "UavG_P200A40VarS4_1": {
+    "flight_id": "UavG_P200A40VarS4_1",
+    "route": "FAVS_R2",
+    "session": "2024/11/2 16:43",
+    "uav": "G",
+    "first_t": 219.7300000190735,
+    "ground_z": -0.162104040384,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "6f57f4785401f033fec140b28f8f3dcaf17854f58be01d7a998880f1cac4ce1d"
+  },
+  "UavG_P200A40VarS4_3": {
+    "flight_id": "UavG_P200A40VarS4_3",
+    "route": "FAVS_R2",
+    "session": "2024/11/2 17:18",
+    "uav": "G",
+    "first_t": 18.619999885559082,
+    "ground_z": 0.408705800772,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "9c50d5b1043c1536660f1be67005eb5d4223b96784a2eb3b38015aa407e1872f"
+  },
+  "UavG_P0A40VarS2_2": {
+    "flight_id": "UavG_P0A40VarS2_2",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 16:00",
+    "uav": "G",
+    "first_t": 17.394461441,
+    "ground_z": -0.263605415821,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "eb43b895d368f62e36b4a62a16073a9ce85b625473973a7b1b1061eaa74fa3d2"
+  },
+  "UavG_P0A40VarS2_3": {
+    "flight_id": "UavG_P0A40VarS2_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 16:14",
+    "uav": "UavG",
+    "source": "work/amovfly/FAVS/FAVS/UavG_P0A40VarS2_3.csv",
+    "source_sha256": "b41f92491f636e32fd15b69e621fd0fc51cdbd7c6deda79a2d5520363efa7691",
+    "first_t": 46.0104125023,
+    "warm_end": 226.0104125023,
+    "score_end": 406.0104125023,
+    "truth_end": 416.0304125023,
+    "gap_max": 0.24299383199999625,
+    "ground_z": 0.0224070940167,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.7817319137328282,
+    "score_lap_equivalents": 4.0106058566260385
+  },
+  "UavG_P0A40VarS4_1": {
+    "flight_id": "UavG_P0A40VarS4_1",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 16:31",
+    "uav": "G",
+    "first_t": 33.609382677099994,
+    "ground_z": 0.306312441826,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "5ce4e68224dbaae8b84fc35ed0b175dcd957e6c726e809be0458cc4f9e7420a8"
+  },
+  "UavG_P0A40VarS4_2": {
+    "flight_id": "UavG_P0A40VarS4_2",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 16:47",
+    "uav": "G",
+    "first_t": 101.42107109999999,
+    "ground_z": -0.200120031834,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "55c978b362f924e9e0306b0b2847a070c1ccbdccc5b4d2e4cb3b99956ff3fcf5"
+  },
+  "UavR_P0A10VarS8_1": {
+    "flight_id": "UavR_P0A10VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/22 17:48",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P0A10VarS8_1.csv",
+    "source_sha256": "a845e8f9e604ab773bd81cf65238e285bca4ca4eb71cd00a510018bd463ea6e7",
+    "first_t": 15.619999885559082,
+    "warm_end": 195.61999988555908,
+    "score_end": 375.6199998855591,
+    "truth_end": 385.63999988555906,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.0468732230365,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.341816897626295,
+    "score_lap_equivalents": 6.015456447377836
+  },
+  "UavR_P0A30VarS8_1": {
+    "flight_id": "UavR_P0A30VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/22 12:07",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P0A30VarS8_1.csv",
+    "source_sha256": "356d6f1534a6a7dad6d7258b67d3de768b57a1ab63d31dd4816d70d57804c15c",
+    "first_t": 50.59000015258789,
+    "warm_end": 230.5900001525879,
+    "score_end": 410.5900001525879,
+    "truth_end": 420.6100001525879,
+    "gap_max": 0.2200000286102295,
+    "ground_z": 0.00152189086657,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.810365622975887,
+    "score_lap_equivalents": 5.053809698766497
+  },
+  "UavR_P0A40VarS8_1": {
+    "flight_id": "UavR_P0A40VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/21 13:46",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P0A40VarS8_1.csv",
+    "source_sha256": "458a5c8f73a09aa919c87b82dbf2f13b12feefe995d3c25f970155accf15f9ae",
+    "first_t": 24.399999856948853,
+    "warm_end": 204.39999985694885,
+    "score_end": 384.39999985694885,
+    "truth_end": 394.41999985694883,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.245923340321,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.481862554375475,
+    "score_lap_equivalents": 6.139167634161129
+  },
+  "UavR_P200A40VarS2_1": {
+    "flight_id": "UavR_P200A40VarS2_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/9 14:29",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P200A40VarS2_1.csv",
+    "source_sha256": "0e5d49a61e2f49e78261fc0301f0406a0031eb75911fb3db7ba420508c30a40e",
+    "first_t": 53.200000047683716,
+    "warm_end": 233.20000004768372,
+    "score_end": 413.2000000476837,
+    "truth_end": 423.2200000476837,
+    "gap_max": 0.21000003814697266,
+    "ground_z": 0.508512735367,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.96136034652314,
+    "score_lap_equivalents": 4.187849788943872
+  },
+  "UavR_P200A40VarS2_2": {
+    "flight_id": "UavR_P200A40VarS2_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/9 14:51",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P200A40VarS2_2.csv",
+    "source_sha256": "a502d0fa74cbc5bf4c895c86b225649a8ffd46a0c815a44392c4534c5aa6424e",
+    "first_t": 36.18999981880188,
+    "warm_end": 216.18999981880188,
+    "score_end": 396.1899998188019,
+    "truth_end": 406.20999981880186,
+    "gap_max": 0.2200000286102295,
+    "ground_z": 0.513581812382,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.9388134676308093,
+    "score_lap_equivalents": 4.212073370511406
+  },
+  "UavR_P200A40VarS2_3": {
+    "flight_id": "UavR_P200A40VarS2_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/9 15:11",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P200A40VarS2_3.csv",
+    "source_sha256": "7da144e7b91b2b478e8549a8a5c1dde1e02729ed2335f8d848a6080ecacfdcf9",
+    "first_t": 19.0,
+    "warm_end": 199.0,
+    "score_end": 379.0,
+    "truth_end": 389.02,
+    "gap_max": 0.21000003814697266,
+    "ground_z": -0.0392412319779,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.998789034932949,
+    "score_lap_equivalents": 4.115774836568394
+  },
+  "UavR_P200A40VarS4_1": {
+    "flight_id": "UavR_P200A40VarS4_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/9 15:24",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P200A40VarS4_1.csv",
+    "source_sha256": "1325eb76ec310d1ff1b8429c8c70edf2971fe67352ca4e2e9cdd3db82e27d67c",
+    "first_t": 26.77999997138977,
+    "warm_end": 206.77999997138977,
+    "score_end": 386.77999997138977,
+    "truth_end": 396.79999997138975,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.44239135086549997,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.17849511787308,
+    "score_lap_equivalents": 5.916307728205317
+  },
+  "UavR_P200A40VarS4_3": {
+    "flight_id": "UavR_P200A40VarS4_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/9 15:50",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P200A40VarS4_3.csv",
+    "source_sha256": "1e271a81fc7394c8e6cde0aba6e0788f3ce70f8a188a470eef26a57294955311",
+    "first_t": 44.99000000953674,
+    "warm_end": 224.99000000953674,
+    "score_end": 404.99000000953674,
+    "truth_end": 415.0100000095367,
+    "gap_max": 0.21000003814697266,
+    "ground_z": -0.09579917415975,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.106475221947474,
+    "score_lap_equivalents": 5.862235518562668
+  },
+  "UavR_P200A40VarS6_1": {
+    "flight_id": "UavR_P200A40VarS6_1",
+    "route": "FAVS_R2",
+    "session": "2024/11/9 16:07",
+    "uav": "R",
+    "first_t": 225.79999995231628,
+    "ground_z": -0.212043717504,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "c5a90316634b868bfc1ef3bf06891d20d478a322a74afc29ca73602dad806eba"
+  },
+  "UavR_P200A40VarS6_2": {
+    "flight_id": "UavR_P200A40VarS6_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/9 16:37",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P200A40VarS6_2.csv",
+    "source_sha256": "a7064622e83be54c57ca1086c93c627e46cc731fb5948ae30affefdd95126c3f",
+    "first_t": 23.800000190734863,
+    "warm_end": 203.80000019073486,
+    "score_end": 383.80000019073486,
+    "truth_end": 393.82000019073485,
+    "gap_max": 0.25,
+    "ground_z": 0.987757980824,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.152778966854569,
+    "score_lap_equivalents": 7.059687748972162
+  },
+  "UavR_P200A40VarS8_1": {
+    "flight_id": "UavR_P200A40VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/9 17:08",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P200A40VarS8_1.csv",
+    "source_sha256": "e81b34d55915752204c1b44e7521dd8476e68c346cfd56098f6830cd0aad688f",
+    "first_t": 21.0,
+    "warm_end": 201.0,
+    "score_end": 381.0,
+    "truth_end": 391.02,
+    "gap_max": 0.25,
+    "ground_z": -0.783616423607,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.678708180150938,
+    "score_lap_equivalents": 6.0969310225945135
+  },
+  "UavR_P200A40VarS8_2": {
+    "flight_id": "UavR_P200A40VarS8_2",
+    "route": "FAVS_R1",
+    "session": "2024/11/9 17:22",
+    "uav": "R",
+    "first_t": 56.44000005722046,
+    "ground_z": -0.19212885201,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "0e1278ef7f127b9d93a09e43179eb9740d2cff17fc24f72eb2e4eaded4b26c6c"
+  },
+  "UavR_P200A40VarS8_3": {
+    "flight_id": "UavR_P200A40VarS8_3",
+    "route": "FAVS_R1",
+    "session": "2024/11/9 17:43",
+    "uav": "R",
+    "first_t": 18.980000019073486,
+    "ground_z": -0.5682070851325001,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "af9a8c42ed628c659707c019c45298dfd099edf2cee4e9605d6fec7ca5187d6b"
+  },
+  "UavR_P400A20VarS8_1": {
+    "flight_id": "UavR_P400A20VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/22 17:12",
+    "uav": "UavR",
+    "source": "work/amovfly/FAVS/FAVS/UavR_P400A20VarS8_1.csv",
+    "source_sha256": "248f505e64f5f5efb85063daa368d1577441d70a5238556c408da979f8d33b95",
+    "first_t": 18.019999980926514,
+    "warm_end": 198.0199999809265,
+    "score_end": 378.0199999809265,
+    "truth_end": 388.0399999809265,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 0.714172124863,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.977522426788335,
+    "score_lap_equivalents": 6.28987765459647
+  },
+  "UavR_P400A30VarS8_1": {
+    "flight_id": "UavR_P400A30VarS8_1",
+    "route": "FAVS_R1",
+    "session": "2024/11/22 17:24",
+    "uav": "R",
+    "first_t": 152.25,
+    "ground_z": 0.925023496151,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "bc106aaef8f3b18a244715d0f8106a81226d897f2f0cc97f1a9d58ec31121bed"
+  },
+  "UavY_P0A10VarS2_2": {
+    "flight_id": "UavY_P0A10VarS2_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/22 17:36",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS2_2.csv",
+    "source_sha256": "c5b0b4d9b4f1b87c59eb25d327d1c163ea553ff7377177d875cf21949b1145f0",
+    "first_t": 28.205533561699998,
+    "warm_end": 208.2055335617,
+    "score_end": 388.2055335617,
+    "truth_end": 398.2255335617,
+    "gap_max": 0.24000620840000408,
+    "ground_z": 0.173738852143,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.138289488718131,
+    "score_lap_equivalents": 4.062636683576297
+  },
+  "UavY_P0A10VarS2_3": {
+    "flight_id": "UavY_P0A10VarS2_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 14:21",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS2_3.csv",
+    "source_sha256": "96a6219a6f0838dea158b6d25fa88384686a202e3573bc39849654c93716979d",
+    "first_t": 13.610389061000001,
+    "warm_end": 193.610389061,
+    "score_end": 373.610389061,
+    "truth_end": 383.63038906099996,
+    "gap_max": 0.2399914259999889,
+    "ground_z": 1.67986834049,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.1802174216375985,
+    "score_lap_equivalents": 4.055556819164745
+  },
+  "UavY_P0A10VarS4_1": {
+    "flight_id": "UavY_P0A10VarS4_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 14:37",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS4_1.csv",
+    "source_sha256": "dbce478f2a88c9d706a3f830c5bb2fc95fe439dc4b6d5649bcbb8883b6297ffd",
+    "first_t": 300.022494841,
+    "warm_end": 480.022494841,
+    "score_end": 660.022494841,
+    "truth_end": 670.042494841,
+    "gap_max": 0.2259812350000061,
+    "ground_z": 0.120305992663,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.743305887588215,
+    "score_lap_equivalents": 6.88365866634708
+  },
+  "UavY_P0A10VarS4_2": {
+    "flight_id": "UavY_P0A10VarS4_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 15:22",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS4_2.csv",
+    "source_sha256": "fb665c5d60f430631124d22657d53400bfb4a442cfad62b1365367b18a4d1a91",
+    "first_t": 74.82373648640001,
+    "warm_end": 254.8237364864,
+    "score_end": 434.8237364864,
+    "truth_end": 444.84373648639996,
+    "gap_max": 0.2459948059999988,
+    "ground_z": -0.5369276106359999,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.59453771193959,
+    "score_lap_equivalents": 7.000847710337608
+  },
+  "UavY_P0A10VarS4_3": {
+    "flight_id": "UavY_P0A10VarS4_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 15:36",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS4_3.csv",
+    "source_sha256": "2b24684a554511bfc39a3edf3c6be874d43df82c5d038a47ecbf523c330ec4e7",
+    "first_t": 20.789377737000002,
+    "warm_end": 200.789377737,
+    "score_end": 380.789377737,
+    "truth_end": 390.809377737,
+    "gap_max": 0.22499585100001696,
+    "ground_z": 0.27214175462699997,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.615473555415415,
+    "score_lap_equivalents": 5.661049074005718
+  },
+  "UavY_P0A10VarS6_1": {
+    "flight_id": "UavY_P0A10VarS6_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 15:50",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS6_1.csv",
+    "source_sha256": "6f44f400d715518cb63b10001728e96fb3aca4d84fdd498d6338b78871f8a172",
+    "first_t": 91.8040216446,
+    "warm_end": 271.80402164459997,
+    "score_end": 451.80402164459997,
+    "truth_end": 461.82402164459995,
+    "gap_max": 0.2249946590000036,
+    "ground_z": -0.2032041549685,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.968577552696235,
+    "score_lap_equivalents": 7.9176557239278145
+  },
+  "UavY_P0A10VarS6_3": {
+    "flight_id": "UavY_P0A10VarS6_3",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 16:17",
+    "uav": "Y",
+    "first_t": 398.693532753,
+    "ground_z": -0.581870675087,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "90365b27d450b00ed8acf211ed83ed7d5fbe5e6d53d3788c051b1e0e4b2e23e5"
+  },
+  "UavY_P0A10VarS8_1": {
+    "flight_id": "UavY_P0A10VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/1 15:48",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS8_1.csv",
+    "source_sha256": "7012094d201cfa8032727433f7e7d870ef5418fa6d34bab50bd4d3ae982060b2",
+    "first_t": 31.40000009536743,
+    "warm_end": 211.40000009536743,
+    "score_end": 391.40000009536743,
+    "truth_end": 401.4200000953674,
+    "gap_max": 0.25,
+    "ground_z": 1.08431065083,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.141334959951779,
+    "score_lap_equivalents": 6.110913103351748
+  },
+  "UavY_P0A10VarS8_3": {
+    "flight_id": "UavY_P0A10VarS8_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/1 14:23",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A10VarS8_3.csv",
+    "source_sha256": "a98869df810a1984c40000f9ded2bffb8706066aa4e9d2ca56b1bceb0cbbeb9a",
+    "first_t": 59.200000047683716,
+    "warm_end": 239.20000004768372,
+    "score_end": 419.2000000476837,
+    "truth_end": 429.2200000476837,
+    "gap_max": 0.2200000286102295,
+    "ground_z": 1.5867292881,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.339468627043101,
+    "score_lap_equivalents": 6.014368921956013
+  },
+  "UavY_P0A20VarS2_1": {
+    "flight_id": "UavY_P0A20VarS2_1",
+    "route": "FAVS_R2",
+    "session": "2024/10/23 16:37",
+    "uav": "Y",
+    "first_t": 120.27611355799999,
+    "ground_z": -0.37835663557050003,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "c726c1ce3549ca657b0fc454071424b510a7d287ed066bf04b9417fb0c83e568"
+  },
+  "UavY_P0A20VarS8_1": {
+    "flight_id": "UavY_P0A20VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/1 16:41",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A20VarS8_1.csv",
+    "source_sha256": "4c1e29a56eee9f0680dbbd78ce388715686e610a5fdef9075ace639e691cc026",
+    "first_t": 76.98000001907349,
+    "warm_end": 256.9800000190735,
+    "score_end": 436.9800000190735,
+    "truth_end": 447.00000001907347,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -2.59052014351,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.834513801796152,
+    "score_lap_equivalents": 6.237584421842542
+  },
+  "UavY_P0A20VarS8_2": {
+    "flight_id": "UavY_P0A20VarS8_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/1 17:10",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A20VarS8_2.csv",
+    "source_sha256": "df1f2a65ff50cd56c4f306f49ff0a190ddeb84653bb997488456175af401aa95",
+    "first_t": 19.0,
+    "warm_end": 199.0,
+    "score_end": 379.0,
+    "truth_end": 389.02,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.0272667221725,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.26847704843758,
+    "score_lap_equivalents": 5.089569814357825
+  },
+  "UavY_P0A20VarS8_3": {
+    "flight_id": "UavY_P0A20VarS8_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/1 17:30",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A20VarS8_3.csv",
+    "source_sha256": "2ca9765ee55563fe445f462e59203663a31fad7ff9813ab2fe194b45bb9da690",
+    "first_t": 22.40000009536743,
+    "warm_end": 202.40000009536743,
+    "score_end": 382.40000009536743,
+    "truth_end": 392.4200000953674,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -1.22387194633,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.931652497299132,
+    "score_lap_equivalents": 6.155298084206133
+  },
+  "UavY_P0A40VarS2_1": {
+    "flight_id": "UavY_P0A40VarS2_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/4 15:10",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A40VarS2_1.csv",
+    "source_sha256": "453c8ea9b18f2fa8d4dcc19e29e83960db3ddf596321575f9e19734402726630",
+    "first_t": 22.600000143051147,
+    "warm_end": 202.60000014305115,
+    "score_end": 382.60000014305115,
+    "truth_end": 392.62000014305113,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.373173773289,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.883834907510238,
+    "score_lap_equivalents": 4.278413352893679
+  },
+  "UavY_P0A40VarS2_2": {
+    "flight_id": "UavY_P0A40VarS2_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/4 15:26",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A40VarS2_2.csv",
+    "source_sha256": "f6b229d667c8ebf8472e70ad640c341a632871dc94e27ad66a9556dea465a7ac",
+    "first_t": 22.389999866485596,
+    "warm_end": 202.3899998664856,
+    "score_end": 382.3899998664856,
+    "truth_end": 392.4099998664856,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.090956594795,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.939674252194062,
+    "score_lap_equivalents": 4.186136044067702
+  },
+  "UavY_P0A40VarS2_3": {
+    "flight_id": "UavY_P0A40VarS2_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/4 15:39",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A40VarS2_3.csv",
+    "source_sha256": "404959c9907d7414b757e39e56c65c8fbd96e679a4acc1283a043f37d2e22a6c",
+    "first_t": 33.389999866485596,
+    "warm_end": 213.3899998664856,
+    "score_end": 393.3899998664856,
+    "truth_end": 403.4099998664856,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.032999150455,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.119880091280941,
+    "score_lap_equivalents": 4.088958270679647
+  },
+  "UavY_P0A40VarS4_1": {
+    "flight_id": "UavY_P0A40VarS4_1",
+    "route": "FAVS_R2",
+    "session": "2024/11/4 16:01",
+    "uav": "Y",
+    "first_t": 373.2999999523163,
+    "ground_z": 0.45406806469,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "e5b99e929d6debea187e387f8a638aa8ffbc62e62accf4767e4b6395883f2611"
+  },
+  "UavY_P0A40VarS4_2": {
+    "flight_id": "UavY_P0A40VarS4_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/4 16:16",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A40VarS4_2.csv",
+    "source_sha256": "0143917dd2e865e8e0d1812d469f02eec8a87f7627f0308656398a2f3e79a388",
+    "first_t": 79.4300000667572,
+    "warm_end": 259.4300000667572,
+    "score_end": 439.4300000667572,
+    "truth_end": 449.4500000667572,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.55865842104,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.698381723566254,
+    "score_lap_equivalents": 5.776315020200684
+  },
+  "UavY_P0A40VarS4_3": {
+    "flight_id": "UavY_P0A40VarS4_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/4 16:53",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A40VarS4_3.csv",
+    "source_sha256": "fa5c022cee3e072c0acc0fede50f436209cfa82b18cb78b35448d924c11c24ea",
+    "first_t": 136.05000019073486,
+    "warm_end": 316.05000019073486,
+    "score_end": 496.05000019073486,
+    "truth_end": 506.07000019073485,
+    "gap_max": 0.25,
+    "ground_z": 0.0208548922092,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.944910177523349,
+    "score_lap_equivalents": 6.5811858109492904
+  },
+  "UavY_P0A40VarS6_2": {
+    "flight_id": "UavY_P0A40VarS6_2",
+    "route": "FAVS_R2",
+    "session": "2024/11/5 14:58",
+    "uav": "Y",
+    "first_t": 222.20000004768372,
+    "ground_z": 0.606475353241,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "560cbd3ef6ba1279f2aad71dd9019a5b02d51be4bdf00b1ca0b614cf9b7a815c"
+  },
+  "UavY_P0A40VarS8_2": {
+    "flight_id": "UavY_P0A40VarS8_2",
+    "route": "FAVS_R1",
+    "session": "2024/11/5 16:35",
+    "uav": "Y",
+    "first_t": 68.61999988555908,
+    "ground_z": 0.396892637014,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "7dc1c27d345561d271605d4b6d455fdbffdc852c58717ac0033cd5119df56c6c"
+  },
+  "UavY_P0A40VarS8_3": {
+    "flight_id": "UavY_P0A40VarS8_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/5 17:06",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P0A40VarS8_3.csv",
+    "source_sha256": "b0a91b37409530e4883388fb2c74deecdaea0cf4a1c682cf3e8188f7aca2da66",
+    "first_t": 20.609999895095825,
+    "warm_end": 200.60999989509583,
+    "score_end": 380.6099998950958,
+    "truth_end": 390.6299998950958,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.430541217327,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.739726747472528,
+    "score_lap_equivalents": 6.006614125086475
+  },
+  "UavY_P200A10VarS2_1": {
+    "flight_id": "UavY_P200A10VarS2_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/25 17:45",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A10VarS2_1.csv",
+    "source_sha256": "7638ac7c35d8a177a437ca372162b4a667705604164c1f0df60eb2a88bd1d546",
+    "first_t": 129.005890198,
+    "warm_end": 309.005890198,
+    "score_end": 489.005890198,
+    "truth_end": 499.02589019799996,
+    "gap_max": 0.2459928990000151,
+    "ground_z": -1.12711524963,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.110322433291802,
+    "score_lap_equivalents": 3.376345090142477
+  },
+  "UavY_P200A10VarS8_1": {
+    "flight_id": "UavY_P200A10VarS8_1",
+    "route": "FAVS_R1",
+    "session": "2024/10/29 15:56",
+    "uav": "Y",
+    "first_t": 16.789999961853027,
+    "ground_z": -0.0897497087717,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "3c4ec8adef55dd9cfbf50054600b18c993ba78e90e2b6fe484b9d862f380fbb5"
+  },
+  "UavY_P200A10VarS8_3": {
+    "flight_id": "UavY_P200A10VarS8_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/10/29 17:33",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A10VarS8_3.csv",
+    "source_sha256": "c877d8060b824c85795314a55ac94065fa9c9b142af7c94a15aa6ca86c4617d2",
+    "first_t": 175.78999996185303,
+    "warm_end": 355.789999961853,
+    "score_end": 535.789999961853,
+    "truth_end": 545.809999961853,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 0.5987382531165,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.023042096816217,
+    "score_lap_equivalents": 5.994283828661913
+  },
+  "UavY_P200A20VarS2_1": {
+    "flight_id": "UavY_P200A20VarS2_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/28 14:24",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS2_1.csv",
+    "source_sha256": "4b7395c92cf5fb17cfa6d250df92f5f2cf0f178bbabe889f5d52a2a0df36c592",
+    "first_t": 21.41000008583069,
+    "warm_end": 201.4100000858307,
+    "score_end": 381.4100000858307,
+    "truth_end": 391.43000008583067,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 1.44312417507,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.156846350621664,
+    "score_lap_equivalents": 4.109978786677768
+  },
+  "UavY_P200A20VarS2_3": {
+    "flight_id": "UavY_P200A20VarS2_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/28 15:16",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS2_3.csv",
+    "source_sha256": "696603dd4a1e1969436a81d4b444e830282a429ad78a04d6a984b240dfb7565d",
+    "first_t": 19.0,
+    "warm_end": 199.0,
+    "score_end": 379.0,
+    "truth_end": 389.02,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 0.176513999701,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.165629983194571,
+    "score_lap_equivalents": 4.116247283515787
+  },
+  "UavY_P200A20VarS4_2": {
+    "flight_id": "UavY_P200A20VarS4_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/28 16:24",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS4_2.csv",
+    "source_sha256": "b81590b4c3f9b146060f69413b216972ef35a500db51da84cbb278c45c8aa079",
+    "first_t": 111.7900002002716,
+    "warm_end": 291.7900002002716,
+    "score_end": 471.7900002002716,
+    "truth_end": 481.8100002002716,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.590723872185,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.7139673674370695,
+    "score_lap_equivalents": 6.938325604786201
+  },
+  "UavY_P200A20VarS4_3": {
+    "flight_id": "UavY_P200A20VarS4_3",
+    "route": "FAVS_R2",
+    "session": "2024/10/28 16:40",
+    "uav": "Y",
+    "first_t": 16.990000009536743,
+    "ground_z": -0.510751605034,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "0b901516acef2e4956fdc4e74bc2b2dcb40fdd2ef68214203399fb22dfb0d7ae"
+  },
+  "UavY_P200A20VarS6_1": {
+    "flight_id": "UavY_P200A20VarS6_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/28 16:57",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS6_1.csv",
+    "source_sha256": "5422afec50518ebc7815f512d0faf07d168d9abd8727f2544c8b35292b720a22",
+    "first_t": 54.99000000953674,
+    "warm_end": 234.99000000953674,
+    "score_end": 414.99000000953674,
+    "truth_end": 425.0100000095367,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.671149969101,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.630612786572289,
+    "score_lap_equivalents": 7.038051162956882
+  },
+  "UavY_P200A20VarS6_2": {
+    "flight_id": "UavY_P200A20VarS6_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/28 17:29",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS6_2.csv",
+    "source_sha256": "d767eddc088fa2eb24b1849b39faf923d74de261b9dc9e1549ce9dc87e57a87c",
+    "first_t": 111.77999997138977,
+    "warm_end": 291.77999997138977,
+    "score_end": 471.77999997138977,
+    "truth_end": 481.79999997138975,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.511356174946,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.076644439817919,
+    "score_lap_equivalents": 8.009781164283526
+  },
+  "UavY_P200A20VarS6_3": {
+    "flight_id": "UavY_P200A20VarS6_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/28 17:44",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS6_3.csv",
+    "source_sha256": "00aef7e445a1b85bdfd05a55645dec5e393e294488bb5023111a6c45f00e2a5e",
+    "first_t": 120.0,
+    "warm_end": 300.0,
+    "score_end": 480.0,
+    "truth_end": 490.02,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.800417482853,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 7.936424514057106,
+    "score_lap_equivalents": 7.071086761751671
+  },
+  "UavY_P200A20VarS8_1": {
+    "flight_id": "UavY_P200A20VarS8_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/10/29 11:46",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS8_1.csv",
+    "source_sha256": "e37e9e22eeaa5ba81e860f215979070458d58d6419ed92461d56f9a5a256f506",
+    "first_t": 32.59999990463257,
+    "warm_end": 212.59999990463257,
+    "score_end": 392.59999990463257,
+    "truth_end": 402.61999990463255,
+    "gap_max": 0.25,
+    "ground_z": -0.374584943056,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.010140837487044,
+    "score_lap_equivalents": 6.266482565663257
+  },
+  "UavY_P200A20VarS8_2": {
+    "flight_id": "UavY_P200A20VarS8_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/10/29 13:09",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS8_2.csv",
+    "source_sha256": "ca9c5f408926bd90fdf293740cdd95dbd251c70ea34d30528eb62203ee407a55",
+    "first_t": 62.25,
+    "warm_end": 242.25,
+    "score_end": 422.25,
+    "truth_end": 432.27,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 1.53310906887,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.502264435470643,
+    "score_lap_equivalents": 6.0094839753492915
+  },
+  "UavY_P200A20VarS8_3": {
+    "flight_id": "UavY_P200A20VarS8_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/10/29 13:59",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A20VarS8_3.csv",
+    "source_sha256": "0ca4ff87459d3bc0ca11610eb7f18a4cd935c959054a757c7ef0399b5c1d4ff6",
+    "first_t": 62.37000012397766,
+    "warm_end": 242.37000012397766,
+    "score_end": 422.37000012397766,
+    "truth_end": 432.39000012397764,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.326114952564,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.313060736822754,
+    "score_lap_equivalents": 6.050571530806836
+  },
+  "UavY_P200A40VarS2_1": {
+    "flight_id": "UavY_P200A40VarS2_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 14:35",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS2_1.csv",
+    "source_sha256": "18fda01e3d0d9053d8a777fcc58dcf137d1810a18ba6158782a7aab059bd83e7",
+    "first_t": 19.420000076293945,
+    "warm_end": 199.42000007629395,
+    "score_end": 379.42000007629395,
+    "truth_end": 389.4400000762939,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.0334619767964,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.9737655947266584,
+    "score_lap_equivalents": 4.140362344852506
+  },
+  "UavY_P200A40VarS2_2": {
+    "flight_id": "UavY_P200A40VarS2_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 14:51",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS2_2.csv",
+    "source_sha256": "a90b74a25f3205270282795def82e93eb4b3143b436ca4de01ed60305ca97718",
+    "first_t": 75.99000000953674,
+    "warm_end": 255.99000000953674,
+    "score_end": 435.99000000953674,
+    "truth_end": 446.0100000095367,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.01633027102799,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 3.8704204827139885,
+    "score_lap_equivalents": 4.241662904684721
+  },
+  "UavY_P200A40VarS2_3": {
+    "flight_id": "UavY_P200A40VarS2_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 15:06",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS2_3.csv",
+    "source_sha256": "31faeb7b7607900ab6c735c64c713c7704a302fbd3021c4186006e3704b989ee",
+    "first_t": 64.77999997138977,
+    "warm_end": 244.77999997138977,
+    "score_end": 424.77999997138977,
+    "truth_end": 434.79999997138975,
+    "gap_max": 0.23000001907348633,
+    "ground_z": 0.145330563188,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 4.3442811927244565,
+    "score_lap_equivalents": 3.1902482473352345
+  },
+  "UavY_P200A40VarS4_1": {
+    "flight_id": "UavY_P200A40VarS4_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/10/29 15:22",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS4_1.csv",
+    "source_sha256": "177d4c833630fa9ee1ce636313289926b22fe91a3442275377eb53e68e651cbe",
+    "first_t": 52.8199999332428,
+    "warm_end": 232.8199999332428,
+    "score_end": 412.8199999332428,
+    "truth_end": 422.8399999332428,
+    "gap_max": 0.25,
+    "ground_z": -0.551605939865,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.134518032748775,
+    "score_lap_equivalents": 5.848537004126901
+  },
+  "UavY_P200A40VarS4_2": {
+    "flight_id": "UavY_P200A40VarS4_2",
+    "route": "FAVS_R2",
+    "session": "2024/11/6 15:52",
+    "uav": "Y",
+    "first_t": 210.67000007629395,
+    "ground_z": 0.219159975648,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "378f65cf95db21bb8bfeb7cf1c87c09f995d5e29091d1794e7e9816ed2a6f0c1"
+  },
+  "UavY_P200A40VarS4_3": {
+    "flight_id": "UavY_P200A40VarS4_3",
+    "route": "FAVS_R2",
+    "session": "2024/11/6 16:08",
+    "uav": "Y",
+    "first_t": 28.0,
+    "ground_z": 0.584166288376,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "07608147bd5e008d47ac57afd4f6b724bce053b8b65f061530cc7eb56f02e495"
+  },
+  "UavY_P200A40VarS6_1": {
+    "flight_id": "UavY_P200A40VarS6_1",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/6 15:13",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS6_1.csv",
+    "source_sha256": "841d6b368e33a349ba65c6c1dbe00dbc2df7a9f0fc89e1d91cbdbcd98f328862",
+    "first_t": 47.59999990463257,
+    "warm_end": 227.59999990463257,
+    "score_end": 407.59999990463257,
+    "truth_end": 417.61999990463255,
+    "gap_max": 0.24000000953674316,
+    "ground_z": 0.122694514692,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.941179640021776,
+    "score_lap_equivalents": 7.152051331371514
+  },
+  "UavY_P200A40VarS6_2": {
+    "flight_id": "UavY_P200A40VarS6_2",
+    "route": "FAVS_R2",
+    "session": "2024/11/6 15:27",
+    "uav": "Y",
+    "first_t": 70.64000010490417,
+    "ground_z": -0.0965204462409,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "af782920822f7ea91ce46671601b17e58297ee03634b63ed61ffc9b46e3597ff"
+  },
+  "UavY_P200A40VarS6_3": {
+    "flight_id": "UavY_P200A40VarS6_3",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R2",
+    "session": "2024/11/6 15:39",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS6_3.csv",
+    "source_sha256": "660d21a181e87ee303db74120accf014b7d2612579e692da3da133699effe16f",
+    "first_t": 27.62999987602234,
+    "warm_end": 207.62999987602234,
+    "score_end": 387.62999987602234,
+    "truth_end": 397.6499998760223,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.465613275766,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.90128136539725,
+    "score_lap_equivalents": 7.002254322572046
+  },
+  "UavY_P200A40VarS8_2": {
+    "flight_id": "UavY_P200A40VarS8_2",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/6 14:25",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS8_2.csv",
+    "source_sha256": "0284d0b3e5ec6a9e69f8813e0301b1bc54d2e23efbfcfe944f80cfd4715997dd",
+    "first_t": 21.0,
+    "warm_end": 201.0,
+    "score_end": 381.0,
+    "truth_end": 391.02,
+    "gap_max": 0.24000000953674316,
+    "ground_z": -0.0694237351418,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 5.67822613127696,
+    "score_lap_equivalents": 6.036650656232203
+  },
+  "UavY_P200A40VarS8_3": {
+    "flight_id": "UavY_P200A40VarS8_3",
+    "route": "FAVS_R1",
+    "session": "2024/11/6 14:44",
+    "uav": "Y",
+    "first_t": 278.039999961853,
+    "ground_z": -0.227361217141,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 0,
+    "source_sha256": "8e9a8ce21bd576adc8983ee64580efa2aa62dd40f9132e65fc0e05e3f323e4c1"
+  },
+  "UavY_P200A40VarS8_4": {
+    "flight_id": "UavY_P200A40VarS8_4",
+    "site_id": "AMOVFLY_field",
+    "route": "FAVS_R1",
+    "session": "2024/11/6 14:57",
+    "uav": "UavY",
+    "source": "work/amovfly/FAVS/FAVS/UavY_P200A40VarS8_4.csv",
+    "source_sha256": "62423f6c12481646828cb3bfced0174147fa5e8caa25e45ed985ed7486d04493",
+    "first_t": 137.37999987602234,
+    "warm_end": 317.37999987602234,
+    "score_end": 497.37999987602234,
+    "truth_end": 507.3999998760223,
+    "gap_max": 0.23000001907348633,
+    "ground_z": -0.0340373106301,
+    "site_ref": [
+      34.0299811,
+      108.7564923
+    ],
+    "station_enu": [
+      -100,
+      0,
+      5
+    ],
+    "warm_lap_equivalents": 6.399843901972353,
+    "score_lap_equivalents": 5.991047589216018
+  }
+}

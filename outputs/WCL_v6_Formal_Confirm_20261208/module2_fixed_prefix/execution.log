@@ -1,0 +1,27 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/data/miniconda/envs/torch/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/panels.py", line 112, in simjob
+    data=fixed_sim(g,s);res=gather(data);raw,holds,plan,native,kf,_=res
+         ^^^^^^^^^^^^^^
+  File "/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/panels.py", line 30, in fixed_sim
+    t=closed.SLOTS[closed.calendar(849)]+closed.COST
+      ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+IndexError: too many indices for array
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/panels.py", line 172, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/panels.py", line 171, in main
+    for _ in pool.imap_unordered(fn,jobs):pass
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/multiprocessing/pool.py", line 873, in next
+    raise value
+IndexError: too many indices for array

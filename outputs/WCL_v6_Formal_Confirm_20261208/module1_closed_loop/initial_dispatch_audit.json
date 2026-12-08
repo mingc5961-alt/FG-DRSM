@@ -1,0 +1,12 @@
+[
+  {
+    "shard": "M8-821116-433.csv",
+    "policy": "old-KF-PS-Centered-0.05-1-mixed",
+    "service_verified": 433
+  },
+  {
+    "shard": "M8-821116-433.csv",
+    "policy": "old-KF-PS-Centered-0.05-1-strict_dense",
+    "service_verified": 433
+  }
+]
