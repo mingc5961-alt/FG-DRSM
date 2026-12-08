@@ -1,0 +1,10 @@
+{
+  "duration": 180,
+  "gap_seconds": 0.25,
+  "height_above_ground_m": 5,
+  "ground": "median of first second",
+  "truth_coverage": 1.0,
+  "finite_fields": "time gps_x gps_y gps_z real_lat real_long v_x v_y v_z",
+  "station": "historical field reference and ENU [-100,0,5]",
+  "window": "historical 59 use their original window; remaining flights use earliest eligible continuous airborne interval, with no route-periodicity requirement"
+}

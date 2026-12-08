@@ -1,0 +1,384 @@
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/validate_results.py:10: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  v=pd.read_csv(f/f'{g}-{s}-{b}.receipts.csv.gz',float_precision='round_trip')

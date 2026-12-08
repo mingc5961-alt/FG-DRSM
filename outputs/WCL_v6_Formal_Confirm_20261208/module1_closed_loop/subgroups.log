@@ -1,0 +1,384 @@
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:14: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  tr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/subgroups.py:24: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  alltr=pd.read_csv(prefix.with_suffix('.receipts.csv.gz'),float_precision='round_trip')
