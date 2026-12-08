@@ -1,0 +1,15 @@
+policy,group,source,receipts,scored,scored_positive,rank_zero,exceeded
+old-KF-PS-Centered-0.05-1-mixed,R,0,2857,2856,2856,0,120
+old-KF-PS-Centered-0.05-1-mixed,R,1,22,22,22,0,1
+old-KF-PS-Centered-0.05-1-mixed,R,2,7501,6949,6939,0,84
+old-KF-PS-Centered-0.05-1-mixed,U,0,3349,3321,3321,0,117
+old-KF-PS-Centered-0.05-1-mixed,U,1,27,27,27,0,2
+old-KF-PS-Centered-0.05-1-mixed,U,2,7028,6505,6499,0,59
+old-KF-PS-Centered-0.05-1-strict_dense,R,0,2690,2686,2686,0,1327
+old-KF-PS-Centered-0.05-1-strict_dense,R,1,290,290,290,0,9
+old-KF-PS-Centered-0.05-1-strict_dense,R,2,7201,6655,0,7201,0
+old-KF-PS-Centered-0.05-1-strict_dense,R,3,389,389,389,0,12
+old-KF-PS-Centered-0.05-1-strict_dense,U,0,3129,3105,3105,0,2197
+old-KF-PS-Centered-0.05-1-strict_dense,U,1,341,341,341,0,11
+old-KF-PS-Centered-0.05-1-strict_dense,U,2,6492,5962,0,6492,0
+old-KF-PS-Centered-0.05-1-strict_dense,U,3,252,252,252,0,11

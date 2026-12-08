@@ -1,0 +1,24 @@
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/followup_audit/latency_run.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  trace=pd.read_csv(D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/followup_audit/latency_run.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  trace=pd.read_csv(D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/followup_audit/latency_run.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  trace=pd.read_csv(D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/followup_audit/latency_run.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  trace=pd.read_csv(D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/followup_audit/latency_run.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  trace=pd.read_csv(D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz',float_precision='round_trip')
+/data/coding/FG-DRSM/outputs/WCL_v6_Formal_Confirm_20261208/followup_audit/latency_run.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  trace=pd.read_csv(D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz',float_precision='round_trip')
+1 KF-PS-Centered 5094
+1 Old-PS 5094
+1 KF_plan_width_natural 5094
+2 KF-PS-Centered 5094
+2 Old-PS 5094
+2 KF_plan_width_natural 5094
+3 KF-PS-Centered 5094
+3 Old-PS 5094
+3 KF_plan_width_natural 5094
+4 KF-PS-Centered 5094
+4 Old-PS 5094
+4 KF_plan_width_natural 5094
