@@ -1,0 +1,224 @@
+{
+  "release": "wcl-v6-server-20261208",
+  "bundles": {
+    "coordinates": {
+      "archive": "coordinates.tar.xz",
+      "size": 780202668,
+      "parts": [
+        {
+          "name": "coordinates.tar.xz.part001",
+          "size": 50331648,
+          "sha256": "3362ebab91592e02053a7c8d1f24e6cc1053520b0245d41e079387f821380165"
+        },
+        {
+          "name": "coordinates.tar.xz.part002",
+          "size": 50331648,
+          "sha256": "1edd6b85610514cfbc6b5b841ef9954031650a6895af6abcb2765301be139785"
+        },
+        {
+          "name": "coordinates.tar.xz.part003",
+          "size": 50331648,
+          "sha256": "1a27b598a8f9f2dd2004782d33e5cd5ae64f751dde3e296b1fd4cca424d9d32f"
+        },
+        {
+          "name": "coordinates.tar.xz.part004",
+          "size": 50331648,
+          "sha256": "50b258f1b7c3ec4c603e43cf17b084f58abc4e91133a9e9d0eb2fd53a6ef1dfe"
+        },
+        {
+          "name": "coordinates.tar.xz.part005",
+          "size": 50331648,
+          "sha256": "24f7839ddbc69a7585dab7de05874be7b179eb330b7c59cfc4d1a3f829e71c11"
+        },
+        {
+          "name": "coordinates.tar.xz.part006",
+          "size": 50331648,
+          "sha256": "abce6db1023019e03e625dac0111dc6990c42f2375c18145f8b871b71ca32589"
+        },
+        {
+          "name": "coordinates.tar.xz.part007",
+          "size": 50331648,
+          "sha256": "edfa50738e35b460809619aa1d700caebb8b5274f42f52475cfc2d0fb87abbb1"
+        },
+        {
+          "name": "coordinates.tar.xz.part008",
+          "size": 50331648,
+          "sha256": "6db26483ad9308317c7becf27820c7ec22351b1a9c746fcd4187b356c82263fe"
+        },
+        {
+          "name": "coordinates.tar.xz.part009",
+          "size": 50331648,
+          "sha256": "8619330f3ca953988150001c162139ec9e1a05b4d45a4e4f3aa3d2541c6cada2"
+        },
+        {
+          "name": "coordinates.tar.xz.part010",
+          "size": 50331648,
+          "sha256": "169f26686c35e807fedc9c26afa8a945cd092ff3aa3b02f9f57b1ffab1e8c2a1"
+        },
+        {
+          "name": "coordinates.tar.xz.part011",
+          "size": 50331648,
+          "sha256": "372d3699df6af85a3c9e046519a9421f6673a5591c2088306962a22d8abc8000"
+        },
+        {
+          "name": "coordinates.tar.xz.part012",
+          "size": 50331648,
+          "sha256": "2add2beb7d6c7b3b149907468a1bc249689dd21f31310791107d82ec56457250"
+        },
+        {
+          "name": "coordinates.tar.xz.part013",
+          "size": 50331648,
+          "sha256": "8cbdc6f2d9f389643ad2a0db822391a12267f9d52cb79fe87523635a90eaa385"
+        },
+        {
+          "name": "coordinates.tar.xz.part014",
+          "size": 50331648,
+          "sha256": "a0e1db4b38912b8a26caeecda632eb00785d976792b1a781f46026dbb10553cf"
+        },
+        {
+          "name": "coordinates.tar.xz.part015",
+          "size": 50331648,
+          "sha256": "4e17fbc035027d399f80efd7d00271de5ec53209a409b6a54b44d41a3700afa4"
+        },
+        {
+          "name": "coordinates.tar.xz.part016",
+          "size": 25227948,
+          "sha256": "37f3dd1520c95fb68d1589b1b6993c20eafa620bbb228a40ab560aec5d0d609d"
+        }
+      ]
+    },
+    "simulation": {
+      "archive": "simulation.tar.gz",
+      "size": 393767580,
+      "parts": [
+        {
+          "name": "simulation.tar.gz.part001",
+          "size": 50331648,
+          "sha256": "6667bca3c93cc55d33b830b87a8d85b0d205e6c8667a8864c83607fe99a22593"
+        },
+        {
+          "name": "simulation.tar.gz.part002",
+          "size": 50331648,
+          "sha256": "7459422a666b749a42f99e1e644c023eaf77861a1655ae6bf59f485214c8ef26"
+        },
+        {
+          "name": "simulation.tar.gz.part003",
+          "size": 50331648,
+          "sha256": "9b47f3843e75b25e883b679a476caad9772f57faf05923ac55a2a4cbe05e3165"
+        },
+        {
+          "name": "simulation.tar.gz.part004",
+          "size": 50331648,
+          "sha256": "fb49210b4166cd7d1951551b51264cff3166e71d64ba8372659df2ec5f5db251"
+        },
+        {
+          "name": "simulation.tar.gz.part005",
+          "size": 50331648,
+          "sha256": "74a1ff931b5d7909ef0a673c8c524fa00209c9ece8ba96e8ebdb7964a601cc20"
+        },
+        {
+          "name": "simulation.tar.gz.part006",
+          "size": 50331648,
+          "sha256": "664b8f26d183b469c39904ff31fb2440e8d4597193039f0ceca634fba2198dee"
+        },
+        {
+          "name": "simulation.tar.gz.part007",
+          "size": 50331648,
+          "sha256": "efeb229f5228345a01d085564beb9d220f27baf8fe57883380b6eb16f461c260"
+        },
+        {
+          "name": "simulation.tar.gz.part008",
+          "size": 41446044,
+          "sha256": "1eb7b1e613cdf317547fdff4b8668fa47cd8fd89c3a411206821650e2f602bbb"
+        }
+      ]
+    },
+    "amovfly": {
+      "archive": "amovfly.tar.gz",
+      "size": 116416416,
+      "parts": [
+        {
+          "name": "amovfly.tar.gz.part001",
+          "size": 50331648,
+          "sha256": "3b0e8ae23dbc0e5cb4b53a9881d86d81871e929e4c0bb394f0e6535f5e995901"
+        },
+        {
+          "name": "amovfly.tar.gz.part002",
+          "size": 50331648,
+          "sha256": "17b0e29ca4f637d7129e725cf19b62e8ceaf6e7e8a3fbc55c2f10763efe3eeef"
+        },
+        {
+          "name": "amovfly.tar.gz.part003",
+          "size": 15753120,
+          "sha256": "9709a76a49e5f70c9fc4c916da7b7cf0eb18fff355f1a3e376f56d1adb0a2e08"
+        }
+      ]
+    },
+    "idf": {
+      "archive": "idf.tar.gz",
+      "size": 580974569,
+      "parts": [
+        {
+          "name": "idf.tar.gz.part001",
+          "size": 50331648,
+          "sha256": "a84431bdd5d44c879ac265d7f0aac12552b3c640ae71caf9cf8fa1153a047f09"
+        },
+        {
+          "name": "idf.tar.gz.part002",
+          "size": 50331648,
+          "sha256": "e7ca316e0149537d01a4eff5562682218a475951bacd2b6cbd1fc2fafca688e0"
+        },
+        {
+          "name": "idf.tar.gz.part003",
+          "size": 50331648,
+          "sha256": "9d80a8cc77137575048a881fe2485df07db3f71201472859db0ddf6a49d90bd2"
+        },
+        {
+          "name": "idf.tar.gz.part004",
+          "size": 50331648,
+          "sha256": "84a52656b0d79a47b77bd1af34e0504bee08bfc02d747eccc3c56a696ecaa054"
+        },
+        {
+          "name": "idf.tar.gz.part005",
+          "size": 50331648,
+          "sha256": "5feadd85f96a4a3533645b4ab60d1094cc7ba1e7e10cfde15a727acf9ac61ac8"
+        },
+        {
+          "name": "idf.tar.gz.part006",
+          "size": 50331648,
+          "sha256": "b07239a9dc41cf7b49f79c30cbf5e038c6bc2586cc28b7efa37c5bcb79c4db9c"
+        },
+        {
+          "name": "idf.tar.gz.part007",
+          "size": 50331648,
+          "sha256": "61b7b0c2215dcab285df57db265c198fec679367d7fdcddc5389c345b4e28dfa"
+        },
+        {
+          "name": "idf.tar.gz.part008",
+          "size": 50331648,
+          "sha256": "8ba6c029df6864bb73d10df7fa68134a98bf3cfac5e3bd11ec83cac781ef2801"
+        },
+        {
+          "name": "idf.tar.gz.part009",
+          "size": 50331648,
+          "sha256": "d2078868cce249d37459012772229f9b48dfe55f46fa463d4d69882cc8039857"
+        },
+        {
+          "name": "idf.tar.gz.part010",
+          "size": 50331648,
+          "sha256": "78a2d9312210ada32587db04e4df69afae90fdf258cc601874cb184b16779637"
+        },
+        {
+          "name": "idf.tar.gz.part011",
+          "size": 50331648,
+          "sha256": "00658aae8b642dc93eee33bdb6cdadb314847d1f20457b8514c241df4cc73b61"
+        },
+        {
+          "name": "idf.tar.gz.part012",
+          "size": 27326441,
+          "sha256": "edb1c3e4e55a6141eafe8b5dbbf577eb746449b095feecfba88331dedc4c280e"
+        }
+      ]
+    }
+  }
+}

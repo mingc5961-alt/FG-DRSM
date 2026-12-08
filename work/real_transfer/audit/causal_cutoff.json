@@ -1,0 +1,34 @@
+[
+  {
+    "flight": "UavG_P0A10VarS4_1",
+    "paid_prefix_len": 16,
+    "backbone": "raw",
+    "max_center_abs_difference_m": 1.91939949445441e-06,
+    "max_life_q_abs_difference_s": 0.0,
+    "paid_old_revisit_support": 1
+  },
+  {
+    "flight": "UavG_P0A10VarS4_1",
+    "paid_prefix_len": 16,
+    "backbone": "tuned",
+    "max_center_abs_difference_m": 9.805448982547205e-06,
+    "max_life_q_abs_difference_s": 0.0,
+    "paid_old_revisit_support": 1
+  },
+  {
+    "flight": "UavG_P0A10VarS4_1",
+    "paid_prefix_len": 32,
+    "backbone": "raw",
+    "max_center_abs_difference_m": 5.7220458984375e-06,
+    "max_life_q_abs_difference_s": 0.0,
+    "paid_old_revisit_support": 12
+  },
+  {
+    "flight": "UavG_P0A10VarS4_1",
+    "paid_prefix_len": 32,
+    "backbone": "tuned",
+    "max_center_abs_difference_m": 9.805448982547205e-06,
+    "max_life_q_abs_difference_s": 0.0,
+    "paid_old_revisit_support": 12
+  }
+]

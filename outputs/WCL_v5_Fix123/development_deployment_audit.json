@@ -1,0 +1,16 @@
+[
+  {
+    "scene": "R16",
+    "seed": 819974,
+    "budget": 433,
+    "policy": "old-ps-0.05-1-alloc01",
+    "receipts_matched": 433
+  },
+  {
+    "scene": "M8",
+    "seed": 819974,
+    "budget": 849,
+    "policy": "old-ps-0.05-1-mixed",
+    "receipts_matched": 849
+  }
+]

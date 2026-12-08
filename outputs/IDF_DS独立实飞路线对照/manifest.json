@@ -1,0 +1,508 @@
+{
+  "source": "https://zenodo.org/records/16992976",
+  "home_amsl": [
+    39.299626896176875,
+    -0.6155007,
+    165
+  ],
+  "policy": "First eligible timestamped log per acquisition date, first two adjacent quality laps with unique raw home-frame match",
+  "gps_files": 111,
+  "eligible_logs": [
+    {
+      "log": "LOG00007",
+      "raw_sha": "e56200d9f5a90e28d42fe2c336dfa8d836e5609d909e53925f09cd80ce185743",
+      "date": "2025-04-14",
+      "datetime": "2025-04-14T08:44:18.323",
+      "home": [
+        392992951,
+        -6147698
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap001_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap002_gps.csv"
+      ],
+      "lap_gap_s": 24.916578000000072,
+      "gps_sha": [
+        "611f2d9417f94eaf6399d77bb971cd0dd2eba6c7dac9a8fce8e34bc87474a22e",
+        "94c2761e3838f2b4c8ae479702bf5a68eca9d18a6ba5661dd76ca1748bbabb8f"
+      ]
+    },
+    {
+      "log": "LOG00105",
+      "raw_sha": "eb40d0017dde6a29c15770578127e7fe9ca71d6aac5f3f9842984b0f42ecf7c2",
+      "date": "2025-04-24",
+      "datetime": "2025-04-24T14:07:31.361",
+      "home": [
+        392993121,
+        -6153390
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap006_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap007_gps.csv"
+      ],
+      "lap_gap_s": 10.815938999999958,
+      "gps_sha": [
+        "ce3972d05e2c3284350b89664c753952578a755fce7fef83414bdcb48dc4b970",
+        "361af6176e811cb73ddbaa28a1ffa6d2e4d65f9dbbe15d34aa7ced043bb56422"
+      ]
+    },
+    {
+      "log": "LOG00009",
+      "raw_sha": "8f87dd6326cd67f44faccee41647f4ff7551374eedb12248bf0c2eafd3597c75",
+      "date": "2025-04-21",
+      "datetime": "2025-04-21T05:42:40.223",
+      "home": [
+        392993112,
+        -6147112
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap011_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap012_gps.csv"
+      ],
+      "lap_gap_s": 14.965733999999998,
+      "gps_sha": [
+        "4ea98abfdc71fef2696c5e9728192672688371f54955a01a99f34b752c198ec2",
+        "198a1f288f9730b6bd2719f1c1d52dee83fdc32e1f0fe582749a43905fdc26cc"
+      ]
+    },
+    {
+      "log": "LOG00010",
+      "raw_sha": "bf1cd2a0d406f954c7e31cdbfb3bb5c3dc4b6f10fdb491aee734ce0683af24bc",
+      "date": "2025-04-21",
+      "datetime": "2025-04-21T06:35:13.146",
+      "home": [
+        392992885,
+        -6147236
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap016_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap017_gps.csv"
+      ],
+      "lap_gap_s": 19.528515000000084,
+      "gps_sha": [
+        "4693a6abbb4117e430606a1d01eaa3a0df30d842e54742f9c15813a2ed8b8e7a",
+        "0947fa4d061280d37cbb5c98787b5920e16cefdf6528af5880b2a4816781cc98"
+      ]
+    },
+    {
+      "log": "LOG00012",
+      "raw_sha": "c470ca9986db3c86f0e5e94d7e3be969113102e790f872aad662ef68ee1044be",
+      "date": "2025-04-21",
+      "datetime": "2025-04-21T07:31:59.154",
+      "home": [
+        392992745,
+        -6147188
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap022_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap023_gps.csv"
+      ],
+      "lap_gap_s": 61.02688999999998,
+      "gps_sha": [
+        "e472a0659b1857b4d864e2c58e436a3d4a995e042fbba0343327087fc56db02e",
+        "148a50a720b34209859adb68670719270a094ab60df2c80029deafb9bf4bf19f"
+      ]
+    },
+    {
+      "log": "LOG00102",
+      "raw_sha": "5343663678136a03a2fa3daac44488c0ed6284abb8ceb24c365316bce8a06f18",
+      "date": "2025-04-24",
+      "datetime": "2025-04-24T12:18:56.663",
+      "home": [
+        392993225,
+        -6153445
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap027_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap028_gps.csv"
+      ],
+      "lap_gap_s": 21.496505999999954,
+      "gps_sha": [
+        "4f68df4fe56b302a935b6d604da67d975c7ab34d1a625e9cf7fdda215ca3925e",
+        "01a05bad69f90394cdcf84c76b7174abd339eb7a6a6c4ef894609ebb6ac60e4c"
+      ]
+    },
+    {
+      "log": "LOG00107",
+      "raw_sha": "4b8b51e0b3a678957ba72b5e6c890fc7d0a0927bddccf111a8ecc11cd59a2055",
+      "date": "2025-04-28",
+      "datetime": "2025-04-28T06:20:13.978",
+      "home": [
+        392992743,
+        -6147909
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap041_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap042_gps.csv"
+      ],
+      "lap_gap_s": 13.357304,
+      "gps_sha": [
+        "66e93cb2c5ad3420e8626c48d6964b50e716e92f0fd93200daa72cd801981f74",
+        "12bbbd3316fcb78c48c4485e5d44c1131b922f1c098d09918d49b546cd09d6f2"
+      ]
+    },
+    {
+      "log": "LOG00006",
+      "raw_sha": "d9cff60021302113a6e847e5bd2d2d9d7a4f3ebfe7e0a67edab5b7816af22ee0",
+      "date": "2025-04-14",
+      "datetime": "2025-04-14T07:50:13.618",
+      "home": [
+        392992873,
+        -6147555
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap048_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap049_gps.csv"
+      ],
+      "lap_gap_s": 18.15305699999999,
+      "gps_sha": [
+        "547012bb2329ba39844526f0b4d8aeed0d3cf7793d6dba48199265ae4c41cfba",
+        "074886b80a63d99e319fa631785f45c9631b134d7cfe475d2c589fd88391a762"
+      ]
+    },
+    {
+      "log": "LOG00004",
+      "raw_sha": "0e927171c7e9d8fd23ef7ffafb7970aba32826b0aa09cbf2f028af2293b84b41",
+      "date": "2025-04-13",
+      "datetime": "2025-04-13T09:23:28.296",
+      "home": [
+        392993021,
+        -6147529
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap058_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap059_gps.csv"
+      ],
+      "lap_gap_s": 13.163854000000015,
+      "gps_sha": [
+        "b39934cf91340d293b219c12d474cfcd17a79905e82b435c576c2782799feccd",
+        "f932a5b68bca1c7e0570e0f4b549ad92a8748670912a387500ade2a184a45cc4"
+      ]
+    },
+    {
+      "log": "LOG00003",
+      "raw_sha": "20baaf56a83c906d96a0eab18bd91cbce0d64de93bcb7ca2db2da610cbb7eeea",
+      "date": "2025-04-13",
+      "datetime": "2025-04-13T08:37:42.301",
+      "home": [
+        392991678,
+        -6148512
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap063_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap064_gps.csv"
+      ],
+      "lap_gap_s": 17.948313999999982,
+      "gps_sha": [
+        "9f22399f50d8be8184ddf2443a27ce61c92683ee9f0293a0b855f3ebb20474cd",
+        "a91cd8651b7f2b034993ec3b83a97f04bbca9cd540e205d229d82fe8238d0846"
+      ]
+    },
+    {
+      "log": "LOG00065",
+      "raw_sha": "cefa41450792a40dff00cddef7a539d44c11c735338118603b8be4d3c4fb3039",
+      "date": "2025-04-12",
+      "datetime": "2025-04-12T11:24:00.816",
+      "home": [
+        392993109,
+        -6148099
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap069_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap070_gps.csv"
+      ],
+      "lap_gap_s": 13.397167999999965,
+      "gps_sha": [
+        "a1462034be143aadb0cfb21f7c49c7903ae9fd283a976d42aa548b2e7bde876c",
+        "20248c1525159815dd3b903bf3d9d274b2313094653bce59fc628e5d7e348fb7"
+      ]
+    },
+    {
+      "log": "LOG00064",
+      "raw_sha": "b88c02d67db472cf9c2de373dbfa604c0e5e45e9ff238295b697f646ba99ca14",
+      "date": "2025-04-12",
+      "datetime": "2025-04-12T09:22:43.973",
+      "home": [
+        392992947,
+        -6147768
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap072_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap073_gps.csv"
+      ],
+      "lap_gap_s": 12.960848000000055,
+      "gps_sha": [
+        "87fa1ca2ece1d1e272ed7a254576b4ee20ffb273ae7f07f70bcfb67bf6e5cc8d",
+        "80f573bec0894acbf5c163c681af4302eb449db3892c3177449da282fa2224e2"
+      ]
+    },
+    {
+      "log": "LOG00063",
+      "raw_sha": "5cc8f0ed570225c790e5c1b631e8a8efec9c45a34be9ca7970e0c8ebdd9fb5af",
+      "date": "2025-04-12",
+      "datetime": "2025-04-12T08:23:54.294",
+      "home": [
+        392991804,
+        -6148797
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap077_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap078_gps.csv"
+      ],
+      "lap_gap_s": 15.123221999999942,
+      "gps_sha": [
+        "b6da22ee8bcca0e35e5cdda9dc899d2aa18bcbbdbf21181a7aa10f6c01551886",
+        "0fbb62d612e3c879e1b4a6f5bef03831b10149fb5e98b3ce4672a25019a44d98"
+      ]
+    },
+    {
+      "log": "LOG00058",
+      "raw_sha": "ec428787b65f2eb0cea2dfe21c4900df64c318b740d6334f9670f56f4efc2366",
+      "date": "2025-04-09",
+      "datetime": "2025-04-09T10:03:00.881",
+      "home": [
+        392993128,
+        -6147388
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap082_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap083_gps.csv"
+      ],
+      "lap_gap_s": 14.00189899999998,
+      "gps_sha": [
+        "accf5f2daa8ac6c7d6cf93df9586a68074e8817ca9fd53a3e3b7ef4ce59232c5",
+        "c1c2a62e9d214592b389b86d83d01aee927533dcf81fb5d6dcc575e0f3d79c13"
+      ]
+    },
+    {
+      "log": "LOG00057",
+      "raw_sha": "af69b3aa6316d81e60aebc4f32db534055ff10ccfbc6bdcc4966a1571b58382e",
+      "date": "2025-04-09",
+      "datetime": "2025-04-09T08:48:31.703",
+      "home": [
+        392993007,
+        -6147167
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap087_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap088_gps.csv"
+      ],
+      "lap_gap_s": 28.521251000000007,
+      "gps_sha": [
+        "2a3fae44b4248d3b148f9cb6ad74598137d17dc2980236e75f69c37a4c046a2e",
+        "85427d8a52f77c34d6569753b6d0f0baba3d49ed6c7aa2346c6ea1bb561c48ed"
+      ]
+    },
+    {
+      "log": "LOG00056",
+      "raw_sha": "a72e56ad9849388549b3186d2ffc2d9eef626e82c2b897d2175a2b418e6e0d13",
+      "date": "2025-04-06",
+      "datetime": "2025-04-06T09:40:45.648",
+      "home": [
+        392993019,
+        -6147239
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap092_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap093_gps.csv"
+      ],
+      "lap_gap_s": 46.86359200000004,
+      "gps_sha": [
+        "2903bac54fe4d8e68adb51852e3518d516933bba8135dc427f64aea185f70431",
+        "c93c43d9789034fe47188403c67acc030b2b831f1b20de953004099d42d4ed23"
+      ]
+    },
+    {
+      "log": "LOG00101",
+      "raw_sha": "5b255d279478a2c059978950205bd6a13fce2a45e577424f423bef61f04975ef",
+      "date": "2025-04-24",
+      "datetime": "2025-04-24T11:19:00.196",
+      "home": [
+        392993153,
+        -6147688
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap099_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap100_gps.csv"
+      ],
+      "lap_gap_s": 13.582627000000002,
+      "gps_sha": [
+        "3d085a501e4c0cdfdda2e993d52b1fed7e8d00513e47f92b490b31853333a493",
+        "3dfd6d1bfcf6c357094151ae5ef5e3350a75efa177e97323f20cfe49376110a0"
+      ]
+    },
+    {
+      "log": "LOG00108",
+      "raw_sha": "e81c167372b1f5bd5f9a9a69e8511143acaa2e316075a6f30c16e1aa7d675b15",
+      "date": "2025-04-28",
+      "datetime": "2025-04-28T07:23:55.118",
+      "home": [
+        392992745,
+        -6147569
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap105_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap106_gps.csv"
+      ],
+      "lap_gap_s": 14.381680999999958,
+      "gps_sha": [
+        "a60bc016703a668c65db7d00b1590b1664fbcd907cd3a3fdae370cb54327ec18",
+        "a38982c3d92b1fcd5fa6004a2b9b06937bea28680b44f2484491a3919f72e038"
+      ]
+    }
+  ],
+  "cohort": [
+    {
+      "log": "LOG00056",
+      "raw_sha": "a72e56ad9849388549b3186d2ffc2d9eef626e82c2b897d2175a2b418e6e0d13",
+      "date": "2025-04-06",
+      "datetime": "2025-04-06T09:40:45.648",
+      "home": [
+        392993019,
+        -6147239
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap092_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap093_gps.csv"
+      ],
+      "lap_gap_s": 46.86359200000004,
+      "gps_sha": [
+        "2903bac54fe4d8e68adb51852e3518d516933bba8135dc427f64aea185f70431",
+        "c93c43d9789034fe47188403c67acc030b2b831f1b20de953004099d42d4ed23"
+      ]
+    },
+    {
+      "log": "LOG00057",
+      "raw_sha": "af69b3aa6316d81e60aebc4f32db534055ff10ccfbc6bdcc4966a1571b58382e",
+      "date": "2025-04-09",
+      "datetime": "2025-04-09T08:48:31.703",
+      "home": [
+        392993007,
+        -6147167
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap087_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap088_gps.csv"
+      ],
+      "lap_gap_s": 28.521251000000007,
+      "gps_sha": [
+        "2a3fae44b4248d3b148f9cb6ad74598137d17dc2980236e75f69c37a4c046a2e",
+        "85427d8a52f77c34d6569753b6d0f0baba3d49ed6c7aa2346c6ea1bb561c48ed"
+      ]
+    },
+    {
+      "log": "LOG00063",
+      "raw_sha": "5cc8f0ed570225c790e5c1b631e8a8efec9c45a34be9ca7970e0c8ebdd9fb5af",
+      "date": "2025-04-12",
+      "datetime": "2025-04-12T08:23:54.294",
+      "home": [
+        392991804,
+        -6148797
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap077_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap078_gps.csv"
+      ],
+      "lap_gap_s": 15.123221999999942,
+      "gps_sha": [
+        "b6da22ee8bcca0e35e5cdda9dc899d2aa18bcbbdbf21181a7aa10f6c01551886",
+        "0fbb62d612e3c879e1b4a6f5bef03831b10149fb5e98b3ce4672a25019a44d98"
+      ]
+    },
+    {
+      "log": "LOG00003",
+      "raw_sha": "20baaf56a83c906d96a0eab18bd91cbce0d64de93bcb7ca2db2da610cbb7eeea",
+      "date": "2025-04-13",
+      "datetime": "2025-04-13T08:37:42.301",
+      "home": [
+        392991678,
+        -6148512
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap063_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap064_gps.csv"
+      ],
+      "lap_gap_s": 17.948313999999982,
+      "gps_sha": [
+        "9f22399f50d8be8184ddf2443a27ce61c92683ee9f0293a0b855f3ebb20474cd",
+        "a91cd8651b7f2b034993ec3b83a97f04bbca9cd540e205d229d82fe8238d0846"
+      ]
+    },
+    {
+      "log": "LOG00006",
+      "raw_sha": "d9cff60021302113a6e847e5bd2d2d9d7a4f3ebfe7e0a67edab5b7816af22ee0",
+      "date": "2025-04-14",
+      "datetime": "2025-04-14T07:50:13.618",
+      "home": [
+        392992873,
+        -6147555
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap048_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap049_gps.csv"
+      ],
+      "lap_gap_s": 18.15305699999999,
+      "gps_sha": [
+        "547012bb2329ba39844526f0b4d8aeed0d3cf7793d6dba48199265ae4c41cfba",
+        "074886b80a63d99e319fa631785f45c9631b134d7cfe475d2c589fd88391a762"
+      ]
+    },
+    {
+      "log": "LOG00009",
+      "raw_sha": "8f87dd6326cd67f44faccee41647f4ff7551374eedb12248bf0c2eafd3597c75",
+      "date": "2025-04-21",
+      "datetime": "2025-04-21T05:42:40.223",
+      "home": [
+        392993112,
+        -6147112
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap011_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap012_gps.csv"
+      ],
+      "lap_gap_s": 14.965733999999998,
+      "gps_sha": [
+        "4ea98abfdc71fef2696c5e9728192672688371f54955a01a99f34b752c198ec2",
+        "198a1f288f9730b6bd2719f1c1d52dee83fdc32e1f0fe582749a43905fdc26cc"
+      ]
+    },
+    {
+      "log": "LOG00101",
+      "raw_sha": "5b255d279478a2c059978950205bd6a13fce2a45e577424f423bef61f04975ef",
+      "date": "2025-04-24",
+      "datetime": "2025-04-24T11:19:00.196",
+      "home": [
+        392993153,
+        -6147688
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap099_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap100_gps.csv"
+      ],
+      "lap_gap_s": 13.582627000000002,
+      "gps_sha": [
+        "3d085a501e4c0cdfdda2e993d52b1fed7e8d00513e47f92b490b31853333a493",
+        "3dfd6d1bfcf6c357094151ae5ef5e3350a75efa177e97323f20cfe49376110a0"
+      ]
+    },
+    {
+      "log": "LOG00107",
+      "raw_sha": "4b8b51e0b3a678957ba72b5e6c890fc7d0a0927bddccf111a8ecc11cd59a2055",
+      "date": "2025-04-28",
+      "datetime": "2025-04-28T06:20:13.978",
+      "home": [
+        392992743,
+        -6147909
+      ],
+      "members": [
+        "Speedybee DataSet/processed/GPS/Lap041_gps.csv",
+        "Speedybee DataSet/processed/GPS/Lap042_gps.csv"
+      ],
+      "lap_gap_s": 13.357304,
+      "gps_sha": [
+        "66e93cb2c5ad3420e8626c48d6964b50e716e92f0fd93200daa72cd801981f74",
+        "12bbbd3316fcb78c48c4485e5d44c1131b922f1c098d09918d49b546cd09d6f2"
+      ]
+    }
+  ]
+}

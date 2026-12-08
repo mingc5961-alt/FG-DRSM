@@ -1,0 +1,6 @@
+{
+  "version": "WCL-v6-20261208",
+  "lock": "WCL_v6_Freeze_20261208/formal_lock_v6.json",
+  "manifest": "WCL_v6_Freeze_20261208/formal_freeze_v6.sha256",
+  "manifest_sha256": "1f30522e4130ddeaaa226a161363413a8ab0534639907cb4799229e496443718"
+}

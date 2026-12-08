@@ -1,0 +1,210 @@
+{
+  "runs": [
+    {
+      "seed": 819974,
+      "scene": "R16",
+      "budget": 433,
+      "matched": 433,
+      "zero": 10,
+      "receipts_sha256": "2c77c8d59aeb9f1fd6e106f4358bc5318bccf9374c6aa4015c3cd75ab7904dc0"
+    },
+    {
+      "seed": 819974,
+      "scene": "R16",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "ea1eae850b72d70ed8aa2c5e61e210a4c725b5daf315c401fa1a83b664d9c9ba"
+    },
+    {
+      "seed": 819974,
+      "scene": "M8",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "b2f9a2c303d8a517c972d8b8ec1bccc9d30046f0f544211b08d2f96046f5eaa7"
+    },
+    {
+      "seed": 819974,
+      "scene": "M8",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "25506030af516e440e7c329384218080765d4f074bed67fd4faf54cf207c7182"
+    },
+    {
+      "seed": 819975,
+      "scene": "R16",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "21d8fb098e5d08680e38da0b504c8ca1437124944066b490de3e1f80881f221e"
+    },
+    {
+      "seed": 819975,
+      "scene": "R16",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "47099ecae4fb94c3f1778a16ce55c2ecdd2e5d0e85a16f816355f2c2a0f2d210"
+    },
+    {
+      "seed": 819975,
+      "scene": "M8",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "e34e368e1159df5885f21dfd00ba8a3a7c058b4cc273523b099f8dca193abcf6"
+    },
+    {
+      "seed": 819975,
+      "scene": "M8",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "2ff3e1f73279d69995ccf6af29ac55cd4c081d914ab23de4bfff8830b4f9076f"
+    },
+    {
+      "seed": 819976,
+      "scene": "R16",
+      "budget": 433,
+      "matched": 433,
+      "zero": 3,
+      "receipts_sha256": "ace6bf83f1ef83852a515cca383568186ce98a24563e05a022188e23130b8544"
+    },
+    {
+      "seed": 819976,
+      "scene": "R16",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "67132b13a842463aa219f623980ba0bb4f99ba5202629b0da16d992070f59ac1"
+    },
+    {
+      "seed": 819976,
+      "scene": "M8",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "db6797349a4fbbae06a4a1d16b45b299a61aba55bc4f08c625bbee4fb8f0e68c"
+    },
+    {
+      "seed": 819976,
+      "scene": "M8",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "bcc333f2f8f1244327f2d4595e05cf21b0816d7fa66819ce82a51080f26487f4"
+    },
+    {
+      "seed": 819977,
+      "scene": "R16",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "aecd3d2366f1af8c543202be42406619ccfb4b1c6428d381cba4c2e06ff4fd4e"
+    },
+    {
+      "seed": 819977,
+      "scene": "R16",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "6960a4942783fa92c51342cdae78bf2b8d20e731bcd78bfc185e625ebe441cdb"
+    },
+    {
+      "seed": 819977,
+      "scene": "M8",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "63457562733c9f2d9b18421a7c9d2bc978cd49492d24cff7d48ac68ccfef2a4a"
+    },
+    {
+      "seed": 819977,
+      "scene": "M8",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "047cb82c8665ccae57cc4542ad26162c24cbb36f7c9679455cd1451f93b0aba0"
+    },
+    {
+      "seed": 819978,
+      "scene": "R16",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "e7384ee4255a01b81d2e4087b0777f74b6eda88ae267b33af8890b5faec4c99a"
+    },
+    {
+      "seed": 819978,
+      "scene": "R16",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "eb6a8e7c4b8be470ed1eab65f262dd59dd5f95a1f652f5ce05ceb1a51f93837e"
+    },
+    {
+      "seed": 819978,
+      "scene": "M8",
+      "budget": 433,
+      "matched": 433,
+      "zero": 0,
+      "receipts_sha256": "67c23cd8a6fe2594a9113537b5d5b270fdc510449f310aa8a8a2ed2b50f4575f"
+    },
+    {
+      "seed": 819978,
+      "scene": "M8",
+      "budget": 849,
+      "matched": 849,
+      "zero": 0,
+      "receipts_sha256": "c9b1b8f7ddc2ce2c926273e9c3c59d07bc4a2a56673d14576a62a3747627f264"
+    }
+  ],
+  "receipts_matched": 12820,
+  "seed_range": [
+    819974,
+    819978
+  ],
+  "loaded_workspace_python": [
+    "outputs/IMM_v4_PlanA_20261207/centers/route_centers_a.py",
+    "outputs/IMM_v4_PlanA_20261207/gate/gate_plan_a.py",
+    "outputs/IMM_v4_PlanA_20261207/loop/closed.py",
+    "outputs/IMM_v4_PlanA_20261207/loop/fast_routes.py",
+    "outputs/IMM_v4_PlanA_20261207/loop/feedback.py",
+    "outputs/IMM_v4_PlanA_20261207/loop/old_service.py",
+    "outputs/IMM_v4_PlanA_20261207/loop/traffic.py",
+    "outputs/IMM_v4_PlanA_20261207/tube/m4.py",
+    "outputs/WCL_v4_\u4eff\u771f\u9a8c\u8bc1_20261207/branch/imm_position.py",
+    "outputs/WCL_v4_\u4eff\u771f\u9a8c\u8bc1_20261207/\u6362\u9aa8\u5e72/imm_paths.py",
+    "outputs/WCL_v5_Fix123/closed_grid.py",
+    "outputs/WCL_v5_Fix123/model.py",
+    "outputs/WCL_v5_Fix123/settled.py",
+    "outputs/WCL_v5_PathB_Stage2_Loop_20261208/pathb_edf_service.py",
+    "outputs/WCL_v6_Freeze_20261208/audit_validation.py",
+    "outputs/WCL_v6_Freeze_20261208/service_v6.py",
+    "outputs/\u53cc\u7a97\u53e3\u53cc\u8bb0\u5fc6\u670d\u52a1\u5668\u786e\u8ba4/scene_assignment.py",
+    "work/circleaudit/replay.py",
+    "work/latest-review/editions/g1-icc-server-20261128/source/g1-server-handoff/tools/aoi_reference.py",
+    "work/local_dec02_engine/engine.py",
+    "work/match_length_180/length_bank.py",
+    "work/nov29_cagent/routeclock_runs/confirm_0db/work/code/routeclock_refine/routeclock/__init__.py",
+    "work/nov29_cagent/routeclock_runs/confirm_0db/work/code/routeclock_refine/routeclock/config.py",
+    "work/nov29_cagent/routeclock_runs/confirm_0db/work/code/routeclock_refine/routeclock/geometry.py",
+    "work/nov29_cagent/routeclock_runs/confirm_0db/work/code/routeclock_refine/routeclock/radio.py",
+    "work/nov29_cagent/routeclock_runs/confirm_0db/work/code/routeclock_refine/routeclock/world.py",
+    "work/nov29_cagent/scenes.py",
+    "work/nov29_cagent/settings.py",
+    "work/phase_match/lap_phase.py",
+    "work/phase_match/retrieve.py",
+    "work/raw180/external.py",
+    "work/raw180/memory_model.py",
+    "work/raw180/score180.py",
+    "work/three_role_history/generate_candidates.py",
+    "work/twinpilot/pilot.py",
+    "work/twinpilot_geo/pilot_truth.py",
+    "work/wcl_baseline_pilot/tube/angle_tube.py",
+    "work/wcl_baseline_pilot/tube/kf_natural.py",
+    "work/wcl_baseline_pilot/tube/steered_kf.py"
+  ]
+}

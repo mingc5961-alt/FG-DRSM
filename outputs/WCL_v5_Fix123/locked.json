@@ -1,0 +1,315 @@
+{
+  "main_center": "historical_unsmoothed",
+  "hstar": 0,
+  "gate": "position",
+  "chronos": false,
+  "tube": "centered",
+  "source_groups": 4,
+  "cross": true,
+  "censor": false,
+  "online_aci": false,
+  "physical_pool": "same center, same centroid convention, same R",
+  "seed_dev": [
+    819965,
+    819966
+  ],
+  "seed_validation": [
+    819974,
+    819975,
+    819976,
+    819977,
+    819978
+  ],
+  "sparse_policy": "old-ps-0.05-1-alloc01",
+  "dev_meets_both": false,
+  "edges": [
+    {
+      "scene": "M8",
+      "method": "old/blind",
+      "target": 1.0,
+      "left": "old-blind-0.05-1-mixed",
+      "right": "old-blind-0.08-1-mixed",
+      "right_weight": 0.56625,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/blind",
+      "target": 1.0,
+      "left": "old-blind-0.05-1-mixed",
+      "right": "old-blind-0.05-1.5-mixed",
+      "right_weight": 0.22097560975609762,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/blind",
+      "target": 1.5,
+      "left": "old-blind-0.08-1-mixed",
+      "right": "old-blind-0.05-1.5-mixed",
+      "right_weight": 0.04360000000000004,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/blind",
+      "target": 1.5,
+      "left": "old-blind-0.05-1-mixed",
+      "right": "old-blind-0.05-1.5-mixed",
+      "right_weight": 0.416829268292683,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/ps",
+      "target": 1.0,
+      "left": "old-ps-0.05-1-mixed",
+      "right": "old-ps-0.08-1-mixed",
+      "right_weight": 0.05300000000000004,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/ps",
+      "target": 1.0,
+      "left": "old-ps-0.02-1-mixed",
+      "right": "old-ps-0.08-1-mixed",
+      "right_weight": 0.3235714285714286,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/ps",
+      "target": 1.5,
+      "left": "old-ps-0.05-1-mixed",
+      "right": "old-ps-0.08-1-mixed",
+      "right_weight": 0.45450000000000007,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/ps",
+      "target": 1.5,
+      "left": "old-ps-0.02-1-mixed",
+      "right": "old-ps-0.05-1.5-mixed",
+      "right_weight": 0.20841463414634148,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/strat",
+      "target": 1.0,
+      "left": "old-strat-0.02-1-mixed",
+      "right": "old-strat-0.05-1-mixed",
+      "right_weight": 0.3373333333333334,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/strat",
+      "target": 1.0,
+      "left": "old-strat-0.01-1-mixed",
+      "right": "old-strat-0.05-1-mixed",
+      "right_weight": 0.5481818181818183,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/strat",
+      "target": 1.5,
+      "left": "old-strat-0.02-1-mixed",
+      "right": "old-strat-0.05-1-mixed",
+      "right_weight": 0.8726666666666668,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "old/strat",
+      "target": 1.5,
+      "left": "old-strat-0.02-1-mixed",
+      "right": "old-strat-0.08-1-mixed",
+      "right_weight": 0.3192682926829268,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "smooth/ps",
+      "target": 1.0,
+      "left": "smooth-ps-0.03-1-mixed",
+      "right": "smooth-ps-0.05-1-mixed",
+      "right_weight": 0.01200000000000005,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "smooth/ps",
+      "target": 1.0,
+      "left": "smooth-ps-0.01-1-mixed",
+      "right": "smooth-ps-0.08-1-mixed",
+      "right_weight": 0.5180645161290323,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "smooth/ps",
+      "target": 1.5,
+      "left": "smooth-ps-0.05-1-mixed",
+      "right": "smooth-ps-0.08-1-mixed",
+      "right_weight": 0.30900000000000016,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "M8",
+      "method": "smooth/ps",
+      "target": 1.5,
+      "left": "smooth-ps-0.02-1-mixed",
+      "right": "smooth-ps-0.05-1.5-mixed",
+      "right_weight": 0.1072950819672131,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/blind",
+      "target": 1.0,
+      "left": "old-blind-0.08-1-mixed",
+      "right": "old-blind-0.05-1.5-mixed",
+      "right_weight": 0.37875000000000003,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/blind",
+      "target": 1.0,
+      "left": "old-blind-0.05-1-mixed",
+      "right": "old-blind-0.05-1.5-mixed",
+      "right_weight": 0.5266666666666667,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/blind",
+      "target": 1.5,
+      "left": "old-blind-0.08-1-mixed",
+      "right": "old-blind-0.05-1.5-mixed",
+      "right_weight": 0.880625,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/blind",
+      "target": 1.5,
+      "left": "old-blind-0.08-1-mixed",
+      "right": "old-blind-0.05-2.25-mixed",
+      "right_weight": 0.17182926829268294,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/ps",
+      "target": 1.0,
+      "left": "old-ps-0.08-1-mixed",
+      "right": "old-ps-0.05-1.5-mixed",
+      "right_weight": 0.03212121212121214,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/ps",
+      "target": 1.0,
+      "left": "old-ps-0.05-1-mixed",
+      "right": "old-ps-0.05-1.5-mixed",
+      "right_weight": 0.23952380952380956,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/ps",
+      "target": 1.5,
+      "left": "old-ps-0.08-1-mixed",
+      "right": "old-ps-0.05-1.5-mixed",
+      "right_weight": 0.27545454545454545,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/ps",
+      "target": 1.5,
+      "left": "old-ps-0.05-1-mixed",
+      "right": "old-ps-0.05-1.5-mixed",
+      "right_weight": 0.43071428571428577,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/strat",
+      "target": 1.0,
+      "left": "old-strat-0.05-1-mixed",
+      "right": "old-strat-0.08-1-mixed",
+      "right_weight": 0.4511111111111112,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/strat",
+      "target": 1.0,
+      "left": "old-strat-0.02-1-mixed",
+      "right": "old-strat-0.05-1.5-mixed",
+      "right_weight": 0.3422727272727273,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/strat",
+      "target": 1.5,
+      "left": "old-strat-0.08-1-mixed",
+      "right": "old-strat-0.05-1.5-mixed",
+      "right_weight": 0.1287500000000001,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "old/strat",
+      "target": 1.5,
+      "left": "old-strat-0.05-1-mixed",
+      "right": "old-strat-0.05-1.5-mixed",
+      "right_weight": 0.3663636363636364,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "smooth/ps",
+      "target": 1.0,
+      "left": "smooth-ps-0.05-1-mixed",
+      "right": "smooth-ps-0.08-1-mixed",
+      "right_weight": 0.38923076923076927,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "smooth/ps",
+      "target": 1.0,
+      "left": "smooth-ps-0.03-1-mixed",
+      "right": "smooth-ps-0.05-1.5-mixed",
+      "right_weight": 0.13522388059701493,
+      "kind": "wide_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "smooth/ps",
+      "target": 1.5,
+      "left": "smooth-ps-0.08-1-mixed",
+      "right": "smooth-ps-0.05-1.5-mixed",
+      "right_weight": 0.001800000000000007,
+      "kind": "dev_edges"
+    },
+    {
+      "scene": "R16",
+      "method": "smooth/ps",
+      "target": 1.5,
+      "left": "smooth-ps-0.05-1-mixed",
+      "right": "smooth-ps-0.05-1.5-mixed",
+      "right_weight": 0.2077777777777778,
+      "kind": "wide_edges"
+    }
+  ]
+}

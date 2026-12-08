@@ -1,0 +1,18 @@
+{
+  "paid": 1698,
+  "registered": 288,
+  "hold_comparisons": 2592,
+  "seed": 819974,
+  "scenes": [
+    "R16",
+    "M8"
+  ],
+  "max_abs_error": {
+    "mu_kf": 0.0,
+    "var_kf": 0.0,
+    "base": 0.0,
+    "hold": 0.0,
+    "center": 0.0
+  },
+  "passed": true
+}

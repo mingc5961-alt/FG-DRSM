@@ -1,0 +1,3 @@
+.server-cache/
+__pycache__/
+*.restore-partial

@@ -1,0 +1,28 @@
+{
+  "version": "WCL-v5-20261208",
+  "stage": "formal-confirmation",
+  "budgets": [433, 849],
+  "deployment": {"center": "old", "arm": "ps", "alpha": 0.05, "scale": 1.0, "calibration": "mixed"},
+  "center_settings": {"hstar": 0, "feedback": "position", "chronos": false},
+  "tube_settings": {"centered": true, "sources": 4, "cross": true, "censor": false, "online_aci": false},
+  "paired_parent_seeds_inclusive": [821100, 821147],
+  "scenes": ["R16", "M8"],
+  "seconds": 180,
+  "offered_mbps": 650,
+  "scheduler": "EDF",
+  "849": {
+    "arms": ["old/ps", "old/blind", "old/strat"],
+    "grid_alpha_scale": [[0.01,1],[0.02,1],[0.03,1],[0.05,1],[0.08,1],[0.05,0.65],[0.05,1.5],[0.05,2.25],[0.05,3.5]],
+    "fixed_nominal_alpha": [0.03,0.05],
+    "fixed_scale": 1,
+    "equal_empirical_risk_pct": [1.0,1.5],
+    "primary_comparator": "old/blind"
+  },
+  "433": {
+    "comparator": "old-ps-0.05-1-strict_dense",
+    "max_zero_receipts": 0,
+    "max_scenario_mean_risk_pct": 5,
+    "min_paired_throughput_ci_lower_exclusive_mbps": 0
+  },
+  "ci": {"unit": "paired_parent_seed", "repetitions": 4000, "seed": 12072026, "level": 0.95}
+}

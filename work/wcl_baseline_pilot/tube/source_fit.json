@@ -1,0 +1,10 @@
+{
+  "unique_source_prefixes": 216,
+  "simultaneous_knot_coverage": 0.9,
+  "scales": {
+    "Tube_prior": 7.963519663512844,
+    "Tube_ext": 7.963519663512844,
+    "Tube_local": 7.963519663512844,
+    "Tube_dual": 7.963519663512844
+  }
+}

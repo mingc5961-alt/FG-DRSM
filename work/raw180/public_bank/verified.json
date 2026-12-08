@@ -1,0 +1,14 @@
+{
+  "flights": 16384,
+  "anchors": 81,
+  "dt": 0.02,
+  "source_assets": {
+    "bank-flights-01.tar.zst": "7c90776c54f268580f7efa97ec89c4b9df23090e7843c4c6680ba3c390155a22",
+    "bank-flights-02.tar.zst": "0fba71ffe3f3f4331a17fa75c650ad1ed5a5802e1bcd04c9d9227cdeb34edfdd",
+    "bank-flights-03.tar.zst": "344f8eecf8c54a38f8d584afcb42cb1d4d93740af494f95c4c18bd6a40fb7fb0",
+    "bank-flights-04.tar.zst": "3ee2f41735ecad3b0ff98c70c1f7575273c520852015b30cd4ffcb55a2613436",
+    "bank-index.tar.zst": "1e9f7d00b91e6e19aba17c9824e812fab937c2ba110a838f98a14260ab97ea52"
+  },
+  "version": "v3-geometry-and-sortie-1",
+  "per_sortie_hashes_verified": 16384
+}
