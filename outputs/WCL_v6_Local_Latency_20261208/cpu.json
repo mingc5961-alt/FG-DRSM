@@ -1,0 +1,7 @@
+{
+  "Name": "11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz",
+  "MaxClockSpeed": 3110,
+  "CurrentClockSpeed": 3110,
+  "NumberOfCores": 4,
+  "NumberOfLogicalProcessors": 8
+}

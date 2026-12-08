@@ -1,0 +1,118 @@
+{
+  "arm": "KF_plan_width_natural",
+  "iteration": 1,
+  "affinity": [
+    7
+  ],
+  "gc_enabled": true,
+  "pre_samples": [
+    {
+      "system_pct": 17.0,
+      "by_core_pct": [
+        12.1,
+        7.9,
+        25.8,
+        19.7,
+        19.0,
+        15.6,
+        23.1,
+        12.3
+      ]
+    },
+    {
+      "system_pct": 9.4,
+      "by_core_pct": [
+        12.3,
+        3.1,
+        13.8,
+        15.4,
+        6.1,
+        4.7,
+        13.6,
+        6.2
+      ]
+    }
+  ],
+  "after": {
+    "system_pct": 20.7,
+    "by_core_pct": [
+      33.3,
+      16.9,
+      20.0,
+      20.0,
+      15.6,
+      16.9,
+      19.7,
+      22.7
+    ]
+  },
+  "matched_input_and_center": 5094,
+  "matched_v6_hold": null,
+  "replay": [
+    {
+      "seed": 819974,
+      "scene": "R16",
+      "n": 849,
+      "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+    },
+    {
+      "seed": 819974,
+      "scene": "M8",
+      "n": 849,
+      "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+    },
+    {
+      "seed": 819975,
+      "scene": "R16",
+      "n": 849,
+      "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+    },
+    {
+      "seed": 819975,
+      "scene": "M8",
+      "n": 849,
+      "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+    },
+    {
+      "seed": 819976,
+      "scene": "R16",
+      "n": 849,
+      "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+    },
+    {
+      "seed": 819976,
+      "scene": "M8",
+      "n": 849,
+      "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+    }
+  ],
+  "warmup": 256,
+  "process_peak_working_set_MiB": 3558.79296875,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+      "version": "0.3.34.106.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.1.1",
+  "psutil": "7.2.2"
+}

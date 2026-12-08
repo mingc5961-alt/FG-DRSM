@@ -1,0 +1,1065 @@
+{
+  "cpu": {
+    "Name": "11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz",
+    "MaxClockSpeed": 3110,
+    "CurrentClockSpeed": 3110,
+    "NumberOfCores": 4,
+    "NumberOfLogicalProcessors": 8
+  },
+  "power_mode": "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+  "windows": "Windows-11-10.0.26300-SP0",
+  "logical_cpu": 7,
+  "affinity_allowed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "before": {
+    "system_pct": 9.3,
+    "by_core_pct": [
+      19.7,
+      4.6,
+      12.1,
+      10.9,
+      4.7,
+      6.2,
+      10.9,
+      4.7
+    ]
+  },
+  "historical_chronos_total": {
+    "mode": "chronos",
+    "component": "total",
+    "n": "1056",
+    "mean_ms": "390.0764926136364",
+    "p50_ms": "368.89245",
+    "p95_ms": "542.5492750000001",
+    "rss_median_MiB": "3294.427734375",
+    "rss_peak_MiB": "3649.48046875",
+    "cpu_id": "7"
+  },
+  "order": [
+    {
+      "arm": "KF-PS-Centered",
+      "iteration": 1,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 18.2,
+          "by_core_pct": [
+            25.8,
+            6.3,
+            17.2,
+            23.4,
+            20.3,
+            12.5,
+            20.6,
+            18.8
+          ]
+        },
+        {
+          "system_pct": 12.4,
+          "by_core_pct": [
+            24.6,
+            6.2,
+            7.8,
+            9.4,
+            18.5,
+            14.9,
+            10.6,
+            6.2
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 12.1,
+        "by_core_pct": [
+          20.6,
+          6.2,
+          12.3,
+          12.3,
+          15.6,
+          4.7,
+          12.3,
+          12.3
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": 5094,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3559.1953125,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "Old-PS",
+      "iteration": 1,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 15.0,
+          "by_core_pct": [
+            26.9,
+            10.9,
+            14.1,
+            18.5,
+            12.3,
+            18.2,
+            10.8,
+            7.8
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 28.7,
+        "by_core_pct": [
+          28.1,
+          23.1,
+          31.8,
+          34.8,
+          30.8,
+          24.2,
+          24.6,
+          32.3
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": null,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3559.6171875,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "KF_plan_width_natural",
+      "iteration": 1,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 17.0,
+          "by_core_pct": [
+            12.1,
+            7.9,
+            25.8,
+            19.7,
+            19.0,
+            15.6,
+            23.1,
+            12.3
+          ]
+        },
+        {
+          "system_pct": 9.4,
+          "by_core_pct": [
+            12.3,
+            3.1,
+            13.8,
+            15.4,
+            6.1,
+            4.7,
+            13.6,
+            6.2
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 20.7,
+        "by_core_pct": [
+          33.3,
+          16.9,
+          20.0,
+          20.0,
+          15.6,
+          16.9,
+          19.7,
+          22.7
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": null,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3558.79296875,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "Old-PS",
+      "iteration": 2,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 25.4,
+          "by_core_pct": [
+            43.1,
+            15.6,
+            20.0,
+            19.0,
+            29.2,
+            23.4,
+            25.8,
+            24.6
+          ]
+        },
+        {
+          "system_pct": 9.5,
+          "by_core_pct": [
+            15.2,
+            6.2,
+            9.4,
+            6.2,
+            12.5,
+            9.4,
+            4.7,
+            12.1
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 22.5,
+        "by_core_pct": [
+          24.2,
+          12.3,
+          26.6,
+          26.6,
+          26.6,
+          20.3,
+          21.9,
+          21.5
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": null,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3559.6015625,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "KF_plan_width_natural",
+      "iteration": 2,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 14.9,
+          "by_core_pct": [
+            27.9,
+            10.8,
+            16.9,
+            20.3,
+            17.2,
+            12.5,
+            7.8,
+            4.7
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 10.6,
+        "by_core_pct": [
+          17.9,
+          6.2,
+          6.2,
+          10.8,
+          6.2,
+          10.8,
+          15.4,
+          10.9
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": null,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3559.3125,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "KF-PS-Centered",
+      "iteration": 2,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 7.3,
+          "by_core_pct": [
+            20.6,
+            1.6,
+            9.4,
+            3.1,
+            10.8,
+            4.6,
+            6.2,
+            1.5
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 10.8,
+        "by_core_pct": [
+          17.9,
+          6.2,
+          9.4,
+          10.9,
+          9.4,
+          4.7,
+          21.2,
+          6.2
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": 5094,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3559.66015625,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "KF_plan_width_natural",
+      "iteration": 3,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 10.4,
+          "by_core_pct": [
+            10.8,
+            7.9,
+            15.9,
+            6.2,
+            7.9,
+            12.5,
+            7.8,
+            12.3
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 34.5,
+        "by_core_pct": [
+          33.3,
+          30.8,
+          32.3,
+          41.8,
+          30.8,
+          36.9,
+          37.5,
+          32.8
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": null,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3558.91015625,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "KF-PS-Centered",
+      "iteration": 3,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 12.7,
+          "by_core_pct": [
+            15.2,
+            6.2,
+            18.5,
+            20.0,
+            13.8,
+            13.6,
+            7.8,
+            6.2
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 9.9,
+        "by_core_pct": [
+          14.1,
+          3.1,
+          16.9,
+          12.3,
+          9.2,
+          10.9,
+          7.8,
+          4.7
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": 5094,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3559.16796875,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    },
+    {
+      "arm": "Old-PS",
+      "iteration": 3,
+      "affinity": [
+        7
+      ],
+      "gc_enabled": true,
+      "pre_samples": [
+        {
+          "system_pct": 21.5,
+          "by_core_pct": [
+            29.9,
+            16.9,
+            29.4,
+            24.2,
+            24.2,
+            15.6,
+            15.4,
+            15.4
+          ]
+        },
+        {
+          "system_pct": 11.1,
+          "by_core_pct": [
+            13.6,
+            6.2,
+            17.2,
+            10.9,
+            18.8,
+            3.1,
+            7.8,
+            10.9
+          ]
+        }
+      ],
+      "after": {
+        "system_pct": 13.7,
+        "by_core_pct": [
+          14.9,
+          1.6,
+          20.0,
+          15.6,
+          14.1,
+          14.1,
+          24.2,
+          4.6
+        ]
+      },
+      "matched_input_and_center": 5094,
+      "matched_v6_hold": null,
+      "replay": [
+        {
+          "seed": 819974,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "45a7b08bbbd3de3c8a3e01353ba423479c85a52e95098a3878bba6f812f728f8"
+        },
+        {
+          "seed": 819974,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "753ba8984e679d87561c73d9d6105210185cdb44519de590d997add5a17461e2"
+        },
+        {
+          "seed": 819975,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "f07588a78eff01860f5f5f27471299b8b6de1d1883bfce5ed623e292e1d14901"
+        },
+        {
+          "seed": 819975,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "d807aa954896daaebd2015f68bbcbf0b85f5f053b6537f9f8f8ad2de74b18a30"
+        },
+        {
+          "seed": 819976,
+          "scene": "R16",
+          "n": 849,
+          "sha256": "fdf7debd1adfa03fd47be81be0eee792adb48da09635c1056ae262575eabd9f8"
+        },
+        {
+          "seed": 819976,
+          "scene": "M8",
+          "n": 849,
+          "sha256": "4842e0cb3173accaf8b2b8ee84378722612cb75405fa1b66a3e67bb0d9631976"
+        }
+      ],
+      "warmup": 256,
+      "process_peak_working_set_MiB": 3560.04296875,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+          "version": "0.3.34.106.0",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\低空论文\\routeclock_platform_20261113\\.venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+          "version": "0.3.31.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ],
+      "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.1",
+      "psutil": "7.2.2"
+    }
+  ],
+  "conditions": "serial fresh interpreter per arm per round; default GC; same pinned core",
+  "after": {
+    "system_pct": 37.7,
+    "by_core_pct": [
+      36.9,
+      33.3,
+      46.9,
+      38.5,
+      41.8,
+      34.8,
+      33.8,
+      35.9
+    ]
+  }
+}

@@ -2,6 +2,20 @@
 
 模型为 `KF-PS-Centered`，使用未平滑的旧 IMM 中心、在线 CV-KF 动态误差底座、平坦时距剖面和双源路线记忆。仓库保留工作区的原始相对路径。代码、计划与轻量表格可直接浏览；大型数组、轨迹和逐笔回执通过 [GitHub 数据 Release](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-v6-server-20261208) 分片分发。
 
+## 本机单核 CPU 延迟（WCL Table V）
+
+在 Intel Core i5-11300H 的逻辑核 7 上，三个入口重放相同的 5,094 笔 EDF 定位（3 个验证种子 × R16/M8 × 849 笔）。每个入口测量三轮，表中分位数按全部 15,282 次更新汇总。
+
+| 入口 | 平均耗时（ms） | P95（ms） | P99（ms） | 超过 20 ms |
+|---|---:|---:|---:|---:|
+| KF-PS-Centered | 6.33 | 8.98 | 13.96 | 9 笔 |
+| Old-PS | 6.51 | 9.84 | 14.65 | 23 笔 |
+| KF_plan_width_natural | 5.92 | 9.82 | 14.94 | 33 笔 |
+
+历史 v5 加入冻结 Chronos-2 第四候选后，同机同核的整次更新 P95 为 542.55 ms。该历史值来自 1,056 笔轮询更新，测试时有并发诊断作业。[历史原表](outputs/WCL_v5_PreUnseal_Check_20261208/cpu_latency.csv)
+
+[完整报告与 Table V](outputs/WCL_v6_Local_Latency_20261208/REPORT.md) · [按轮次、场景与组件统计](outputs/WCL_v6_Local_Latency_20261208/summary.csv) · [运行环境](outputs/WCL_v6_Local_Latency_20261208/runtime_env.json) · [逐笔计时与复现脚本](outputs/WCL_v6_Local_Latency_20261208/)
+
 ## Linux 服务器还原
 
 使用 Python 3.11 或更高版本。还原脚本使用 Python 标准库，系统安装 curl 时优先用它下载，按分片和原文件逐级核对 SHA-256。请预留约 8 GB 磁盘空间。
