@@ -1,0 +1,11 @@
+{
+  "panel": "AMOVFLY-UavY_P0A30S2_2-past_days_only",
+  "prefixes": 49,
+  "max_abs_error": {
+    "position_m_3s": 0.0,
+    "angle_deg_3s": 0.0,
+    "beam_pass_pct_3s": 0.0,
+    "life_s": 0.0,
+    "hold": 0.0
+  }
+}

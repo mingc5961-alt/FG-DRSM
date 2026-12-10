@@ -1,0 +1,37 @@
+{
+  "seed": 12072026,
+  "bootstrap": 4000,
+  "tables": {
+    "m8_fixed_configurations": 44,
+    "center": 4509,
+    "open_nominal": 4575,
+    "open_equal_risk": 3660,
+    "closed_nominal": 354,
+    "closed_equal_risk": 248,
+    "real_link": 1500,
+    "budget_nominal": 180,
+    "budget_equal_risk": 240,
+    "delay_sensitivity": 126,
+    "protocol_centers": 174,
+    "protocol_horizons": 196,
+    "protocol_radio": 240,
+    "cpu_latency": 42,
+    "delay_vs_zero": 126,
+    "charged_ledger": 24,
+    "closed_zhang_orders": 144
+  },
+  "figures": [
+    "budget.pdf",
+    "budget.png",
+    "center_accuracy_latency.pdf",
+    "center_accuracy_latency.png",
+    "closed_pareto.pdf",
+    "closed_pareto.png",
+    "real_horizon.pdf",
+    "real_horizon.png",
+    "real_link_goodput.pdf",
+    "real_link_goodput.png",
+    "source_ablation.pdf",
+    "source_ablation.png"
+  ]
+}

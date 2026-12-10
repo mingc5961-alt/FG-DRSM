@@ -1,0 +1,16 @@
+state/numeric_runtime/
+state/mpl/
+state/runner.lock
+*.tmp
+__pycache__/
+*.pyc
+*.log
+state/published.json
+E1/fixed_prefix/
+E1/clocks/
+E1/aci/
+E1/clock_1s/
+wireless/
+E2/**/*.npz
+E2/*/*/*/*/*.json
+state/display.lock

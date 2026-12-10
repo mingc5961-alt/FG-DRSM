@@ -1,0 +1,9 @@
+{
+  "device": "cuda:0",
+  "max_abs": 0.0,
+  "lengths": [
+    2,
+    7,
+    4
+  ]
+}

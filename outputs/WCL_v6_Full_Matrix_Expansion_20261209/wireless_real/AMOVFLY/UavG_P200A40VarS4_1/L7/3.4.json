@@ -1,0 +1,19 @@
+{
+  "scene": "AMOVFLY",
+  "unit": "UavG_P200A40VarS4_1",
+  "method": "L7",
+  "cadence_s": 3.4,
+  "protocols": [
+    "past_days_other_uav",
+    "past_days_only",
+    "sim_bank",
+    "LODO"
+  ],
+  "duration_s": 180.0,
+  "net_mbps": 40.006597222222226,
+  "spectral_efficiency": 0.10001649305555556,
+  "transmit_s": 19.640000000000057,
+  "tx_unlock_pct": 0.0,
+  "mean_tx_bler": 7.583390939502921e-05,
+  "duty_pct": 10.911111111111143
+}

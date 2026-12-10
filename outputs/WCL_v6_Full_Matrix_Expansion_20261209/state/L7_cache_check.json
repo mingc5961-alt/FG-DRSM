@@ -1,0 +1,7 @@
+{
+  "worlds": 96,
+  "requests": 81504,
+  "guaranteed_delay_ms": 182.9,
+  "zero_delay_max_abs": 0,
+  "formal_E5_latency_used": false
+}

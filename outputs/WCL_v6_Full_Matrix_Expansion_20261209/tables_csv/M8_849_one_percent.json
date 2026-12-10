@@ -1,0 +1,10 @@
+{
+  "empirical_hull_at_one_pct_mbps": 580.2423596116039,
+  "best_single_config_le_one_pct": {
+    "alpha": 0.015,
+    "scale": 0.95,
+    "risk_pct": 0.435865504358655,
+    "net_mbps": 536.9291407171451,
+    "method": "L0"
+  }
+}

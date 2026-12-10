@@ -1,0 +1,142 @@
+{
+  "compared_scalar_counts": {
+    "C0": 156096,
+    "T0": 351216,
+    "T1_2A": 351216,
+    "T6": 351216,
+    "T9": 351216,
+    "T2_2A": 705024,
+    "C1": 82944,
+    "C2": 82944,
+    "C3_async": 82944
+  },
+  "max_abs_error": {
+    "C0": 0,
+    "T0": 0,
+    "T1_2A": 0,
+    "T6": 0,
+    "T9": 0,
+    "T2_2A": 0,
+    "C1": 0,
+    "C2": 0,
+    "C3_async": 0
+  },
+  "revised_methods": [
+    "T3 Zhang 移动波束适配版首笔回退",
+    "T4 v6 动态特征"
+  ],
+  "absolute_tolerance": 1e-09,
+  "feature_alignment": {
+    "unique_prefixes": 1440,
+    "features": 635,
+    "max_abs": 8.847367283237872e-12,
+    "development": [
+      {
+        "file": "M8-819970-849.npz",
+        "n": 272,
+        "max_abs": 4.090859595518026e-13
+      },
+      {
+        "file": "M8-819971-849.npz",
+        "n": 272,
+        "max_abs": 9.031664305325648e-13
+      },
+      {
+        "file": "M8-819972-433.npz",
+        "n": 208,
+        "max_abs": 8.847367283237872e-12
+      },
+      {
+        "file": "M8-819973-433.npz",
+        "n": 208,
+        "max_abs": 1.322830733840874e-13
+      },
+      {
+        "file": "R16-819970-849.npz",
+        "n": 272,
+        "max_abs": 3.4092867418067385e-13
+      },
+      {
+        "file": "R16-819971-849.npz",
+        "n": 272,
+        "max_abs": 2.6682128728694465e-13
+      },
+      {
+        "file": "R16-819972-433.npz",
+        "n": 208,
+        "max_abs": 2.460254222569347e-12
+      },
+      {
+        "file": "R16-819973-433.npz",
+        "n": 208,
+        "max_abs": 5.537792446830281e-13
+      }
+    ]
+  },
+  "closed_loop": {
+    "L0": {
+      "rows": 336,
+      "max_abs": {
+        "load_650_mbps": 0.0,
+        "risk_pct": 0.0,
+        "effective_s": 0.0,
+        "capacity_mbps": 0.0
+      }
+    },
+    "L1": {
+      "rows": 96,
+      "max_abs": {
+        "load_650_mbps": 0.0,
+        "risk_pct": 0.0,
+        "effective_s": 0.0,
+        "capacity_mbps": 0.0
+      }
+    },
+    "L8": {
+      "rows": 96,
+      "max_abs": {
+        "load_650_mbps": 0.0,
+        "risk_pct": 0.0,
+        "effective_s": 0.0,
+        "capacity_mbps": 0.0
+      }
+    }
+  },
+  "E0": {
+    "sim": {
+      "panel": "R16-821100",
+      "prefixes": 144,
+      "max_abs_error": {
+        "position_m_3s": 0.0,
+        "angle_deg_3s": 0.0,
+        "beam_pass_pct_3s": 0.0,
+        "life_s": 0.0,
+        "hold": 0.0
+      }
+    },
+    "loop": {
+      "receipts": 849,
+      "receipt_max_abs_error": 0.0,
+      "radio_max_abs_error": {
+        "capacity_mbps": 0.0,
+        "load_150_mbps": 0.0,
+        "load_650_mbps": 0.0,
+        "load_1400_mbps": 0.0,
+        "offered_150_mbps": 0.0,
+        "offered_650_mbps": 0.0,
+        "offered_1400_mbps": 0.0
+      }
+    },
+    "real": {
+      "panel": "AMOVFLY-UavY_P0A30S2_2-past_days_only",
+      "prefixes": 49,
+      "max_abs_error": {
+        "position_m_3s": 0.0,
+        "angle_deg_3s": 0.0,
+        "beam_pass_pct_3s": 0.0,
+        "life_s": 0.0,
+        "hold": 0.0
+      }
+    }
+  }
+}

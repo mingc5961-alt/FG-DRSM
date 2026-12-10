@@ -1,0 +1,9 @@
+{
+  "samples": 100,
+  "warmup": 10,
+  "elapsed_mean_ms": 1.68036034,
+  "p50_ms": 1.6703065,
+  "p95_ms": 1.72624,
+  "max_ms": 2.481719,
+  "disk": "same /data filesystem, warm page cache, no fsync"
+}

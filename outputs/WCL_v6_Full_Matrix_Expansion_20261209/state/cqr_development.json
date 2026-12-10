@@ -1,0 +1,19 @@
+{
+  "stage": "development_only",
+  "center": "C0",
+  "features": 551,
+  "seeds": [
+    819970,
+    819971,
+    819972,
+    819973
+  ],
+  "train_prefixes": 1008,
+  "calibration_prefixes": 432,
+  "train_keys_sha256": "f0273267a45cbcd78dd6393e88831b9de1430c103df5530029e491ee5221e533",
+  "calibration_keys_sha256": "5f0d1af891d6fd13d42a4b9e5a05d223785d3978269d20e4ea6fb96c26faaf54",
+  "split_group": "seed,uid",
+  "alpha": 0.05,
+  "finite_sample_rank": 412,
+  "lower_bound_subtract_s": 0.8188176834285843
+}

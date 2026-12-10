@@ -1,0 +1,11 @@
+{
+  "panel": "R16-821100",
+  "prefixes": 144,
+  "max_abs_error": {
+    "position_m_3s": 0.0,
+    "angle_deg_3s": 0.0,
+    "beam_pass_pct_3s": 0.0,
+    "life_s": 0.0,
+    "hold": 0.0
+  }
+}

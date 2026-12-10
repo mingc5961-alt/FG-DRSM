@@ -1,0 +1,32 @@
+{
+  "base_commit": "58d10010d059566af70c4fa19da72314a170757a",
+  "python": "/data/miniconda/envs/torch/bin/python",
+  "version": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "3.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "lightgbm": "4.6.0",
+    "matplotlib": "3.10.8",
+    "torch": "2.10.0+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.16.0",
+    "peft": "0.18.1",
+    "chronos-forecasting": "2.3.2",
+    "tabpfn": "10.3.0"
+  },
+  "archive_replay_overlay": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  },
+  "cuda_smoke": "NVIDIA GeForce RTX 3060, 12288 MiB, 595.112.07",
+  "cpu_quota": "1000000 100000",
+  "cpu_workers": 8,
+  "amovfly_dir": "/data/coding/FG-DRSM/datasets/multilap_audit",
+  "models": [
+    "amazon/chronos-2",
+    "Prior-Labs/TabPFN-v2-reg"
+  ]
+}

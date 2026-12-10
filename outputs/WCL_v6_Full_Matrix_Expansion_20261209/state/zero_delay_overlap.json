@@ -1,0 +1,11 @@
+{
+  "scene": "R16",
+  "seed": 821100,
+  "method": "L0",
+  "differences": {
+    "risk_pct": 0.0,
+    "effective_s": 0.0,
+    "capacity_mbps": 0.0,
+    "load_650_mbps": 0.0
+  }
+}

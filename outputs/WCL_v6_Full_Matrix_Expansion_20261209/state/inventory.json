@@ -1,0 +1,10 @@
+{
+  "amov_raw_hashes_ok": 181,
+  "amov_dates": 17,
+  "idf_logs": 18,
+  "idf_main_dates": 8,
+  "donors": 16384,
+  "calibration_prefixes": 1440,
+  "calibration_key_sha256": "0fb00f4ec5e9e3c70a33765d2058faabf33077e0adc365ecef6152380cb46481",
+  "formal_world_files_present": 96
+}

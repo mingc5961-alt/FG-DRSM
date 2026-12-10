@@ -1,0 +1,18 @@
+{
+  "scene": "IDF_DS",
+  "unit": "LOG00012",
+  "method": "L7",
+  "cadence_s": 6.7,
+  "protocols": [
+    "past_days_only",
+    "LODO",
+    "sim_bank"
+  ],
+  "duration_s": 847.4573089999999,
+  "net_mbps": 40.49179649812307,
+  "spectral_efficiency": 0.10122949124530768,
+  "transmit_s": 184.17551900000018,
+  "tx_unlock_pct": 0.7826132418826458,
+  "mean_tx_bler": 0.08064108276521684,
+  "duty_pct": 21.73271940002823
+}

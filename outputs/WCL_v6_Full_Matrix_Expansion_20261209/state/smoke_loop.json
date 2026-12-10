@@ -1,0 +1,13 @@
+{
+  "receipts": 849,
+  "receipt_max_abs_error": 0.0,
+  "radio_max_abs_error": {
+    "capacity_mbps": 0.0,
+    "load_150_mbps": 0.0,
+    "load_650_mbps": 0.0,
+    "load_1400_mbps": 0.0,
+    "offered_150_mbps": 0.0,
+    "offered_650_mbps": 0.0,
+    "offered_1400_mbps": 0.0
+  }
+}

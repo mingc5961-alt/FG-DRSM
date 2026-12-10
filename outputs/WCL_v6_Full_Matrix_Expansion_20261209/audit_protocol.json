@@ -1,0 +1,94 @@
+{
+  "acceptance": {
+    "simulation": [
+      "C0",
+      "T0",
+      "L0"
+    ],
+    "real": [
+      "C0",
+      "T0"
+    ],
+    "first_real_L0": "E3B"
+  },
+  "T3_L4": {
+    "method": "Zhang BAB-AR 移动波束适配版",
+    "first": "frozen Natural KF nominal 5%",
+    "second": "constant angular velocity",
+    "third_and_later": "angular velocity and acceleration",
+    "report_order": [
+      "1",
+      "2",
+      "3+",
+      "all"
+    ],
+    "historical_comparison": "撤回旧版含首笔数值断层的领先 Zhang 1 秒以上结论，等待修正后配对结果。"
+  },
+  "T4_T5a_L5": {
+    "feature_source": "v6 online CV-KF A, P, S, mu0, dynamic covariance and dual-source statistics",
+    "split": "development-only 70/30 grouped by seed and UID",
+    "calibration": "source-specific finite rank with frozen mixed fallback weights"
+  },
+  "AMOVFLY": {
+    "protocols": [
+      "past_days_only",
+      "past_days_other_uav",
+      "LODO",
+      "sim_bank"
+    ],
+    "past_days_only": "过往日期机队历史航迹库",
+    "cross_uav_inference": "past_days_other_uav"
+  },
+  "E3A_fine_grid": {
+    "scene": "M8",
+    "budget": 849,
+    "seeds": [
+      821100,
+      821147
+    ],
+    "alpha": 0.015,
+    "scales": [
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "selection": "预先固定，不用封存种子反馈调节",
+    "report": [
+      "等经验风险上凸前沿插值",
+      "实测风险不超过 1% 的单一配置最大净吞吐"
+    ]
+  },
+  "E3A_latency": {
+    "budget": 849,
+    "alpha": 0.05,
+    "arms": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L5-CQR",
+      "L7"
+    ],
+    "scenes": [
+      "R16",
+      "M8"
+    ],
+    "delays": [
+      "zero",
+      "E5 CPU P50",
+      "E5 CPU P95"
+    ],
+    "pending_plan": "新计划于观测结束时间加耗时生效，前一计划在原期限内继续传输，无有效计划时静默。",
+    "anchor": "保持期与预测时距均以实际观测结束时刻计；期限不因延后生效而延长。",
+    "E3_E5_dependency": "E3 固定场景与工作点，E5 实测耗时后在 E6 汇总前复跑反馈闭环。",
+    "prediction_reuse": "L7 对 E5 正式 P50/P95 逐笔重演 EDF 选机。849 次定位的时间和机号全部相同时复用已存 GPU 预测，并用真实延迟重算传输；出现分歧的世界重新执行因果 GPU 推理。"
+  },
+  "terminology": {
+    "object": "一次付费定位后，沿预测轨迹逐时隙插值更新指向角的预测指向计划开环有效保持期（predictive beam-tracking validity horizon）",
+    "Cheng": "Cheng Margin 移动波束适配版",
+    "Zhang": "Zhang BAB-AR 移动波束适配版",
+    "IDF_No_local": "整条本机历史分支",
+    "loss": "分别报告几何超期、传输期失锁和无线传输丢包。"
+  }
+}
