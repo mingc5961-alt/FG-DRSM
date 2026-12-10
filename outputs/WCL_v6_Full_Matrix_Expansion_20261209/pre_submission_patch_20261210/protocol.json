@@ -1,0 +1,12 @@
+{
+  "archive_commit":"37dba1cbbb35cbb4f9afb28f60a6cd65dbd66c6d",
+  "development_seeds":[819965,819966,819970,819971],
+  "scenes":["R16","M8"], "arms":["L0","L5_Direct","L5_CQR"],
+  "alpha":0.05,"scale":[0.20,0.30,0.40,0.50,0.60,0.70,0.80,0.90,1.00,1.10,1.20,1.30],
+  "budget":849,"load_mbps":650,"scheduler":"frozen EDF","development_delay_s":0,
+  "selection":"Equal world weights. Maximize delivered Mbps among configurations at or below the risk cap; break ties by smallest gap to cap then ascending candidate index. If none feasible, minimize risk then maximize delivery then ascending index.",
+  "deployments":{"both_1p5":{"scenes":["R16","M8"],"cap_pct":1.5},"M8_1p0":{"scenes":["M8"],"cap_pct":1.0}},
+  "blind_seeds":[822000,822001,822002,822003,822004,822005,822006,822007,822008,822009,822010,822011],
+  "p95_ms":{"L0":9.503,"L5_Direct":10.46,"L5_CQR":10.48},
+  "bootstrap":{"replicates":4000,"seed":12072026,"confidence":0.95}
+}

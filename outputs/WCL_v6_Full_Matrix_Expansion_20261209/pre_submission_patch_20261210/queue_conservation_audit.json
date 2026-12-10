@@ -1,0 +1,42 @@
+{
+  "scope": {
+    "blind": {
+      "rows": 216,
+      "queue_max_error_bits": 0.0
+    },
+    "archived_delay": {
+      "rows": 2016,
+      "queue_max_error_bits": 0.0,
+      "archive_max_error_bits": 0.0,
+      "archive_unlock_max_error_pp": 0.0
+    },
+    "real_shared_and_unshared": {
+      "rows": 22800,
+      "queue_max_error_bits": 0.0,
+      "unshared_independent_replay_max_error_bits": 0.0
+    },
+    "real_deterministic_archived": {
+      "rows": 10640,
+      "archive_unshared_error_bits": 0.0,
+      "archive_unshared_unlock_error_pp": 0.0,
+      "archive_unshared_air_error_s": 0.0,
+      "archive_unshared_bler_error": 0.0
+    },
+    "real_L7_CPU_reconstruction": {
+      "rows": 760,
+      "n_distinct_flight_cadence_pairs": 398,
+      "rows_failing_archive_bits_or_unlock": 120,
+      "archive_unshared_error_bits": 95020696.76362467,
+      "archive_unshared_unlock_error_pp": 0.06145438815298923,
+      "archive_unshared_air_error_s": 1.2000000000000455,
+      "archive_unshared_bler_error": 0.0024439507860171406
+    }
+  },
+  "absolute_tolerance_bits": 1e-09,
+  "archive_unlock_tolerance_percentage_points": 1e-09,
+  "all_archived_ledgers_agree": false,
+  "rate_only_archives": "Old JSON and CSV store binary64 Mbps. Compare (replayed rate - round-trip archived rate) times duration times 1e6. The independent slot ledger also checks cumulative bits directly, prior to rate conversion.",
+  "real_l7": "The original E3B executable stored aggregate radio results only. CPU BF16 reissuance is labeled separately. Matching aggregate values alone do not establish identity of original plans.",
+  "denominator": "Fraction of permitted duration in >3 dB loss; active duration uses queued, successfully serviceable payload divided by interval service rate. At zero service rate a permitted cell with a nonempty queue counts in full.",
+  "protected_csv_and_report_blobs_checked": 4641
+}

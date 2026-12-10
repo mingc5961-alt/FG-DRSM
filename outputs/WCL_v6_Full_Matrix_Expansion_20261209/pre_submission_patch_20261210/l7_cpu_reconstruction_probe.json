@@ -1,0 +1,25 @@
+{
+  "scene": "AMOVFLY",
+  "unit": "UavG_P0A10VarS4_1",
+  "cadence_s": 3.4,
+  "differences": {
+    "bf16": {
+      "duration_s": 0.0,
+      "net_mbps": 0.0,
+      "spectral_efficiency": 0.0,
+      "transmit_s": 1.4210854715202004e-14,
+      "tx_unlock_pct": 0.0,
+      "mean_tx_bler": 4.913692192734065e-08,
+      "duty_pct": 7.105427357601002e-15
+    },
+    "fp32": {
+      "duration_s": 0.0,
+      "net_mbps": 0.0,
+      "spectral_efficiency": 0.0,
+      "transmit_s": -0.0199999999999676,
+      "tx_unlock_pct": 0.0,
+      "mean_tx_bler": 2.93384143474536e-07,
+      "duty_pct": -0.011111111111093308
+    }
+  }
+}
