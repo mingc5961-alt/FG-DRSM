@@ -43,6 +43,9 @@ def main():
     parser.add_argument('--verify-only',action='store_true')
     args=parser.parse_args()
     dest=args.dest.resolve();cache=args.cache.resolve();cache.mkdir(parents=True,exist_ok=True)
+    if not args.verify_only and (dest/'dashboard/observed.py').is_file():
+        for folder in ['active','errors']:
+            (dest/'dashboard'/folder).mkdir(exist_ok=True)
     for name in dict.fromkeys(args.bundles if 'all' not in args.bundles else ['receipts','fit','development','world','run']):
         archive={'receipts':'WCL_receipts.zip','run':'WCL_run01.zip'}.get(name)
         entries=[e for e in MANIFEST['assets'] if e['role']==name or (archive and e.get('file')==archive)]

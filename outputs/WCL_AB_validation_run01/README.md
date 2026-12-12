@@ -32,9 +32,15 @@ git worktree add --detach ../../../source 7442228dea195529ba0b2984bee2bf831d4e8e
 export FG_ROOT="$(cd ../../../source && pwd)"
 export AMOVFLY_LOCAL_DIR="$FG_ROOT/datasets/multilap_audit"
 (cd "$FG_ROOT" && python3 -B restore_server.py && python3 -B outputs/WCL_v6_Freeze_20261208/verify_freeze.py)
-python3 -B release/restore_release.py receipts fit development world
 python3 -B dashboard/recover.py
 python3 -B dashboard/finalize.py
 ```
 
-如需对已恢复的同版本任务续跑，保留上述环境变量，在实验副本内执行 `WCL_WORKERS=40 bash run.sh`。新机器重新计时或调参应另建运行目录，保留原冻结记录。GitHub 上的 LIVE.txt 为完成时快照。
+若要续跑同版本任务，保留上述环境变量，在实验副本内恢复回执及缓存。恢复脚本会自动创建监控所需的空目录。
+
+```bash
+python3 -B release/restore_release.py receipts fit development world
+WCL_WORKERS=40 bash run.sh
+```
+
+新机器重新计时或调参应另建运行目录，保留原冻结记录。GitHub 上的 LIVE.txt 为完成时快照。归档不包含原进程的 PID 文件和运行锁。
