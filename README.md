@@ -1,3 +1,5 @@
+> [WCL A/B 验证实验、结果清单与复现说明](outputs/WCL_AB_validation_run01/README.md) · [数据 Release](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-ab-validation-20261212)
+
 # FG-DRSM · WCL v6 服务器交接包
 
 模型为 `KF-PS-Centered`，使用未平滑的旧 IMM 中心、在线 CV-KF 动态误差底座、平坦时距剖面和双源路线记忆。仓库保留工作区的原始相对路径。代码、计划与轻量表格可直接浏览；大型数组、轨迹和逐笔回执通过 [GitHub 数据 Release](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-v6-server-20261208) 分片分发。

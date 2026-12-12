@@ -1,0 +1,9 @@
+{
+  "budget": 640,
+  "seed": 9613000,
+  "cpu_s": 4.278490443000001,
+  "wall_s": 4.278602594509721,
+  "rss_kib": 2574708,
+  "compressed_bytes": 19379,
+  "sample_slot_bytes": 223285
+}

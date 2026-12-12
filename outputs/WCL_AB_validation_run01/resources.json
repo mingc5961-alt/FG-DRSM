@@ -1,0 +1,10 @@
+{
+  "reference": "F R16 9613000 EDF zero, cached physical world, excludes real replay, tuning and hardware contention",
+  "simulation_cpu_h": 136.15421316090666,
+  "ideal_hours_8": 17.019276645113333,
+  "ideal_hours_32": 4.254819161278333,
+  "compressed_bytes": 1574367072,
+  "free_bytes": 22612713472,
+  "physical_cache_704_worlds": 9521930880,
+  "max_worker_KiB": 3384488
+}

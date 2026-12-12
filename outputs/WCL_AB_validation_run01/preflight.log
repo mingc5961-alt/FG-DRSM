@@ -1,0 +1,26 @@
+{
+  "cells": 1140,
+  "unique_tasks": 56222,
+  "units": {
+    "paired_seed_prefix_set": 10656,
+    "paired_seed_policy_world": 43008,
+    "logged_day_nominal": 2558
+  },
+  "blocks": {
+    "OPEN": 16,
+    "DEPLOY": 36,
+    "RR_CONTROL": 6,
+    "BUDGET": 224,
+    "SERVICE": 168,
+    "RF": 80,
+    "WIDTH": 114,
+    "OOD": 96,
+    "SOURCE": 68,
+    "FORMULA": 72,
+    "TRANSFER": 64,
+    "REAL_OPEN": 112,
+    "REAL_RADIO": 56,
+    "REAL_SOURCE": 28
+  }
+}
+Saved task keys to tasks.csv

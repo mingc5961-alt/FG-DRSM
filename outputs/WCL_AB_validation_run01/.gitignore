@@ -1,0 +1,8 @@
+.release-cache/
+world_cache/
+fit/*.npz
+tune/
+calcheck/
+shards/
+*.pid
+*.lock

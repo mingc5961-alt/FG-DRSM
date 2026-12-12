@@ -1,0 +1,6 @@
+{'budget': 433, 'seed': 9613000, 'cpu_s': 1.676158521, 'wall_s': 1.676176778972149, 'rss_kib': 375624, 'compressed_bytes': 13411, 'sample_slot_bytes': 88474}
+{'budget': 640, 'seed': 9613000, 'cpu_s': 4.278490443000001, 'wall_s': 4.278602594509721, 'rss_kib': 2574708, 'compressed_bytes': 19379, 'sample_slot_bytes': 223285}
+{'budget': 849, 'seed': 9613000, 'cpu_s': 6.19972686, 'wall_s': 6.19981611520052, 'rss_kib': 3091504, 'compressed_bytes': 24639, 'sample_slot_bytes': 368566}
+{'budget': 1440, 'seed': 9613000, 'cpu_s': 12.433158049, 'wall_s': 12.434440542012453, 'rss_kib': 3384488, 'compressed_bytes': 36238, 'sample_slot_bytes': 645895}
+{'budget': 2880, 'seed': 9613000, 'cpu_s': 27.870677861999997, 'wall_s': 27.873858653008938, 'rss_kib': 3349132, 'compressed_bytes': 72067, 'sample_slot_bytes': 680068}
+{'budget': 5760, 'seed': 9613000, 'cpu_s': 76.56675989, 'wall_s': 76.57494772784412, 'rss_kib': 3242924, 'compressed_bytes': 143219, 'sample_slot_bytes': 688072}

@@ -1,0 +1,12 @@
+{'tasks': 56222, 'configs': 1140, 'test_parents': 192, 'max_clock_residual_s': 7.02300440025283e-11, 'cpu_h': 144.1164009258664, 'world_count': 53664, 'day_count': 2558, 'version': '313cd2a2912bf58bf0f433d1bb741ab14efb6ff6a85ebe754154f5fd63c2d37a', 'recovery_misses': 0}
+panel           bank  time_minus_K_effect  time_minus_K_lo95  time_minus_K_hi95  risk_effect  risk_upper95
+ AMOV        NO_BANK             0.115156           0.093832           0.136041     0.000000      0.000000
+ AMOV       PAST_DAY             0.439622           0.415285           0.466532     0.002210      0.003468
+ AMOV PAST_OTHER_UAV             0.404181           0.375225           0.433025     0.001989      0.003468
+ AMOV       SIM_BANK             0.396530           0.364148           0.426698     0.001215      0.001955
+  IDF        NO_BANK            -0.751696          -0.769080          -0.736585     0.000637      0.001062
+  IDF       PAST_DAY             0.483629           0.399382           0.673908     0.015512      0.019122
+  IDF       SIM_BANK            -0.026137          -0.044604          -0.003761     0.006375      0.007206
+   panel  mbps_minus_DQ_effect  mbps_minus_CQR_effect  risk_upper95
+3     M8            -34.605496             -16.075375      0.008646
+32   R16            -40.924344             -35.044041      0.006454

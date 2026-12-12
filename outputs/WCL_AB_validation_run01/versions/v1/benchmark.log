@@ -1,0 +1,17 @@
+F 1 5094
+F 2 10188
+F 3 15282
+Traceback (most recent call last):
+  File "/root/projects/outputs/WCL_AB_validation_run01/benchmark.py", line 40, in <module>
+    with threadpool_limits(limits=1):latency()
+                                     ^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/benchmark.py", line 24, in latency
+    for u,o in traces[0][1][:128]:h.buy(u,o)
+                                  ^^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/heads.py", line 104, in buy
+    h,details=simple(c,plan,o,physical(plan,mu,var),float(self.r['target_pct'])/100,(32,32))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/heads.py", line 35, in simple
+    life=lifetime(np.repeat(plan[None],len(paths),axis=0),_dense(np.stack(paths)),pair) if paths else []
+                                                          ^^^^^^
+NameError: name '_dense' is not defined

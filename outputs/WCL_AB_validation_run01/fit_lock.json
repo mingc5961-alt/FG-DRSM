@@ -1,0 +1,26 @@
+{
+  "time_utc": "2026-12-12T09:27:00.106801+00:00",
+  "scope": "fit and primary contrasts only",
+  "sha256": {
+    "plan/matrix.csv": "43e73fa92c75ff8043551cd4debce584a7966ff06fd8fea583e2e85cdd2d21d4",
+    "plan/preregister.json": "339f2decdcf064dac737aa1cd3a265d818d572e5e7d8dffb2986cb6f75abcc33",
+    "split_manifest.csv": "6599152b247133765c00a0b9585855be2928876138aafdb8fc3ad045d0bf31e8",
+    "provenance.json": "d67af0d0fc33c260175a5cf6f8116d2769a8f24823d4e48fb502dbd89e0247df",
+    "inference.py": "8567971e222dc203770f935805abcdf407a76502d53058e98caa6d436d1a4bf7",
+    "binding.py": "1af7319a145eafc93773f33662f17dde7a209508ce6ef688e2d09ed68cf3ee36",
+    "development.py": "ec2b35d4444a4d4621cc9995abf851861ef17f178306c83f1fce00fa8e88a983",
+    "heads.py": "34dfbd1af45fc909d54b17eb2106f8923c1f70ebd59285f12f54b014fb283b9f",
+    "sources.py": "b6b7b9b598fb547e8c268ecadeea8e408d310d9501fcd15a934eb8fa21b11941"
+  },
+  "ignored_hex_substrings": 64,
+  "seed_overlap": [],
+  "fit_train": [
+    9613000,
+    9613023
+  ],
+  "fit_calibration": [
+    9613024,
+    9613031
+  ],
+  "q": "Use the two normalized within-source distributions times ne*exp(-cost/tau) and nl. ESS<2 falls back to K. Apply duration multiplier once."
+}

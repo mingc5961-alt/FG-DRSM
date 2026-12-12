@@ -1,0 +1,1820 @@
+formal_freeze.sha256: ok=49, bad=0, missing=0
+formal_freeze_v6.sha256: ok=128, bad=0, missing=0
+{
+  "cells": 1140,
+  "unique_tasks": 56222,
+  "units": {
+    "paired_seed_prefix_set": 10656,
+    "paired_seed_policy_world": 43008,
+    "logged_day_nominal": 2558
+  },
+  "blocks": {
+    "OPEN": 16,
+    "DEPLOY": 36,
+    "RR_CONTROL": 6,
+    "BUDGET": 224,
+    "SERVICE": 168,
+    "RF": 80,
+    "WIDTH": 114,
+    "OOD": 96,
+    "SOURCE": 68,
+    "FORMULA": 72,
+    "TRANSFER": 64,
+    "REAL_OPEN": 112,
+    "REAL_RADIO": 56,
+    "REAL_SOURCE": 28
+  }
+}
+Synthetic inference, queue, selection, matrix keys passed.
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/validation.py", line 68, in probe
+    a,e,s=replay(r,1,1.)
+          ^^^^^^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/flight.py", line 53, in replay
+    rec['resolution']=compare(unit,scene,plans)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/resolution.py", line 18, in compare
+    for lap,((t,x),qs) in enumerate(zip(raw(unit,scene),plans),1):
+                                        ^^^^^^^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/resolution.py", line 8, in raw
+    w=p.panel.wins[unit]
+      ~~~~~~~~~~~~^^^^^^
+KeyError: 'UavY_P0A10VarS2_2'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/projects/outputs/WCL_AB_validation_run01/validation.py", line 93, in <module>
+    if 'probes' in sys.argv:probes()
+                            ^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/validation.py", line 89, in probes
+    rows=list(pool.map(probe,chosen))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+KeyError: 'UavY_P0A10VarS2_2'
+formal_freeze.sha256: ok=49, bad=0, missing=0
+formal_freeze_v6.sha256: ok=128, bad=0, missing=0
+{
+  "cells": 1140,
+  "unique_tasks": 56222,
+  "units": {
+    "paired_seed_prefix_set": 10656,
+    "paired_seed_policy_world": 43008,
+    "logged_day_nominal": 2558
+  },
+  "blocks": {
+    "OPEN": 16,
+    "DEPLOY": 36,
+    "RR_CONTROL": 6,
+    "BUDGET": 224,
+    "SERVICE": 168,
+    "RF": 80,
+    "WIDTH": 114,
+    "OOD": 96,
+    "SOURCE": 68,
+    "FORMULA": 72,
+    "TRANSFER": 64,
+    "REAL_OPEN": 112,
+    "REAL_RADIO": 56,
+    "REAL_SOURCE": 28
+  }
+}
+Synthetic inference, queue, selection, matrix keys passed.
+tune 10 2048
+tune 20 2048
+tune 30 2048
+tune 40 2048
+tune 50 2048
+tune 60 2048
+tune 70 2048
+tune 80 2048
+tune 90 2048
+tune 100 2048
+tune 110 2048
+tune 120 2048
+tune 130 2048
+tune 140 2048
+Sat Dec 12 09:47:46 AM UTC 2026 increasing concurrency 32 -> 40, committed jobs 153
+Terminated
+formal_freeze.sha256: ok=49, bad=0, missing=0
+formal_freeze_v6.sha256: ok=128, bad=0, missing=0
+{
+  "cells": 1140,
+  "unique_tasks": 56222,
+  "units": {
+    "paired_seed_prefix_set": 10656,
+    "paired_seed_policy_world": 43008,
+    "logged_day_nominal": 2558
+  },
+  "blocks": {
+    "OPEN": 16,
+    "DEPLOY": 36,
+    "RR_CONTROL": 6,
+    "BUDGET": 224,
+    "SERVICE": 168,
+    "RF": 80,
+    "WIDTH": 114,
+    "OOD": 96,
+    "SOURCE": 68,
+    "FORMULA": 72,
+    "TRANSFER": 64,
+    "REAL_OPEN": 112,
+    "REAL_RADIO": 56,
+    "REAL_SOURCE": 28
+  }
+}
+Synthetic inference, queue, selection, matrix keys passed.
+tune 10 2048
+tune 20 2048
+tune 30 2048
+tune 40 2048
+tune 50 2048
+tune 60 2048
+tune 70 2048
+tune 80 2048
+tune 90 2048
+tune 100 2048
+tune 110 2048
+tune 120 2048
+tune 130 2048
+tune 140 2048
+tune 150 2048
+tune 160 2048
+tune 170 2048
+tune 180 2048
+tune 190 2048
+tune 200 2048
+tune 210 2048
+tune 220 2048
+tune 230 2048
+tune 240 2048
+Sat Dec 12 09:51:23 AM UTC 2026 attach worker markers, committed 255
+Terminated
+formal_freeze.sha256: ok=49, bad=0, missing=0
+formal_freeze_v6.sha256: ok=128, bad=0, missing=0
+{
+  "cells": 1140,
+  "unique_tasks": 56222,
+  "units": {
+    "paired_seed_prefix_set": 10656,
+    "paired_seed_policy_world": 43008,
+    "logged_day_nominal": 2558
+  },
+  "blocks": {
+    "OPEN": 16,
+    "DEPLOY": 36,
+    "RR_CONTROL": 6,
+    "BUDGET": 224,
+    "SERVICE": 168,
+    "RF": 80,
+    "WIDTH": 114,
+    "OOD": 96,
+    "SOURCE": 68,
+    "FORMULA": 72,
+    "TRANSFER": 64,
+    "REAL_OPEN": 112,
+    "REAL_RADIO": 56,
+    "REAL_SOURCE": 28
+  }
+}
+Synthetic inference, queue, selection, matrix keys passed.
+tune 10 2048
+tune 20 2048
+tune 30 2048
+tune 40 2048
+tune 50 2048
+tune 60 2048
+tune 70 2048
+tune 80 2048
+tune 90 2048
+tune 100 2048
+tune 110 2048
+tune 120 2048
+tune 130 2048
+tune 140 2048
+tune 150 2048
+tune 160 2048
+tune 170 2048
+tune 180 2048
+tune 190 2048
+tune 200 2048
+tune 210 2048
+tune 220 2048
+tune 230 2048
+tune 240 2048
+tune 250 2048
+tune 260 2048
+tune 270 2048
+tune 280 2048
+tune 290 2048
+tune 300 2048
+tune 310 2048
+tune 320 2048
+tune 330 2048
+tune 340 2048
+tune 350 2048
+tune 360 2048
+tune 370 2048
+tune 380 2048
+tune 390 2048
+tune 400 2048
+tune 410 2048
+tune 420 2048
+tune 430 2048
+tune 440 2048
+tune 450 2048
+tune 460 2048
+tune 470 2048
+tune 480 2048
+tune 490 2048
+tune 500 2048
+tune 510 2048
+tune 520 2048
+tune 530 2048
+tune 540 2048
+tune 550 2048
+tune 560 2048
+tune 570 2048
+tune 580 2048
+tune 590 2048
+tune 600 2048
+tune 610 2048
+tune 620 2048
+tune 630 2048
+tune 640 2048
+tune 650 2048
+tune 660 2048
+tune 670 2048
+tune 680 2048
+tune 690 2048
+tune 700 2048
+tune 710 2048
+tune 720 2048
+tune 730 2048
+tune 740 2048
+tune 750 2048
+tune 760 2048
+tune 770 2048
+tune 780 2048
+tune 790 2048
+tune 800 2048
+tune 810 2048
+tune 820 2048
+tune 830 2048
+tune 840 2048
+tune 850 2048
+tune 860 2048
+tune 870 2048
+tune 880 2048
+tune 890 2048
+tune 900 2048
+tune 910 2048
+tune 920 2048
+tune 930 2048
+tune 940 2048
+tune 950 2048
+tune 960 2048
+tune 970 2048
+tune 980 2048
+tune 990 2048
+tune 1000 2048
+tune 1010 2048
+tune 1020 2048
+tune 1030 2048
+tune 1040 2048
+tune 1050 2048
+tune 1060 2048
+tune 1070 2048
+tune 1080 2048
+tune 1090 2048
+tune 1100 2048
+tune 1110 2048
+tune 1120 2048
+tune 1130 2048
+tune 1140 2048
+tune 1150 2048
+tune 1160 2048
+tune 1170 2048
+tune 1180 2048
+tune 1190 2048
+tune 1200 2048
+tune 1210 2048
+tune 1220 2048
+tune 1230 2048
+tune 1240 2048
+tune 1250 2048
+tune 1260 2048
+tune 1270 2048
+tune 1280 2048
+tune 1290 2048
+tune 1300 2048
+tune 1310 2048
+tune 1320 2048
+tune 1330 2048
+tune 1340 2048
+tune 1350 2048
+tune 1360 2048
+tune 1370 2048
+tune 1380 2048
+tune 1390 2048
+tune 1400 2048
+tune 1410 2048
+tune 1420 2048
+tune 1430 2048
+tune 1440 2048
+tune 1450 2048
+tune 1460 2048
+tune 1470 2048
+tune 1480 2048
+tune 1490 2048
+tune 1500 2048
+tune 1510 2048
+tune 1520 2048
+tune 1530 2048
+tune 1540 2048
+tune 1550 2048
+tune 1560 2048
+tune 1570 2048
+tune 1580 2048
+tune 1590 2048
+tune 1600 2048
+tune 1610 2048
+tune 1620 2048
+tune 1630 2048
+tune 1640 2048
+tune 1650 2048
+tune 1660 2048
+tune 1670 2048
+tune 1680 2048
+tune 1690 2048
+tune 1700 2048
+tune 1710 2048
+tune 1720 2048
+tune 1730 2048
+tune 1740 2048
+tune 1750 2048
+tune 1760 2048
+tune 1770 2048
+tune 1780 2048
+tune 1790 2048
+tune 1800 2048
+tune 1810 2048
+tune 1820 2048
+tune 1830 2048
+tune 1840 2048
+tune 1850 2048
+tune 1860 2048
+tune 1870 2048
+tune 1880 2048
+tune 1890 2048
+tune 1900 2048
+tune 1910 2048
+tune 1920 2048
+tune 1930 2048
+tune 1940 2048
+tune 1950 2048
+tune 1960 2048
+tune 1970 2048
+tune 1980 2048
+tune 1990 2048
+tune 2000 2048
+tune 2010 2048
+tune 2020 2048
+tune 2030 2048
+tune 2040 2048
+calcheck 10 2688
+calcheck 20 2688
+calcheck 30 2688
+calcheck 40 2688
+calcheck 50 2688
+calcheck 60 2688
+calcheck 70 2688
+calcheck 80 2688
+calcheck 90 2688
+calcheck 100 2688
+calcheck 110 2688
+calcheck 120 2688
+calcheck 130 2688
+calcheck 140 2688
+calcheck 150 2688
+calcheck 160 2688
+calcheck 170 2688
+calcheck 180 2688
+calcheck 190 2688
+calcheck 200 2688
+calcheck 210 2688
+calcheck 220 2688
+calcheck 230 2688
+calcheck 240 2688
+calcheck 250 2688
+calcheck 260 2688
+calcheck 270 2688
+calcheck 280 2688
+calcheck 290 2688
+calcheck 300 2688
+calcheck 310 2688
+calcheck 320 2688
+calcheck 330 2688
+calcheck 340 2688
+calcheck 350 2688
+calcheck 360 2688
+calcheck 370 2688
+calcheck 380 2688
+calcheck 390 2688
+calcheck 400 2688
+calcheck 410 2688
+calcheck 420 2688
+calcheck 430 2688
+calcheck 440 2688
+calcheck 450 2688
+calcheck 460 2688
+calcheck 470 2688
+calcheck 480 2688
+calcheck 490 2688
+calcheck 500 2688
+calcheck 510 2688
+calcheck 520 2688
+calcheck 530 2688
+calcheck 540 2688
+calcheck 550 2688
+calcheck 560 2688
+calcheck 570 2688
+calcheck 580 2688
+calcheck 590 2688
+calcheck 600 2688
+calcheck 610 2688
+calcheck 620 2688
+calcheck 630 2688
+calcheck 640 2688
+calcheck 650 2688
+calcheck 660 2688
+calcheck 670 2688
+calcheck 680 2688
+calcheck 690 2688
+calcheck 700 2688
+calcheck 710 2688
+calcheck 720 2688
+calcheck 730 2688
+calcheck 740 2688
+calcheck 750 2688
+calcheck 760 2688
+calcheck 770 2688
+calcheck 780 2688
+calcheck 790 2688
+calcheck 800 2688
+calcheck 810 2688
+calcheck 820 2688
+calcheck 830 2688
+calcheck 840 2688
+calcheck 850 2688
+calcheck 860 2688
+calcheck 870 2688
+calcheck 880 2688
+calcheck 890 2688
+calcheck 900 2688
+calcheck 910 2688
+calcheck 920 2688
+calcheck 930 2688
+calcheck 940 2688
+calcheck 950 2688
+calcheck 960 2688
+calcheck 970 2688
+calcheck 980 2688
+calcheck 990 2688
+calcheck 1000 2688
+calcheck 1010 2688
+calcheck 1020 2688
+calcheck 1030 2688
+calcheck 1040 2688
+calcheck 1050 2688
+calcheck 1060 2688
+calcheck 1070 2688
+calcheck 1080 2688
+calcheck 1090 2688
+calcheck 1100 2688
+calcheck 1110 2688
+calcheck 1120 2688
+calcheck 1130 2688
+calcheck 1140 2688
+calcheck 1150 2688
+calcheck 1160 2688
+calcheck 1170 2688
+calcheck 1180 2688
+calcheck 1190 2688
+calcheck 1200 2688
+calcheck 1210 2688
+calcheck 1220 2688
+calcheck 1230 2688
+calcheck 1240 2688
+calcheck 1250 2688
+calcheck 1260 2688
+calcheck 1270 2688
+calcheck 1280 2688
+calcheck 1290 2688
+calcheck 1300 2688
+calcheck 1310 2688
+calcheck 1320 2688
+calcheck 1330 2688
+calcheck 1340 2688
+calcheck 1350 2688
+calcheck 1360 2688
+calcheck 1370 2688
+calcheck 1380 2688
+calcheck 1390 2688
+calcheck 1400 2688
+calcheck 1410 2688
+calcheck 1420 2688
+calcheck 1430 2688
+calcheck 1440 2688
+calcheck 1450 2688
+calcheck 1460 2688
+calcheck 1470 2688
+calcheck 1480 2688
+calcheck 1490 2688
+calcheck 1500 2688
+calcheck 1510 2688
+calcheck 1520 2688
+calcheck 1530 2688
+calcheck 1540 2688
+calcheck 1550 2688
+calcheck 1560 2688
+calcheck 1570 2688
+calcheck 1580 2688
+calcheck 1590 2688
+calcheck 1600 2688
+calcheck 1610 2688
+calcheck 1620 2688
+calcheck 1630 2688
+calcheck 1640 2688
+calcheck 1650 2688
+calcheck 1660 2688
+calcheck 1670 2688
+calcheck 1680 2688
+calcheck 1690 2688
+calcheck 1700 2688
+calcheck 1710 2688
+calcheck 1720 2688
+calcheck 1730 2688
+calcheck 1740 2688
+calcheck 1750 2688
+calcheck 1760 2688
+calcheck 1770 2688
+calcheck 1780 2688
+calcheck 1790 2688
+calcheck 1800 2688
+calcheck 1810 2688
+calcheck 1820 2688
+calcheck 1830 2688
+calcheck 1840 2688
+calcheck 1850 2688
+calcheck 1860 2688
+calcheck 1870 2688
+calcheck 1880 2688
+calcheck 1890 2688
+calcheck 1900 2688
+calcheck 1910 2688
+calcheck 1920 2688
+calcheck 1930 2688
+calcheck 1940 2688
+calcheck 1950 2688
+calcheck 1960 2688
+calcheck 1970 2688
+calcheck 1980 2688
+calcheck 1990 2688
+calcheck 2000 2688
+calcheck 2010 2688
+calcheck 2020 2688
+calcheck 2030 2688
+calcheck 2040 2688
+calcheck 2050 2688
+calcheck 2060 2688
+calcheck 2070 2688
+calcheck 2080 2688
+calcheck 2090 2688
+calcheck 2100 2688
+calcheck 2110 2688
+calcheck 2120 2688
+calcheck 2130 2688
+calcheck 2140 2688
+calcheck 2150 2688
+calcheck 2160 2688
+calcheck 2170 2688
+calcheck 2180 2688
+calcheck 2190 2688
+calcheck 2200 2688
+calcheck 2210 2688
+calcheck 2220 2688
+calcheck 2230 2688
+calcheck 2240 2688
+calcheck 2250 2688
+calcheck 2260 2688
+calcheck 2270 2688
+calcheck 2280 2688
+calcheck 2290 2688
+calcheck 2300 2688
+calcheck 2310 2688
+calcheck 2320 2688
+calcheck 2330 2688
+calcheck 2340 2688
+calcheck 2350 2688
+calcheck 2360 2688
+calcheck 2370 2688
+calcheck 2380 2688
+calcheck 2390 2688
+calcheck 2400 2688
+calcheck 2410 2688
+calcheck 2420 2688
+calcheck 2430 2688
+calcheck 2440 2688
+calcheck 2450 2688
+calcheck 2460 2688
+calcheck 2470 2688
+calcheck 2480 2688
+calcheck 2490 2688
+calcheck 2500 2688
+calcheck 2510 2688
+calcheck 2520 2688
+calcheck 2530 2688
+calcheck 2540 2688
+calcheck 2550 2688
+calcheck 2560 2688
+calcheck 2570 2688
+calcheck 2580 2688
+calcheck 2590 2688
+calcheck 2600 2688
+calcheck 2610 2688
+calcheck 2620 2688
+calcheck 2630 2688
+calcheck 2640 2688
+calcheck 2650 2688
+calcheck 2660 2688
+calcheck 2670 2688
+calcheck 2680 2688
+50 of 56222 failures 0
+100 of 56222 failures 0
+150 of 56222 failures 0
+200 of 56222 failures 0
+250 of 56222 failures 0
+300 of 56222 failures 0
+350 of 56222 failures 0
+400 of 56222 failures 0
+450 of 56222 failures 0
+500 of 56222 failures 0
+550 of 56222 failures 0
+600 of 56222 failures 0
+650 of 56222 failures 0
+700 of 56222 failures 0
+750 of 56222 failures 0
+800 of 56222 failures 0
+850 of 56222 failures 0
+900 of 56222 failures 0
+950 of 56222 failures 0
+1000 of 56222 failures 0
+1050 of 56222 failures 0
+1100 of 56222 failures 0
+1150 of 56222 failures 0
+1200 of 56222 failures 0
+1250 of 56222 failures 0
+1300 of 56222 failures 0
+1350 of 56222 failures 0
+1400 of 56222 failures 0
+1450 of 56222 failures 0
+1500 of 56222 failures 0
+1550 of 56222 failures 0
+1600 of 56222 failures 0
+1650 of 56222 failures 0
+1700 of 56222 failures 0
+1750 of 56222 failures 0
+1800 of 56222 failures 0
+1850 of 56222 failures 0
+1900 of 56222 failures 0
+1950 of 56222 failures 0
+2000 of 56222 failures 0
+2050 of 56222 failures 0
+2100 of 56222 failures 0
+2150 of 56222 failures 0
+2200 of 56222 failures 0
+2250 of 56222 failures 0
+2300 of 56222 failures 0
+2350 of 56222 failures 0
+2400 of 56222 failures 0
+2450 of 56222 failures 0
+2500 of 56222 failures 0
+2550 of 56222 failures 0
+2600 of 56222 failures 0
+2650 of 56222 failures 0
+2700 of 56222 failures 0
+2750 of 56222 failures 0
+2800 of 56222 failures 0
+2850 of 56222 failures 0
+2900 of 56222 failures 0
+2950 of 56222 failures 0
+3000 of 56222 failures 0
+3050 of 56222 failures 0
+3100 of 56222 failures 0
+3150 of 56222 failures 0
+3200 of 56222 failures 0
+3250 of 56222 failures 0
+3300 of 56222 failures 0
+3350 of 56222 failures 0
+3400 of 56222 failures 0
+3450 of 56222 failures 0
+3500 of 56222 failures 0
+3550 of 56222 failures 0
+3600 of 56222 failures 0
+3650 of 56222 failures 0
+3700 of 56222 failures 0
+3750 of 56222 failures 0
+3800 of 56222 failures 0
+3850 of 56222 failures 0
+3900 of 56222 failures 0
+3950 of 56222 failures 0
+4000 of 56222 failures 0
+4050 of 56222 failures 0
+4100 of 56222 failures 0
+4150 of 56222 failures 0
+4200 of 56222 failures 0
+4250 of 56222 failures 0
+4300 of 56222 failures 0
+4350 of 56222 failures 0
+4400 of 56222 failures 0
+4450 of 56222 failures 0
+4500 of 56222 failures 0
+4550 of 56222 failures 0
+4600 of 56222 failures 0
+4650 of 56222 failures 0
+4700 of 56222 failures 0
+4750 of 56222 failures 0
+4800 of 56222 failures 0
+4850 of 56222 failures 0
+4900 of 56222 failures 0
+4950 of 56222 failures 0
+5000 of 56222 failures 0
+5050 of 56222 failures 0
+5100 of 56222 failures 0
+5150 of 56222 failures 0
+5200 of 56222 failures 0
+5250 of 56222 failures 0
+5300 of 56222 failures 0
+5350 of 56222 failures 0
+5400 of 56222 failures 0
+5450 of 56222 failures 0
+5500 of 56222 failures 0
+5550 of 56222 failures 0
+5600 of 56222 failures 0
+5650 of 56222 failures 0
+5700 of 56222 failures 0
+5750 of 56222 failures 0
+5800 of 56222 failures 0
+5850 of 56222 failures 0
+5900 of 56222 failures 0
+5950 of 56222 failures 0
+6000 of 56222 failures 0
+6050 of 56222 failures 0
+6100 of 56222 failures 0
+6150 of 56222 failures 0
+6200 of 56222 failures 0
+6250 of 56222 failures 0
+6300 of 56222 failures 0
+6350 of 56222 failures 0
+6400 of 56222 failures 0
+6450 of 56222 failures 0
+6500 of 56222 failures 0
+6550 of 56222 failures 0
+6600 of 56222 failures 0
+6650 of 56222 failures 0
+6700 of 56222 failures 0
+6750 of 56222 failures 0
+6800 of 56222 failures 0
+6850 of 56222 failures 0
+6900 of 56222 failures 0
+6950 of 56222 failures 0
+7000 of 56222 failures 0
+7050 of 56222 failures 0
+7100 of 56222 failures 0
+7150 of 56222 failures 0
+7200 of 56222 failures 0
+7250 of 56222 failures 0
+7300 of 56222 failures 0
+7350 of 56222 failures 0
+7400 of 56222 failures 0
+7450 of 56222 failures 0
+7500 of 56222 failures 0
+7550 of 56222 failures 0
+7600 of 56222 failures 0
+7650 of 56222 failures 0
+7700 of 56222 failures 0
+7750 of 56222 failures 0
+7800 of 56222 failures 0
+7850 of 56222 failures 0
+7900 of 56222 failures 0
+7950 of 56222 failures 0
+8000 of 56222 failures 0
+8050 of 56222 failures 0
+8100 of 56222 failures 0
+8150 of 56222 failures 0
+8200 of 56222 failures 0
+8250 of 56222 failures 0
+8300 of 56222 failures 0
+8350 of 56222 failures 0
+8400 of 56222 failures 0
+8450 of 56222 failures 0
+8500 of 56222 failures 0
+8550 of 56222 failures 0
+8600 of 56222 failures 0
+8650 of 56222 failures 0
+8700 of 56222 failures 0
+8750 of 56222 failures 0
+8800 of 56222 failures 0
+8850 of 56222 failures 0
+8900 of 56222 failures 0
+8950 of 56222 failures 0
+9000 of 56222 failures 0
+9050 of 56222 failures 0
+9100 of 56222 failures 0
+9150 of 56222 failures 0
+9200 of 56222 failures 0
+9250 of 56222 failures 0
+9300 of 56222 failures 0
+9350 of 56222 failures 0
+9400 of 56222 failures 0
+9450 of 56222 failures 0
+9500 of 56222 failures 0
+9550 of 56222 failures 0
+9600 of 56222 failures 0
+9650 of 56222 failures 0
+9700 of 56222 failures 0
+9750 of 56222 failures 0
+9800 of 56222 failures 0
+9850 of 56222 failures 0
+9900 of 56222 failures 0
+9950 of 56222 failures 0
+10000 of 56222 failures 0
+10050 of 56222 failures 0
+10100 of 56222 failures 0
+10150 of 56222 failures 0
+10200 of 56222 failures 0
+10250 of 56222 failures 0
+10300 of 56222 failures 0
+10350 of 56222 failures 0
+10400 of 56222 failures 0
+10450 of 56222 failures 0
+10500 of 56222 failures 0
+10550 of 56222 failures 0
+10600 of 56222 failures 0
+10650 of 56222 failures 0
+10700 of 56222 failures 0
+10750 of 56222 failures 0
+10800 of 56222 failures 0
+10850 of 56222 failures 0
+10900 of 56222 failures 0
+10950 of 56222 failures 0
+11000 of 56222 failures 0
+11050 of 56222 failures 0
+11100 of 56222 failures 0
+11150 of 56222 failures 0
+11200 of 56222 failures 0
+11250 of 56222 failures 0
+11300 of 56222 failures 0
+11350 of 56222 failures 0
+11400 of 56222 failures 0
+11450 of 56222 failures 0
+11500 of 56222 failures 0
+11550 of 56222 failures 0
+11600 of 56222 failures 0
+11650 of 56222 failures 0
+11700 of 56222 failures 0
+11750 of 56222 failures 0
+11800 of 56222 failures 0
+11850 of 56222 failures 0
+11900 of 56222 failures 0
+11950 of 56222 failures 0
+12000 of 56222 failures 0
+12050 of 56222 failures 0
+12100 of 56222 failures 0
+12150 of 56222 failures 0
+12200 of 56222 failures 0
+12250 of 56222 failures 0
+12300 of 56222 failures 0
+12350 of 56222 failures 0
+12400 of 56222 failures 0
+12450 of 56222 failures 0
+12500 of 56222 failures 0
+12550 of 56222 failures 0
+12600 of 56222 failures 0
+12650 of 56222 failures 0
+12700 of 56222 failures 0
+12750 of 56222 failures 0
+12800 of 56222 failures 0
+12850 of 56222 failures 0
+12900 of 56222 failures 0
+12950 of 56222 failures 0
+13000 of 56222 failures 0
+13050 of 56222 failures 0
+13100 of 56222 failures 0
+13150 of 56222 failures 0
+13200 of 56222 failures 0
+13250 of 56222 failures 0
+13300 of 56222 failures 0
+13350 of 56222 failures 0
+13400 of 56222 failures 0
+13450 of 56222 failures 0
+13500 of 56222 failures 0
+13550 of 56222 failures 0
+13600 of 56222 failures 0
+13650 of 56222 failures 0
+13700 of 56222 failures 0
+13750 of 56222 failures 0
+13800 of 56222 failures 0
+13850 of 56222 failures 0
+13900 of 56222 failures 0
+13950 of 56222 failures 0
+14000 of 56222 failures 0
+14050 of 56222 failures 0
+14100 of 56222 failures 0
+14150 of 56222 failures 0
+14200 of 56222 failures 0
+14250 of 56222 failures 0
+14300 of 56222 failures 0
+14350 of 56222 failures 0
+14400 of 56222 failures 0
+14450 of 56222 failures 0
+14500 of 56222 failures 0
+14550 of 56222 failures 0
+14600 of 56222 failures 0
+14650 of 56222 failures 0
+14700 of 56222 failures 0
+14750 of 56222 failures 0
+14800 of 56222 failures 0
+14850 of 56222 failures 0
+14900 of 56222 failures 0
+14950 of 56222 failures 0
+15000 of 56222 failures 0
+15050 of 56222 failures 0
+15100 of 56222 failures 0
+15150 of 56222 failures 0
+15200 of 56222 failures 0
+15250 of 56222 failures 0
+15300 of 56222 failures 0
+15350 of 56222 failures 0
+15400 of 56222 failures 0
+15450 of 56222 failures 0
+15500 of 56222 failures 0
+15550 of 56222 failures 0
+15600 of 56222 failures 0
+15650 of 56222 failures 0
+15700 of 56222 failures 0
+15750 of 56222 failures 0
+15800 of 56222 failures 0
+15850 of 56222 failures 0
+15900 of 56222 failures 0
+15950 of 56222 failures 0
+16000 of 56222 failures 0
+16050 of 56222 failures 0
+16100 of 56222 failures 0
+16150 of 56222 failures 0
+16200 of 56222 failures 0
+16250 of 56222 failures 0
+16300 of 56222 failures 0
+16350 of 56222 failures 0
+16400 of 56222 failures 0
+16450 of 56222 failures 0
+16500 of 56222 failures 0
+16550 of 56222 failures 0
+16600 of 56222 failures 0
+16650 of 56222 failures 0
+16700 of 56222 failures 0
+16750 of 56222 failures 0
+16800 of 56222 failures 0
+16850 of 56222 failures 0
+16900 of 56222 failures 0
+16950 of 56222 failures 0
+17000 of 56222 failures 0
+17050 of 56222 failures 0
+17100 of 56222 failures 0
+17150 of 56222 failures 0
+17200 of 56222 failures 0
+17250 of 56222 failures 0
+17300 of 56222 failures 0
+17350 of 56222 failures 0
+17400 of 56222 failures 0
+17450 of 56222 failures 0
+17500 of 56222 failures 0
+17550 of 56222 failures 0
+17600 of 56222 failures 0
+17650 of 56222 failures 0
+17700 of 56222 failures 0
+17750 of 56222 failures 0
+17800 of 56222 failures 0
+17850 of 56222 failures 0
+17900 of 56222 failures 0
+17950 of 56222 failures 0
+18000 of 56222 failures 0
+18050 of 56222 failures 0
+18100 of 56222 failures 0
+18150 of 56222 failures 0
+18200 of 56222 failures 0
+18250 of 56222 failures 0
+18300 of 56222 failures 0
+18350 of 56222 failures 0
+18400 of 56222 failures 0
+18450 of 56222 failures 0
+18500 of 56222 failures 0
+18550 of 56222 failures 0
+18600 of 56222 failures 0
+18650 of 56222 failures 0
+18700 of 56222 failures 0
+18750 of 56222 failures 0
+18800 of 56222 failures 0
+18850 of 56222 failures 0
+18900 of 56222 failures 0
+18950 of 56222 failures 0
+19000 of 56222 failures 0
+19050 of 56222 failures 0
+19100 of 56222 failures 0
+19150 of 56222 failures 0
+19200 of 56222 failures 0
+19250 of 56222 failures 0
+19300 of 56222 failures 0
+19350 of 56222 failures 0
+19400 of 56222 failures 0
+19450 of 56222 failures 0
+19500 of 56222 failures 0
+19550 of 56222 failures 0
+19600 of 56222 failures 0
+19650 of 56222 failures 0
+19700 of 56222 failures 0
+19750 of 56222 failures 0
+19800 of 56222 failures 0
+19850 of 56222 failures 0
+19900 of 56222 failures 0
+19950 of 56222 failures 0
+20000 of 56222 failures 0
+20050 of 56222 failures 0
+20100 of 56222 failures 0
+20150 of 56222 failures 0
+20200 of 56222 failures 0
+20250 of 56222 failures 0
+20300 of 56222 failures 0
+20350 of 56222 failures 0
+20400 of 56222 failures 0
+20450 of 56222 failures 0
+20500 of 56222 failures 0
+20550 of 56222 failures 0
+20600 of 56222 failures 0
+20650 of 56222 failures 0
+20700 of 56222 failures 0
+20750 of 56222 failures 0
+20800 of 56222 failures 0
+20850 of 56222 failures 0
+20900 of 56222 failures 0
+20950 of 56222 failures 0
+21000 of 56222 failures 0
+21050 of 56222 failures 0
+21100 of 56222 failures 0
+21150 of 56222 failures 0
+21200 of 56222 failures 0
+21250 of 56222 failures 0
+21300 of 56222 failures 0
+21350 of 56222 failures 0
+21400 of 56222 failures 0
+21450 of 56222 failures 0
+21500 of 56222 failures 0
+21550 of 56222 failures 0
+21600 of 56222 failures 0
+21650 of 56222 failures 0
+21700 of 56222 failures 0
+21750 of 56222 failures 0
+21800 of 56222 failures 0
+21850 of 56222 failures 0
+21900 of 56222 failures 0
+21950 of 56222 failures 0
+22000 of 56222 failures 0
+22050 of 56222 failures 0
+22100 of 56222 failures 0
+22150 of 56222 failures 0
+22200 of 56222 failures 0
+22250 of 56222 failures 0
+22300 of 56222 failures 0
+22350 of 56222 failures 0
+22400 of 56222 failures 0
+22450 of 56222 failures 0
+22500 of 56222 failures 0
+22550 of 56222 failures 0
+22600 of 56222 failures 0
+22650 of 56222 failures 0
+22700 of 56222 failures 0
+22750 of 56222 failures 0
+22800 of 56222 failures 0
+22850 of 56222 failures 0
+22900 of 56222 failures 0
+22950 of 56222 failures 0
+23000 of 56222 failures 0
+23050 of 56222 failures 0
+23100 of 56222 failures 0
+23150 of 56222 failures 0
+23200 of 56222 failures 0
+23250 of 56222 failures 0
+23300 of 56222 failures 0
+23350 of 56222 failures 0
+23400 of 56222 failures 0
+23450 of 56222 failures 0
+23500 of 56222 failures 0
+23550 of 56222 failures 0
+23600 of 56222 failures 0
+23650 of 56222 failures 0
+23700 of 56222 failures 0
+23750 of 56222 failures 0
+23800 of 56222 failures 0
+23850 of 56222 failures 0
+23900 of 56222 failures 0
+23950 of 56222 failures 0
+24000 of 56222 failures 0
+24050 of 56222 failures 0
+24100 of 56222 failures 0
+24150 of 56222 failures 0
+24200 of 56222 failures 0
+24250 of 56222 failures 0
+24300 of 56222 failures 0
+24350 of 56222 failures 0
+24400 of 56222 failures 0
+24450 of 56222 failures 0
+24500 of 56222 failures 0
+24550 of 56222 failures 0
+24600 of 56222 failures 0
+24650 of 56222 failures 0
+24700 of 56222 failures 0
+24750 of 56222 failures 0
+24800 of 56222 failures 0
+24850 of 56222 failures 0
+24900 of 56222 failures 0
+24950 of 56222 failures 0
+25000 of 56222 failures 0
+25050 of 56222 failures 0
+25100 of 56222 failures 0
+25150 of 56222 failures 0
+25200 of 56222 failures 0
+25250 of 56222 failures 0
+25300 of 56222 failures 0
+25350 of 56222 failures 0
+25400 of 56222 failures 0
+25450 of 56222 failures 0
+25500 of 56222 failures 0
+25550 of 56222 failures 0
+25600 of 56222 failures 0
+25650 of 56222 failures 0
+25700 of 56222 failures 0
+25750 of 56222 failures 0
+25800 of 56222 failures 0
+25850 of 56222 failures 0
+25900 of 56222 failures 0
+25950 of 56222 failures 0
+26000 of 56222 failures 0
+26050 of 56222 failures 0
+26100 of 56222 failures 0
+26150 of 56222 failures 0
+26200 of 56222 failures 0
+26250 of 56222 failures 0
+26300 of 56222 failures 0
+26350 of 56222 failures 0
+26400 of 56222 failures 0
+26450 of 56222 failures 0
+26500 of 56222 failures 0
+26550 of 56222 failures 0
+26600 of 56222 failures 0
+26650 of 56222 failures 0
+26700 of 56222 failures 0
+26750 of 56222 failures 0
+26800 of 56222 failures 0
+26850 of 56222 failures 0
+26900 of 56222 failures 0
+26950 of 56222 failures 0
+27000 of 56222 failures 0
+27050 of 56222 failures 0
+27100 of 56222 failures 0
+27150 of 56222 failures 0
+27200 of 56222 failures 0
+27250 of 56222 failures 0
+27300 of 56222 failures 0
+27350 of 56222 failures 0
+27400 of 56222 failures 0
+27450 of 56222 failures 0
+27500 of 56222 failures 0
+27550 of 56222 failures 0
+27600 of 56222 failures 0
+27650 of 56222 failures 0
+27700 of 56222 failures 0
+27750 of 56222 failures 0
+27800 of 56222 failures 0
+27850 of 56222 failures 0
+27900 of 56222 failures 0
+27950 of 56222 failures 0
+28000 of 56222 failures 0
+28050 of 56222 failures 0
+28100 of 56222 failures 0
+28150 of 56222 failures 0
+28200 of 56222 failures 0
+28250 of 56222 failures 0
+28300 of 56222 failures 0
+28350 of 56222 failures 0
+28400 of 56222 failures 0
+28450 of 56222 failures 0
+28500 of 56222 failures 0
+28550 of 56222 failures 0
+28600 of 56222 failures 0
+28650 of 56222 failures 0
+28700 of 56222 failures 0
+28750 of 56222 failures 0
+28800 of 56222 failures 0
+28850 of 56222 failures 0
+28900 of 56222 failures 0
+28950 of 56222 failures 0
+29000 of 56222 failures 0
+29050 of 56222 failures 0
+29100 of 56222 failures 0
+29150 of 56222 failures 0
+29200 of 56222 failures 0
+29250 of 56222 failures 0
+29300 of 56222 failures 0
+29350 of 56222 failures 0
+29400 of 56222 failures 0
+29450 of 56222 failures 0
+29500 of 56222 failures 0
+29550 of 56222 failures 0
+29600 of 56222 failures 0
+29650 of 56222 failures 0
+29700 of 56222 failures 0
+29750 of 56222 failures 0
+29800 of 56222 failures 0
+29850 of 56222 failures 0
+29900 of 56222 failures 0
+29950 of 56222 failures 0
+30000 of 56222 failures 0
+30050 of 56222 failures 0
+30100 of 56222 failures 0
+30150 of 56222 failures 0
+30200 of 56222 failures 0
+30250 of 56222 failures 0
+30300 of 56222 failures 0
+30350 of 56222 failures 0
+30400 of 56222 failures 0
+30450 of 56222 failures 0
+30500 of 56222 failures 0
+30550 of 56222 failures 0
+30600 of 56222 failures 0
+30650 of 56222 failures 0
+30700 of 56222 failures 0
+30750 of 56222 failures 0
+30800 of 56222 failures 0
+30850 of 56222 failures 0
+30900 of 56222 failures 0
+30950 of 56222 failures 0
+31000 of 56222 failures 0
+31050 of 56222 failures 0
+31100 of 56222 failures 0
+31150 of 56222 failures 0
+31200 of 56222 failures 0
+31250 of 56222 failures 0
+31300 of 56222 failures 0
+31350 of 56222 failures 0
+31400 of 56222 failures 0
+31450 of 56222 failures 0
+31500 of 56222 failures 0
+31550 of 56222 failures 0
+31600 of 56222 failures 0
+31650 of 56222 failures 0
+31700 of 56222 failures 0
+31750 of 56222 failures 0
+31800 of 56222 failures 0
+31850 of 56222 failures 0
+31900 of 56222 failures 0
+31950 of 56222 failures 0
+32000 of 56222 failures 0
+32050 of 56222 failures 0
+32100 of 56222 failures 0
+32150 of 56222 failures 0
+32200 of 56222 failures 0
+32250 of 56222 failures 0
+32300 of 56222 failures 0
+32350 of 56222 failures 0
+32400 of 56222 failures 0
+32450 of 56222 failures 0
+32500 of 56222 failures 0
+32550 of 56222 failures 0
+32600 of 56222 failures 0
+32650 of 56222 failures 0
+32700 of 56222 failures 0
+32750 of 56222 failures 0
+32800 of 56222 failures 0
+32850 of 56222 failures 0
+32900 of 56222 failures 0
+32950 of 56222 failures 0
+33000 of 56222 failures 0
+33050 of 56222 failures 0
+33100 of 56222 failures 0
+33150 of 56222 failures 0
+33200 of 56222 failures 0
+33250 of 56222 failures 0
+33300 of 56222 failures 0
+33350 of 56222 failures 0
+33400 of 56222 failures 0
+33450 of 56222 failures 0
+33500 of 56222 failures 0
+33550 of 56222 failures 0
+33600 of 56222 failures 0
+33650 of 56222 failures 0
+33700 of 56222 failures 0
+33750 of 56222 failures 0
+33800 of 56222 failures 0
+33850 of 56222 failures 0
+33900 of 56222 failures 0
+33950 of 56222 failures 0
+34000 of 56222 failures 0
+34050 of 56222 failures 0
+34100 of 56222 failures 0
+34150 of 56222 failures 0
+34200 of 56222 failures 0
+34250 of 56222 failures 0
+34300 of 56222 failures 0
+34350 of 56222 failures 0
+34400 of 56222 failures 0
+34450 of 56222 failures 0
+34500 of 56222 failures 0
+34550 of 56222 failures 0
+34600 of 56222 failures 0
+34650 of 56222 failures 0
+34700 of 56222 failures 0
+34750 of 56222 failures 0
+34800 of 56222 failures 0
+34850 of 56222 failures 0
+34900 of 56222 failures 0
+34950 of 56222 failures 0
+35000 of 56222 failures 0
+35050 of 56222 failures 0
+35100 of 56222 failures 0
+35150 of 56222 failures 0
+35200 of 56222 failures 0
+35250 of 56222 failures 0
+35300 of 56222 failures 0
+35350 of 56222 failures 0
+35400 of 56222 failures 0
+35450 of 56222 failures 0
+35500 of 56222 failures 0
+35550 of 56222 failures 0
+35600 of 56222 failures 0
+35650 of 56222 failures 0
+35700 of 56222 failures 0
+35750 of 56222 failures 0
+35800 of 56222 failures 0
+35850 of 56222 failures 0
+35900 of 56222 failures 0
+35950 of 56222 failures 0
+36000 of 56222 failures 0
+36050 of 56222 failures 0
+36100 of 56222 failures 0
+36150 of 56222 failures 0
+36200 of 56222 failures 0
+36250 of 56222 failures 0
+36300 of 56222 failures 0
+36350 of 56222 failures 0
+36400 of 56222 failures 0
+36450 of 56222 failures 0
+36500 of 56222 failures 0
+36550 of 56222 failures 0
+36600 of 56222 failures 0
+36650 of 56222 failures 0
+36700 of 56222 failures 0
+36750 of 56222 failures 0
+36800 of 56222 failures 0
+36850 of 56222 failures 0
+36900 of 56222 failures 0
+36950 of 56222 failures 0
+37000 of 56222 failures 0
+37050 of 56222 failures 0
+37100 of 56222 failures 0
+37150 of 56222 failures 0
+37200 of 56222 failures 0
+37250 of 56222 failures 0
+37300 of 56222 failures 0
+37350 of 56222 failures 0
+37400 of 56222 failures 0
+37450 of 56222 failures 0
+37500 of 56222 failures 0
+37550 of 56222 failures 0
+37600 of 56222 failures 0
+37650 of 56222 failures 0
+37700 of 56222 failures 0
+37750 of 56222 failures 0
+37800 of 56222 failures 0
+37850 of 56222 failures 0
+37900 of 56222 failures 0
+37950 of 56222 failures 0
+38000 of 56222 failures 0
+38050 of 56222 failures 0
+38100 of 56222 failures 0
+38150 of 56222 failures 0
+38200 of 56222 failures 0
+38250 of 56222 failures 0
+38300 of 56222 failures 0
+38350 of 56222 failures 0
+38400 of 56222 failures 0
+38450 of 56222 failures 0
+38500 of 56222 failures 0
+38550 of 56222 failures 0
+38600 of 56222 failures 0
+38650 of 56222 failures 0
+38700 of 56222 failures 0
+38750 of 56222 failures 0
+38800 of 56222 failures 0
+38850 of 56222 failures 0
+38900 of 56222 failures 0
+38950 of 56222 failures 0
+39000 of 56222 failures 0
+39050 of 56222 failures 0
+39100 of 56222 failures 0
+39150 of 56222 failures 0
+39200 of 56222 failures 0
+39250 of 56222 failures 0
+39300 of 56222 failures 0
+39350 of 56222 failures 0
+39400 of 56222 failures 0
+39450 of 56222 failures 0
+39500 of 56222 failures 0
+39550 of 56222 failures 0
+39600 of 56222 failures 0
+39650 of 56222 failures 0
+39700 of 56222 failures 0
+39750 of 56222 failures 0
+39800 of 56222 failures 0
+39850 of 56222 failures 0
+39900 of 56222 failures 0
+39950 of 56222 failures 0
+40000 of 56222 failures 0
+40050 of 56222 failures 0
+40100 of 56222 failures 0
+40150 of 56222 failures 0
+40200 of 56222 failures 0
+40250 of 56222 failures 0
+40300 of 56222 failures 0
+40350 of 56222 failures 0
+40400 of 56222 failures 0
+40450 of 56222 failures 0
+40500 of 56222 failures 0
+40550 of 56222 failures 0
+40600 of 56222 failures 0
+40650 of 56222 failures 0
+40700 of 56222 failures 0
+40750 of 56222 failures 0
+40800 of 56222 failures 0
+40850 of 56222 failures 0
+40900 of 56222 failures 0
+40950 of 56222 failures 0
+41000 of 56222 failures 0
+41050 of 56222 failures 0
+41100 of 56222 failures 0
+41150 of 56222 failures 0
+41200 of 56222 failures 0
+41250 of 56222 failures 0
+41300 of 56222 failures 0
+41350 of 56222 failures 0
+41400 of 56222 failures 0
+41450 of 56222 failures 0
+41500 of 56222 failures 0
+41550 of 56222 failures 0
+41600 of 56222 failures 0
+41650 of 56222 failures 0
+41700 of 56222 failures 0
+41750 of 56222 failures 0
+41800 of 56222 failures 0
+41850 of 56222 failures 0
+41900 of 56222 failures 0
+41950 of 56222 failures 0
+42000 of 56222 failures 0
+42050 of 56222 failures 0
+42100 of 56222 failures 0
+42150 of 56222 failures 0
+42200 of 56222 failures 0
+42250 of 56222 failures 0
+42300 of 56222 failures 0
+42350 of 56222 failures 0
+42400 of 56222 failures 0
+42450 of 56222 failures 0
+42500 of 56222 failures 0
+42550 of 56222 failures 0
+42600 of 56222 failures 0
+42650 of 56222 failures 0
+42700 of 56222 failures 0
+42750 of 56222 failures 0
+42800 of 56222 failures 0
+42850 of 56222 failures 0
+42900 of 56222 failures 0
+42950 of 56222 failures 0
+43000 of 56222 failures 0
+43050 of 56222 failures 0
+43100 of 56222 failures 0
+43150 of 56222 failures 0
+43200 of 56222 failures 0
+43250 of 56222 failures 0
+43300 of 56222 failures 0
+43350 of 56222 failures 0
+43400 of 56222 failures 0
+43450 of 56222 failures 0
+43500 of 56222 failures 0
+43550 of 56222 failures 0
+43600 of 56222 failures 0
+43650 of 56222 failures 0
+43700 of 56222 failures 0
+43750 of 56222 failures 0
+43800 of 56222 failures 0
+43850 of 56222 failures 0
+43900 of 56222 failures 0
+43950 of 56222 failures 0
+44000 of 56222 failures 0
+44050 of 56222 failures 0
+44100 of 56222 failures 0
+44150 of 56222 failures 0
+44200 of 56222 failures 0
+44250 of 56222 failures 0
+44300 of 56222 failures 0
+44350 of 56222 failures 0
+44400 of 56222 failures 0
+44450 of 56222 failures 0
+44500 of 56222 failures 0
+44550 of 56222 failures 0
+44600 of 56222 failures 0
+44650 of 56222 failures 0
+44700 of 56222 failures 0
+44750 of 56222 failures 0
+44800 of 56222 failures 0
+44850 of 56222 failures 0
+44900 of 56222 failures 0
+44950 of 56222 failures 0
+45000 of 56222 failures 0
+45050 of 56222 failures 0
+45100 of 56222 failures 0
+45150 of 56222 failures 0
+45200 of 56222 failures 0
+45250 of 56222 failures 0
+45300 of 56222 failures 0
+45350 of 56222 failures 0
+45400 of 56222 failures 0
+45450 of 56222 failures 0
+45500 of 56222 failures 0
+45550 of 56222 failures 0
+45600 of 56222 failures 0
+45650 of 56222 failures 0
+45700 of 56222 failures 0
+45750 of 56222 failures 0
+45800 of 56222 failures 0
+45850 of 56222 failures 0
+45900 of 56222 failures 0
+45950 of 56222 failures 0
+46000 of 56222 failures 0
+46050 of 56222 failures 0
+46100 of 56222 failures 0
+46150 of 56222 failures 0
+46200 of 56222 failures 0
+46250 of 56222 failures 0
+46300 of 56222 failures 0
+46350 of 56222 failures 0
+46400 of 56222 failures 0
+46450 of 56222 failures 0
+46500 of 56222 failures 0
+46550 of 56222 failures 0
+46600 of 56222 failures 0
+46650 of 56222 failures 0
+46700 of 56222 failures 0
+46750 of 56222 failures 0
+46800 of 56222 failures 0
+46850 of 56222 failures 0
+46900 of 56222 failures 0
+46950 of 56222 failures 0
+47000 of 56222 failures 0
+47050 of 56222 failures 0
+47100 of 56222 failures 0
+47150 of 56222 failures 0
+47200 of 56222 failures 0
+47250 of 56222 failures 0
+47300 of 56222 failures 0
+47350 of 56222 failures 0
+47400 of 56222 failures 0
+47450 of 56222 failures 0
+47500 of 56222 failures 0
+47550 of 56222 failures 0
+47600 of 56222 failures 0
+47650 of 56222 failures 0
+47700 of 56222 failures 0
+47750 of 56222 failures 0
+47800 of 56222 failures 0
+47850 of 56222 failures 0
+47900 of 56222 failures 0
+47950 of 56222 failures 0
+48000 of 56222 failures 0
+48050 of 56222 failures 0
+48100 of 56222 failures 0
+48150 of 56222 failures 0
+48200 of 56222 failures 0
+48250 of 56222 failures 0
+48300 of 56222 failures 0
+48350 of 56222 failures 0
+48400 of 56222 failures 0
+48450 of 56222 failures 0
+48500 of 56222 failures 0
+48550 of 56222 failures 0
+48600 of 56222 failures 0
+48650 of 56222 failures 0
+48700 of 56222 failures 0
+48750 of 56222 failures 0
+48800 of 56222 failures 0
+48850 of 56222 failures 0
+48900 of 56222 failures 0
+48950 of 56222 failures 0
+49000 of 56222 failures 0
+49050 of 56222 failures 0
+49100 of 56222 failures 0
+49150 of 56222 failures 0
+49200 of 56222 failures 0
+49250 of 56222 failures 0
+49300 of 56222 failures 0
+49350 of 56222 failures 0
+49400 of 56222 failures 0
+49450 of 56222 failures 0
+49500 of 56222 failures 0
+49550 of 56222 failures 0
+49600 of 56222 failures 0
+49650 of 56222 failures 0
+49700 of 56222 failures 0
+49750 of 56222 failures 0
+49800 of 56222 failures 0
+49850 of 56222 failures 0
+49900 of 56222 failures 0
+49950 of 56222 failures 0
+50000 of 56222 failures 0
+50050 of 56222 failures 0
+50100 of 56222 failures 0
+50150 of 56222 failures 0
+50200 of 56222 failures 0
+50250 of 56222 failures 0
+50300 of 56222 failures 0
+50350 of 56222 failures 0
+50400 of 56222 failures 0
+50450 of 56222 failures 0
+50500 of 56222 failures 0
+50550 of 56222 failures 0
+50600 of 56222 failures 0
+50650 of 56222 failures 0
+50700 of 56222 failures 0
+50750 of 56222 failures 0
+50800 of 56222 failures 0
+50850 of 56222 failures 0
+50900 of 56222 failures 0
+50950 of 56222 failures 0
+51000 of 56222 failures 0
+51050 of 56222 failures 0
+51100 of 56222 failures 0
+51150 of 56222 failures 0
+51200 of 56222 failures 0
+51250 of 56222 failures 0
+51300 of 56222 failures 0
+51350 of 56222 failures 0
+51400 of 56222 failures 0
+51450 of 56222 failures 0
+51500 of 56222 failures 0
+51550 of 56222 failures 0
+51600 of 56222 failures 0
+51650 of 56222 failures 0
+51700 of 56222 failures 0
+51750 of 56222 failures 0
+51800 of 56222 failures 0
+51850 of 56222 failures 0
+51900 of 56222 failures 0
+51950 of 56222 failures 0
+52000 of 56222 failures 0
+52050 of 56222 failures 0
+52100 of 56222 failures 0
+52150 of 56222 failures 0
+52200 of 56222 failures 0
+52250 of 56222 failures 0
+52300 of 56222 failures 0
+52350 of 56222 failures 0
+52400 of 56222 failures 0
+52450 of 56222 failures 0
+52500 of 56222 failures 0
+52550 of 56222 failures 0
+52600 of 56222 failures 0
+52650 of 56222 failures 0
+52700 of 56222 failures 0
+52750 of 56222 failures 0
+52800 of 56222 failures 0
+52850 of 56222 failures 0
+52900 of 56222 failures 0
+52950 of 56222 failures 0
+53000 of 56222 failures 0
+53050 of 56222 failures 0
+53100 of 56222 failures 0
+53150 of 56222 failures 0
+53200 of 56222 failures 0
+53250 of 56222 failures 0
+53300 of 56222 failures 0
+53350 of 56222 failures 0
+53400 of 56222 failures 0
+53450 of 56222 failures 0
+53500 of 56222 failures 0
+53550 of 56222 failures 0
+53600 of 56222 failures 0
+53650 of 56222 failures 0
+53700 of 56222 failures 0
+53750 of 56222 failures 0
+53800 of 56222 failures 0
+53850 of 56222 failures 0
+53900 of 56222 failures 0
+53950 of 56222 failures 0
+54000 of 56222 failures 0
+54050 of 56222 failures 0
+54100 of 56222 failures 0
+54150 of 56222 failures 0
+54200 of 56222 failures 0
+54250 of 56222 failures 0
+54300 of 56222 failures 0
+54350 of 56222 failures 0
+54400 of 56222 failures 0
+54450 of 56222 failures 0
+54500 of 56222 failures 0
+54550 of 56222 failures 0
+54600 of 56222 failures 0
+54650 of 56222 failures 0
+54700 of 56222 failures 0
+54750 of 56222 failures 0
+54800 of 56222 failures 0
+54850 of 56222 failures 0
+54900 of 56222 failures 0
+54950 of 56222 failures 0
+55000 of 56222 failures 0
+55050 of 56222 failures 0
+55100 of 56222 failures 0
+55150 of 56222 failures 0
+55200 of 56222 failures 0
+55250 of 56222 failures 0
+55300 of 56222 failures 0
+55350 of 56222 failures 0
+55400 of 56222 failures 0
+55450 of 56222 failures 0
+55500 of 56222 failures 0
+55550 of 56222 failures 0
+55600 of 56222 failures 0
+55650 of 56222 failures 0
+55700 of 56222 failures 0
+55750 of 56222 failures 0
+55800 of 56222 failures 0
+55850 of 56222 failures 0
+55900 of 56222 failures 0
+55950 of 56222 failures 0
+56000 of 56222 failures 0
+56050 of 56222 failures 0
+56100 of 56222 failures 0
+56150 of 56222 failures 0
+56200 of 56222 failures 0
+56222 of 56222 failures 0
+Traceback (most recent call last):
+  File "/root/projects/outputs/WCL_AB_validation_run01/dashboard/observed.py", line 41, in <module>
+    fcntl.flock(fp,fcntl.LOCK_EX|fcntl.LOCK_NB);module.main()
+                                                ^^^^^^^^^^^^^
+  File "/root/projects/outputs/WCL_AB_validation_run01/execute.py", line 108, in main
+    summarize(tasks,root)
+  File "/root/projects/outputs/WCL_AB_validation_run01/reporting.py", line 69, in summarize
+    contrasts[contrasts['mode']=='OPEN'].to_csv(D/'horizon_paired.csv',index=False)
+              ~~~~~~~~~^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'mode'
+horizon_paired 2040
+closed_loop_paired 5766
+daily_differences 18072
+latency_and_rf 1086
+transfer_and_subgroups 2948
+All exports complete

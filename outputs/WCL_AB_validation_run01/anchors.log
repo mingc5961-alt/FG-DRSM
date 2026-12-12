@@ -1,0 +1,17 @@
+                  anchor  scene   computed  printed  clusters  matched
+          latency_ms P95     L0   9.502620    9.500       NaN     True
+          latency_ms P99     L0  20.146877   20.150       NaN     True
+            433 risk_pct    R16   1.819106    1.820      48.0     True
+           433 zero_Mbps    R16 212.391233  212.400      48.0     True
+            849 risk_pct    R16   1.800540    1.800      48.0     True
+           849 zero_Mbps    R16 638.993759  638.990      48.0     True
+            849 P95_Mbps    R16 638.241120  638.240      48.0     True
+           Fig3 F-K Mbps    R16  40.216036   40.220      48.0     True
+            433 risk_pct     M8   1.946138    1.950      48.0     True
+           433 zero_Mbps     M8 207.418333  207.400      48.0     True
+            849 risk_pct     M8   3.097758    3.100      48.0     True
+           849 zero_Mbps     M8 633.114292  633.110      48.0     True
+            849 P95_Mbps     M8 631.941701  631.940      48.0     True
+           Fig3 F-K Mbps     M8  24.160998   24.160      48.0     True
+    Fig2 F-K seconds all    R16   0.334505    0.335      48.0     True
+Fig2 F-K seconds revisit IDF_DS   0.578102    0.578       8.0     True
