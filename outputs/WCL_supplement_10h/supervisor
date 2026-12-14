@@ -1,0 +1,25 @@
+#!/bin/bash
+set -euo pipefail
+source /root/rivermind-data/run02/env
+cd "$ROOT/outputs/WCL_supplement_10h"
+exec 9> supplement.lock
+flock -n 9 || exit 1
+echo $$ >worker.pid
+date -u
+echo WAIT >stage
+until grep -qx COMPLETE "$ROOT/stage" && test -s "$OUT/accepted.json";do sleep 15;done
+run(){
+ for sec in 20 60 180 300 600;do
+  if "$PY" -Bu "$1";then return;fi
+  date -u;echo "retry $1 in $sec s";sleep "$sec"
+ done
+ "$PY" -Bu "$1"
+}
+echo SIM >stage
+run supplemental.py
+echo VERIFY >stage
+run extra_stats.py
+echo REPORT >stage
+run write_report.py
+echo COMPLETE >stage
+date -u

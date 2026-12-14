@@ -1,0 +1,455 @@
+{
+ "version": "f114369d85d6767e83e926fa732428181e6785ca0951ec2e92e2f227f1611f07",
+ "utc": "2026-12-13T08:34:49.673681+00:00",
+ "matched": 64,
+ "results": [
+  {
+   "task_id": "W0001_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0001_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0001_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0001_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0003_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0003_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0003_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0003_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0005_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0005_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0005_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0005_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0006_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0006_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0006_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0006_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0009_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0009_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0009_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0009_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0011_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0011_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0011_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0011_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0013_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0013_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0013_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0013_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0014_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0014_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0014_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0014_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0018_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0018_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0018_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0018_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0022_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0022_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0022_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0022_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0026_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0026_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0026_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0026_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0028_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0028_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0028_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0028_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0036_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0036_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0036_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0036_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0040_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0040_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0040_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0040_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0044_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0044_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0044_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0044_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0046_9614000",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0046_9614001",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0046_9614002",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  },
+  {
+   "task_id": "W0046_9614003",
+   "ok": true,
+   "failed": [],
+   "delta_mbps": 0.0,
+   "delta_T_sum": 0.0
+  }
+ ]
+}

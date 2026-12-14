@@ -1,0 +1,44 @@
+Synthetic change case none 0 OK
+Synthetic change case default 7560 OK
+Synthetic change case all 10056 OK
+v2 OK: 45060 required, 43776 conditional EDF, 2400 selection checks, 120 exploratory rows, two profiles, masks and Holm.
+archive hashes OK, conditional additions 0
+{
+  "profile": "light9",
+  "evaluation": {
+    "cells": 550,
+    "tasks": 30468,
+    "proxy_cpu_h": 48.531
+  },
+  "fixed_development": {
+    "cells": 228,
+    "tasks": 14592,
+    "proxy_cpu_h": 22.627
+  },
+  "edf_pool": {
+    "cells": 684,
+    "tasks": 43776,
+    "proxy_cpu_h": 67.3
+  },
+  "required_keys": 45060,
+  "minimum_keys": 49924,
+  "maximum_keys": 88836,
+  "development_score_ceiling": 97280,
+  "benchmark_calls": 550152
+}
+Design only. No experiments executed.
+{'archive_sha256': '8fe817e99b30250fc8a64ab10a2fcc3b5eed3e51bf5021a83786e490cd7b85fe', 'total_world_rows': 53664, 'matched_full_rows': 6624, 'max_abs_error_mbps': 0.0, 'bootstrap': 10000, 'rng': 20261211, 'interpretation': 'Post hoc. 650 and FULL share update and steering decisions. No inference on other policies.', 'M8_random_fully_followed_updates': {'F': np.float64(415.9791666666667), 'K': np.float64(403.3020833333333), 'delta': np.float64(12.677083333333334), 'basic95': [11.786328125000002, 13.567708333333334]}}
+R16 433 48 K capacity_mbps 166.928 276.489 -109.561 -111.062 -108.022
+R16 640 48 K capacity_mbps 453.118 418.677 34.441 26.985 41.868
+R16 849 192 K capacity_mbps 685.06 580.095 104.964 99.714 110.148
+R16 849 48 K capacity_mbps 685.644 579.747 105.897 95.402 116.157
+R16 1440 48 K capacity_mbps 1151.32 988.908 162.411 147.645 176.826
+R16 2880 48 K capacity_mbps 1551.478 1560.346 -8.867 -9.804 -7.879
+R16 5760 48 K capacity_mbps 1482.83 1486.286 -3.456 -3.519 -3.396
+M8 433 48 K capacity_mbps 163.118 277.995 -114.876 -116.563 -113.085
+M8 640 48 K capacity_mbps 416.583 411.172 5.412 -0.024 10.575
+M8 849 192 K capacity_mbps 618.927 571.25 47.677 44.072 51.331
+M8 849 48 K capacity_mbps 617.25 570.042 47.208 39.561 54.686
+M8 1440 48 K capacity_mbps 1064.057 981.893 82.164 71.08 93.096
+M8 2880 48 K capacity_mbps 1548.714 1558.919 -10.205 -11.095 -9.219
+M8 5760 48 K capacity_mbps 1482.267 1485.933 -3.667 -3.741 -3.593

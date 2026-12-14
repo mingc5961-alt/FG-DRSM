@@ -1,0 +1,5 @@
+[(433, 'old-KF-PS-Centered-0.05-1-mixed'), (849, 'old-KF-PS-Centered-0.05-1-mixed')]
+old_world 433 ['uid', 'end', 'prefix', 'center_hash', 'choice', 'source', 'hold', 'life_s']
+{'delay_s': 0, 'transition': 'old', 'load_650_mbps': np.float64(204.84315058820678), 'capacity_mbps': np.float64(204.9958694329144), 'transmit_s': np.float64(22.217599999991638), 'tx_unlock_pct': np.float64(0.35647414662265636)}
+UavG_P0A10VarS4_1 ['UavG_P0A10VarS8_3', 'UavG_P0A20VarS8_1', 'UavG_P0A20VarS8_4', 'UavG_P0A40VarS2_1', 'UavG_P0A40VarS2_2', 'UavG_P0A40VarS2_3', 'UavG_P0A40VarS4_1', 'UavG_P0A40VarS4_2', 'UavY_P0A10VarS2_2', 'UavY_P0A10VarS2_3', 'UavY_P0A10VarS4_1', 'UavY_P0A10VarS4_2', 'UavY_P0A10VarS4_3', 'UavY_P0A10VarS6_1', 'UavY_P0A10VarS6_3', 'UavY_P0A20VarS2_1', 'UavY_P200A10VarS2_1', 'UavY_P200A20VarS2_1', 'UavY_P200A20VarS2_3', 'UavY_P200A20VarS4_2', 'UavY_P200A20VarS4_3', 'UavY_P200A20VarS6_1', 'UavY_P200A20VarS6_2', 'UavY_P200A20VarS6_3']
+old_flight 49 ['uid', 'time', 'key', 'choice', 'source', 'life_s', 'position_m_3s', 'angle_deg_3s', 'beam_pass_pct_3s']

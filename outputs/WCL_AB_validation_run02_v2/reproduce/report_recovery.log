@@ -1,0 +1,14 @@
+report.py:28: DtypeWarning: Columns (3: unit, 9: budget, 29: fallback, 30: initial, 33: missed, 36: returned, 37: seed, 38: wait_s, 45: center_external, 46: center_local) have mixed types. Specify dtype option on import or set low_memory=False.
+  d=pd.read_csv(D/'evaluation.csv',keep_default_na=False)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "report.py", line 29, in report
+    d=d.sort_values('unit');checks=pd.read_csv(D/'eligibility.csv')
+      ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/rivermind-data/run02/venv/lib/python3.12/site-packages/pandas/core/frame.py", line 9341, in sort_values
+    indexer = nargsort(
+              ^^^^^^^^^
+  File "/root/rivermind-data/run02/venv/lib/python3.12/site-packages/pandas/core/sorting.py", line 473, in nargsort
+    indexer = non_nan_idx[non_nans.argsort(kind=kind)]
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'str' and 'int'

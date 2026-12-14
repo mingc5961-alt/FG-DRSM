@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "8fe817e99b30250fc8a64ab10a2fcc3b5eed3e51bf5021a83786e490cd7b85fe",
+  "total_world_rows": 53664,
+  "matched_full_rows": 6624,
+  "max_abs_error_mbps": 0.0,
+  "bootstrap": 10000,
+  "rng": 20261211,
+  "interpretation": "Post hoc. 650 and FULL share update and steering decisions. No inference on other policies.",
+  "M8_random_fully_followed_updates": {
+    "F": 415.9791666666667,
+    "K": 403.3020833333333,
+    "delta": 12.677083333333334,
+    "basic95": [
+      11.786328125000002,
+      13.567708333333334
+    ]
+  }
+}

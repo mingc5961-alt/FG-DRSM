@@ -1,0 +1,470 @@
+--- /root/rivermind-data/run02/prev/outputs/WCL_AB_validation_run01/benchmark.py	2026-12-13 08:26:54.767037404 +0000
++++ code/benchmark.py	2026-12-13 08:41:13.969186446 +0000
+@@ -1,40 +1,51 @@
+-from development import *
+-from cpu_benchmark import least_busy
+-import heads
++from v2_common import *
++from time import perf_counter_ns
+ from threadpoolctl import threadpool_limits
+-from time import perf_counter_ns as now
+-def latency():
+-    p.warm()
+-    core=least_busy();os.sched_setaffinity(0,{core})
+-    traces=[]
+-    for seed in range(821100,821103):
+-        for g in ['R16','M8']:
+-            w=world_for(g,seed)
+-            a=pd.read_csv(p.D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz')
+-            a=a[a.policy==p.load_service().policy.tag].sort_values('receipt')
+-            traces.append((g,[(int(r.uid),w.observe(int(r.uid),float(p.closed.SLOTS[r.tick]+p.closed.COST))) for r in a.itertuples()]))
+-    assert sum(len(x) for _,x in traces)==5094
+-    trees=joblib.load(FIT/'trees.joblib')
+-    out=D/'latency';out.mkdir(exist_ok=True)
+-    stats=[]
+-    for m in 'F Q K KS DQ CQR CM ZB NM'.split():
+-        fn=out/(m+'.npz')
+-        if not fn.exists():
+-            h=Head(row(m,'R16'),trees=trees)
+-            for u,o in traces[0][1][:128]:h.buy(u,o)
+-            stamps=[]
+-            for rep in range(3):
+-                for g,trace in traces:
+-                    h=Head(row(m,g),trees=trees)
+-                    for u,o in trace:
+-                        a=now();h.buy(u,o);stamps.append(now()-a)
+-                print(m,rep+1,len(stamps),flush=True)
+-            with fn.with_suffix('.tmp').open('wb') as fp:np.savez(fp,ms=np.array(stamps)*1e-6,core=core,rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,load=os.getloadavg())
+-            fn.with_suffix('.tmp').replace(fn)
+-        with np.load(fn) as z:
+-            a=z['ms'];assert len(a)==15282
+-            stats.append(dict(method=m,core=int(z['core']),warm=128,n=len(a),P50=np.percentile(a,50),P95=np.percentile(a,95),
+-                P99=np.percentile(a,99),over10=(a>10).sum(),over20=(a>20).sum(),peak_process_KiB=int(z['rss']),load1=z['load'][0]))
+-    pd.DataFrame(stats).to_csv(D/'latency.csv',index=False)
++from heads import weights_for
++from cpu_benchmark import least_busy
++def main():
++ core=read(OUT/'timing_lock.json')['config']['core'] if (OUT/'timing_lock.json').exists() else least_busy();os.sched_setaffinity(0,{core})
++ siblings=Path(f'/sys/devices/system/cpu/cpu{core}/topology/thread_siblings_list').read_text().strip()
++ assert os.sched_getaffinity(0)=={core}
++ folder=OUT/'benchmark';folder.mkdir(exist_ok=True)
++ begin=time.monotonic();p.warm();traces=[];keys=[]
++ for seed in range(821100,821103):
++  for g in ('R16','M8'):
++   w=world(g,seed)
++   a=pd.read_csv(p.D/'module1_closed_loop'/f'{g}-{seed}-849.receipts.csv.gz')
++   a=a[a.policy==p.load_service().policy.tag].sort_values('receipt')
++   trace=[(int(r.uid),w.observe(int(r.uid),float(p.closed.SLOTS[r.tick]+p.closed.COST))) for r in a.itertuples()]
++   traces.append((g,w,trace));keys.extend((seed,g,u,o.t) for u,o in trace)
++ assert len(keys)==5094
++ for src in ('0','L','E','EL'):weights_for(src)
++ save(folder/'inputs.json',keys)
++ arms=DESIGN['benchmark_arms']
++ lock=freeze('timing_lock',[folder/'inputs.json',OUT/'inner.json',*D.glob('*.py'),*(OUT/'old_raw').glob('*.joblib'),A/'fit/trees.joblib',LOCK/'design.json'],dict(core=core,siblings=siblings,arms=arms,hardware=Path('/proc/cpuinfo').read_text().split('model name')[1].splitlines()[0]))
++ print('physical core',core,'siblings',siblings,'cold_s',time.monotonic()-begin,'pss',pss(),flush=True)
++ def call(name,g,w,trace):
++  arm,ap=name.split('.');ap='ADAPT_CODEBOOK' if ap=='ADAPT' else ap
++  h=Head(dict(row(method(arm),g),arm=arm,diagnostics=False));ns=[]
++  for u,o in trace:
++   t=perf_counter_ns();q=h.buy(u,o);choose_pair(w,h,u,q.center,ap);ns.append(perf_counter_ns()-t)
++  return ns
++ for name in arms:
++  g,w,tr=traces[0];assert len(call(name,g,w,tr[:128]))==128
++ for rep,order in enumerate([arms,arms[::-1],arms[12:]+arms[:12]]):
++  for name in order:
++   f=folder/f'{rep}-{name}.npy';rec=f.with_suffix('.json')
++   if rec.exists() and f.exists() and read(rec)==dict(lock=lock,sha=sha(f)):continue
++   stamps=np.array([ns for g,w,trace in traces for ns in call(name,g,w,trace)],dtype=np.int64)
++   assert stamps.shape==(5094,) and np.all(stamps>0)
++   tmp=f.with_suffix('.tmp')
++   with tmp.open('wb') as fp:np.save(fp,stamps)
++   tmp.replace(f);save(rec,dict(lock=lock,sha=sha(f)))
++   print(now(),rep,name,len(stamps),pss(),flush=True)
++ stats=[]
++ for name in arms:
++  a=np.concatenate([np.load(folder/f'{rep}-{name}.npy') for rep in range(3)])*1e-6
++  assert len(a)==15282
++  stats.append(dict(path=name,core=core,warm=128,n=len(a),P50=np.percentile(a,50),P95=np.percentile(a,95),P99=np.percentile(a,99),over10=(a>10).sum(),over20=(a>20).sum(),pss=pss(),peak_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss))
++ assert sum(r['n'] for r in stats)==550152
++ table(OUT/'latency.csv',stats)
+ if __name__=='__main__':
+-    with threadpool_limits(limits=1):latency()
++ with threadpool_limits(limits=1):main()
+--- /root/rivermind-data/run02/prev/outputs/WCL_AB_validation_run01/flight.py	2026-12-13 08:26:54.799037160 +0000
++++ code/flight.py	2026-12-13 08:38:00.198428744 +0000
+@@ -21,7 +21,7 @@
+     days=panel_days(r['panel']);day=list(days)[slot-1]
+     scene='AMOVFLY' if r['panel']=='AMOV' else 'IDF_DS'
+     cadence=float(r['cadence_s']);method=r['method']
+-    delay=delay_profile(method,r['delay'],1,0)[0]
++    delay=r['seconds']
+     measure=delayed_measure(delay)
+     units=[];events=[];bits=seconds=0.
+     for unit in days[day]:
+@@ -32,6 +32,10 @@
+             *_,donors=data_and_bank(scene,unit,mode)
+             if mode=='past_days_other_uav':
+                 assert all(PROTOCOLS[k]['uav']!=PROTOCOLS[unit]['uav'] and PROTOCOLS[k]['day']<day for k in donors)
++            if mode!='sim_bank':
++                info=PROTOCOLS if scene=='AMOVFLY' else ORIG_LOGS
++                date_key='day' if scene=='AMOVFLY' else 'date'
++                assert all(str(pd.Timestamp(info[k][date_key]).date())<day for k in donors)
+         else:empty_bank()
+         parts,times,obs=real_link.traces(scene,unit,cadence)
+         svc=Head(r,scale,trees() if method in ('DQ','CQR') else None)
+@@ -59,6 +63,7 @@
+     a=summary(np.array([e['L'] for e in selected]),np.array([e['d'] for e in selected]),len(selected))
+     a.update(day=day,flights=units,opportunities=len(events),censored=len(events)-len(selected),delay_s=delay,
+              bits=bits,duration=seconds,mbps=bits/seconds/1e6 if seconds else 0.)
++    reset_bank()
+     return a,events,None
+ if __name__=='__main__':
+     pd.DataFrame([(panel,i,day,k) for panel in ('AMOV','IDF') for i,(day,v) in enumerate(panel_days(panel).items(),1) for k in v],
+--- /root/rivermind-data/run02/prev/outputs/WCL_AB_validation_run01/heads.py	2026-12-13 08:26:54.807037099 +0000
++++ code/heads.py	2026-12-13 08:37:17.134708658 +0000
+@@ -76,41 +76,77 @@
+         mat=(A+S)*q*q;A=np.zeros_like(A)
+     return m.issue_values(np.zeros((1,len(plan),2)),A[None],mat[None],1.)[0]
+ 
++from tree_sources import packet_for,vector
++from functools import lru_cache
++import joblib
++@lru_cache(None)
++def weights_for(k):
++ if k=='EL':return joblib.load(D/'fit/trees.joblib')
++ return joblib.load(D.parent/'old_raw'/(k+'.joblib'))
++@lru_cache(None)
++def inner():
++ return json.loads((D.parent/'inner.json').read_bytes())
++def restricted(c,arm):
++ if arm in ('SL','PL'):return packet_for(c,'L')
++ if arm in ('SE','PE'):return packet_for(c,'E')
++ if arm in ('HL','HE','H0'):return mask(c,{'HL':'L','HE':'E','H0':'NONE'}[arm])
++ if arm=='BIAS0':return dict(c,donor_paths_bias=c['donor_paths'],external_with_bias=c['external'])
++ return c
+ class Head:
+-    def __init__(self,row,scale=1.,trees=None):
+-        self.r=row;self.scale=scale;self.trees=trees;self.hist=defaultdict(list)
+-        self.name=row['method']
+-        self.base=Service('L2_calibrated' if self.name=='NM' else 'L0')
+-        self.tracks=self.base.tracks
+-        from sources import track_type
+-        if self.name!="NM":self.tracks=defaultdict(track_type(row))
+-        self.extra={}
+-    def buy(self,u,o):
+-        if self.name=='NM':
+-            v=self.base.buy(u,o)
+-            return p.closed.Purchase(o.t,v.center,duration(v.hold,self.scale),'NM')
+-        tr=self.tracks[u];mu,var=tr.update_kf(o.t,o.position)
+-        (plan,_),choice,c=tr.paid(o,True,False,True)
+-        hist=self.hist[u];hist.append((o.t,p.m.m4.direction(o.position)))
+-        self.extra=dict(source=p.core.group(c),donors=c['donor_count'],local=c['local_count'],span=o.t-hist[-3][0] if len(hist)>=3 else None)
+-        name=self.name;v=self.r['variant']
+-        if name=='F':
+-            c=mask(c,self.r['head_sources'])
+-            if v=='BASE' or v.startswith('GATE_'):
+-                (h,_),=p.core.sign(c,plan,o,mu,var,[p.cg.Policy('old',p.PS,.05,1.)])
+-            else:h=alternative(c,plan,o,mu,var,v)
+-        elif name=='KS':
+-            (h,_),=p.core.sign(c,plan,o,mu,var,[p.cg.Policy('old',p.STRAT,.05,1.)])
+-        elif name=='K':h=physical(plan,mu,var)
+-        elif name=='Q':
+-            h,details=simple(c,plan,o,physical(plan,mu,var),float(self.r['target_pct'])/100,(32,32))
+-            self.extra.update(details)
+-        elif name=='CM':h=cheng_single(plan,c,self.base.nominal['cheng'])
+-        elif name=='ZB':
+-            cold=physical(plan,mu,var) if len(hist)==1 else 0.
+-            h=zhang_holds(zhang_delta(hist,plan)[None],np.array([len(hist)]),np.array([cold]),self.base.zwidth)[0]
+-        elif name in ('DQ','CQR'):
+-            tree,correction=self.trees[name]
+-            h=tree.predict(features(c,plan,o,mu,var)[None])[0]-correction
+-        else:raise NotImplementedError(name)
+-        return p.closed.Purchase(o.t,plan,duration(h,self.scale),choice)
++ def __init__(self,row,scale=1.,trees=None):
++  self.r=row;self.scale=scale;self.name=row['method'];self.arm=row.get('arm',self.name)
++  self.extra={};self.j=0;self.memo=row.get('memo');self.diagnostics=row.get('diagnostics',True)
++  self.base=Service('L2_calibrated' if self.name=='NM' else 'L0')
++  from sources import track_type
++  self.tracks=self.base.tracks if self.name=='NM' else defaultdict(track_type(row))
++  if self.name in ('DQ','CQR'):
++   self.src=self.arm.split('_')[1] if '_' in self.arm else 'EL'
++   self.tree,self.correction=weights_for(self.src)[self.arm]
++ def buy(self,u,o):
++  name=self.name;arm=self.arm
++  if name=='NM':
++   v=self.base.buy(u,o);self.raw=v.hold
++   self.extra=dict(branch='native',source=0,donors=0,local=0,bias=0.,raw=v.hold)
++   return p.closed.Purchase(o.t,v.center,duration(v.hold,self.scale),'NM')
++  j=self.j;self.j+=1
++  tr=self.tracks[u]
++  if self.memo is not None and j<len(self.memo):
++   uid,t,pos,plan,choice,c,mu,var,diag,preds=self.memo[j]
++   assert uid==u and t==o.t and np.array_equal(pos,o.position)
++   tr.kf_result=(mu,var)
++  else:
++   mu,var=tr.update_kf(o.t,o.position)
++   (plan,_),choice,c=tr.paid(o,True,False,True)
++   preds={};diag={}
++   if self.diagnostics:
++    diag=dict(branch=str(choice),prefix=tr.key.hex(),span=o.t-tr.hist[-3].t if len(tr.hist)>=3 else None,
++              cg=tr.cg,hg=tr.hg,bias=tr.bias,reason=tr.old_gate.reason,local_ids=[int(x) for x in tr.loc_ids],
++              paired=tr.old_gate.pair_count,single=tr.old_gate.single_count)
++   if self.memo is not None:self.memo.append((u,o.t,o.position,plan,choice,c,mu,var,diag,preds))
++  orig=c
++  if name=='F':
++   c=restricted(c,arm)
++   if arm in ('AS','AJ'):
++    a,_,s=p.core.matrices(c,plan,o.covariance,mu,var,True)
++    q=inner()[arm][p.core.group(c)]
++    if arm=='AJ':s=a+s;a=np.zeros_like(a)
++    h=p.m.m4.issue_values(np.zeros((1,len(plan),2)),a[None],s[None],q)[0]
++   elif arm in ('A0','NC'):h=alternative(c,plan,o,mu,var,{'A0':'ANCHOR_ZERO','NC':'NO_CROSS_FACTOR'}[arm])
++   else:(h,_),=p.core.sign(c,plan,o,mu,var,[p.cg.Policy('old',p.PS,.05,1.)])
++  elif name=='KS':(h,_),=p.core.sign(c,plan,o,mu,var,[p.cg.Policy('old',p.STRAT,.05,1.)])
++  elif name=='K':h=physical(plan,mu,var)
++  elif name=='Q':h,details=simple(c,plan,o,physical(plan,mu,var),.015,(32,32))
++  elif name in ('DQ','CQR'):
++   c=packet_for(c,self.src)
++   if self.src not in preds:preds[self.src]=self.tree.predict(features(c,plan,o,mu,var)[None])[0]
++   h=preds[self.src]-self.correction
++  else:raise ValueError(name)
++  self.raw=h
++  if self.diagnostics:
++   self.extra=dict(diag,raw=h,source=p.core.group(c),donors=int(c['donor_count']),local=int(c['local_count']),
++     ids=c['donor_ids'].tolist(),dw=c['donor_weights'].tolist(),lw=c['local_weights'].tolist(),
++     bias_used=0 if arm in ('BIAS0','PL','PE','SL','SE') or arm.endswith(('_E','_0','_L')) else diag['bias'])
++   if name=='Q':self.extra.update(details)
++   if self.r.get('sample'):
++    self.extra['paths']=[np.nan_to_num(x).tolist() for x in (plan,c['local_paths'],c['donor_paths_bias'])]
++  return p.closed.Purchase(o.t,plan,duration(h,self.scale),choice)
+--- /root/rivermind-data/run02/prev/outputs/WCL_AB_validation_run01/simulation.py	2026-12-13 08:26:55.063035152 +0000
++++ code/simulation.py	2026-12-13 08:38:00.198428744 +0000
+@@ -13,6 +13,7 @@
+ def lat(method):return np.load(D/'latency'/(method+'.npz'))['ms']/1000
+ def delay_profile(method,mode,n,seed):
+     if mode in ('ZERO','NA'):return np.zeros(n)
++    if mode=='NEW_P95':return np.full(n,float(method))
+     a=lat(method)
+     if mode in ('P95','P99'):return np.full(n,np.percentile(a,int(mode[1:])))
+     if mode=='FIFO':
+@@ -46,35 +47,43 @@
+ def run(r,seed,scale,save=False,with_trees=True):
+     reset_bank()
+     if r['bank']=='NO_BANK':empty_bank()
+-    elif r['bank'] not in ('NATIVE','FAMILY_HOLD','WRONG_FAMILY'):raise NotImplementedError(r['bank'])
++    elif r['bank'] in ('FORK_OK96','FORK_BAD96'):stress.install(r['bank'],0)
++    elif r['bank'] not in ('NATIVE','FAMILY_HOLD','WRONG_FAMILY','SAME96','BALANCED96'):raise NotImplementedError(r['bank'])
+ 
+-    w=world_for(r['panel'],seed)
++    import copy
++    w=copy.copy(r['world']) if 'world' in r else world_for(r['panel'],seed)
++    if r['shift']=='TURN_SHIFT':w.positions=w.positions.copy()
+     stress.shift_world(w,r['shift'])
+     radio=p.closed.Radio(w.cfg);radio.threshold-=5
+     active=[None]*16;blocked=[];lost=0
+-    families=[stress.family(w,seed,u) for u in range(16)]
++    fam=r.get('families')
+     for v in (w.positions,w.noise,w.shadows,w.velocities):v.flags.writeable=False
+-    b=int(r['budget']);method=r['method'];schedule=r['schedule']
+-    delays=delay_profile(method,r['delay'],b,seed)
++    starts=r.get('starts');b=len(starts) if starts is not None else int(r['budget']);method=r['method'];schedule=r['schedule']
++    delays=np.full(b,r['seconds'],dtype=float) if 'seconds' in r else delay_profile(method,r['delay'],b,seed)
+     if r['variant'] in ('PLAN_CAL','ANCHOR_JOINTCAL'):
+         if r['variant']=='PLAN_CAL':scale*=json.loads((D/'formula.json').read_bytes())[r['variant']]
+         if r['variant']=='PLAN_CAL':r=dict(r,variant='BASE')
+     svc=Head(r,scale,trees() if method in ('DQ','CQR') else None)
+     records=[];extra=[];pairs=[];pending=deque()
+     expires=np.zeros(16);origin=np.zeros(16);free=0.;wait=[]
+-    for j,start in enumerate(sensing_starts(b)):
++    for j,start in enumerate(sensing_starts(b) if starts is None else starts):
+         while pending and pending[0][0]<=start+1e-12:
+             _,u,q=pending.popleft();expires[u]=q.end+q.hold;origin[u]=q.end;active[u]=q
+         u=j%16 if schedule!='EDF' or j<16 else int(np.lexsort((np.arange(16),origin,expires))[0])
++        if 'sequence' in r:
++            u,t0=r['sequence'][j];assert abs(start+p.closed.COST-t0)<1e-12
+         t=start+p.closed.COST
+         if r['pilot']=='COUPLED' and not stress.quality(w,u,start,active[u],radio):
+             lost+=1;active[u]=None;expires[u]=0
+             blocked.append((t,min(180.,t+float(r['recovery_ms'])/1000)))
+             records.append((u,t,None,0.));pairs.append((32,32));wait.append(0.)
+             extra.append(dict(uid=u,t=t,recovery=True));continue
+-        if r['bank'] in ('FAMILY_HOLD','WRONG_FAMILY'):stress.install(r['bank'],families[u])
+-        if r['shift']=='COHERENT_WRONG':stress.install('COHERENT_WRONG',0)
++        if fam is not None:
++            mode='BALANCED96' if fam['random'][u] else r['bank']
++            stress.install(mode,0 if mode=='BALANCED96' else fam['labels'][u])
++
+         o=w.observe(u,t);q=svc.buy(u,o)
++        svc.extra.update(random=w.groups[u]==engine.GROUPS[5],input_sha=hashlib.sha256(np.asarray([u,t,*o.position,*o.covariance.ravel()],dtype='<f8').tobytes()).hexdigest())
+         pair=choose_pair(w,svc,u,q.center,r['aperture'])
+         wait.append(max(0,free-t) if r['delay']=='FIFO' else 0.)
+         delays[j]+=wait[-1];free=t+delays[j]
+@@ -83,14 +92,17 @@
+                           center=p.closed.signature(q.center)))
+     assert len(records)==b
+     n=sum(t<=170 for u,t,q,h in records)
+-    life=np.full(n,np.nan)
+-    for pair in set(pairs):
++    token=hashlib.sha256((''.join(e['center'] for e in extra)+str(pairs)).encode()).hexdigest()
++    reuse=r.get('lifetimes',{})
++    life=reuse.get(token,np.full(n,np.nan))
++    for pair in (set(pairs) if token not in reuse else []):
+         ix=[j for j in range(n) if pairs[j]==pair and records[j][2] is not None]
+         for k in range(0,len(ix),256):
+             idx=ix[k:k+256]
+             rec=[records[j] for j in idx]
+             actual=np.stack([p.truth(w,u,t,np.arange(501)*.02) for u,t,q,h in rec])
+             life[idx]=lifetime(np.stack([q.center for u,t,q,h in rec]),actual,pair)
++    reuse[token]=life
+     for e,l in zip(extra,life):
+         if np.isfinite(l):e['L']=l
+     a=summary(life[np.isfinite(life)],np.array([h for u,t,q,h in records[:n] if q is not None]),n)
+@@ -101,7 +113,7 @@
+     if r['mode']=='CLOSED':
+         g,slots=account(w,records,seed,delays,pairs,r,save,blocked)
+         a.update(g)
+-        if save and not lost and r['aperture']=='32x32' and r['amc']=='ARCHIVE' and r['load_mbps']=='650' and r['delay']!='FIFO':
++        if save and r.get('diagonal',False) and not lost and r['aperture']=='32x32' and r['amc']=='ARCHIVE' and r['load_mbps']=='650' and r['delay']!='FIFO':
+             from latency_replay import score
+             old=score(w,records,seed,delays[0],'old')
+             np.testing.assert_allclose(old['load_650_mbps'],a['mbps'],rtol=0,atol=1e-6)
+--- /root/rivermind-data/run02/prev/outputs/WCL_AB_validation_run01/sources.py	2026-12-13 08:26:55.063035152 +0000
++++ code/sources.py	2026-12-13 08:37:17.130708684 +0000
+@@ -1,32 +1,42 @@
+-"""Per-service paid track variants. Original functions and globals remain immutable."""
+ from binding import *
+ import inspect,textwrap
+-from types import SimpleNamespace
+-def track_type(row):
+-    src=row['center_sources'];v=row['variant'];hint=row['lap_hint']
+-    if src=='EL' and hint!='OFF' and not v.startswith('GATE_'):return p.ReceiptTrack
+-    if src not in ('NONE','E','L','EL'):raise ValueError(src)
+-    code=textwrap.dedent(inspect.getsource(p.m.Track.paid))
+-    def replace(old,new):
+-        nonlocal code
+-        if code.count(old)!=1:raise ValueError(old)
+-        code=code.replace(old,new)
+-    if hint!='ON':replace('ex=old_external(h,n,cov,hint)','ex=old_external(h,n,cov,None)')
+-    if src=='NONE':replace('old,name=self.old_gate.update(t,p,n,ex,local)',"old,name=n,'native'")
+-    elif src=='E':replace('self.old_gate.update(t,p,n,ex,local)','self.old_gate.update(t,p,n,ex,n)')
+-    elif src=='L':replace('self.old_gate.update(t,p,n,ex,local)','self.old_gate.update(t,p,n,n,local)')
+-    env=dict(vars(p.m))
+-    if v.startswith('GATE_'):
+-        limit={'GATE_6S':'6.','GATE_14S':'14.','GATE_ADAPT':'float(np.clip(100/max(v[0],.1),6,14))'}[v]
+-        replace('ex=old_external(h,n,cov,hint)','gate='+limit+'\n        ex=old_external(h,n,cov,hint,gate)')
+-        replace("bank=rc.external_packet(tlist,pos,n,rc.integral(v),rc.integral(np.maximum(0,v+local_v4['speed_bias'])),v[0])",
+-                "bank=packet_gate(tlist,pos,n,rc.integral(v),rc.integral(np.maximum(0,v+local_v4['speed_bias'])),v[0],gate)")
+-        old=inspect.getsource(p.m.old_external).replace('n,cov,hint):','n,cov,hint,gate):').replace(']>10:',']>gate:')
+-        packet=inspect.getsource(p.panel.published_packet).replace('external_packet(times,positions,native,progress,biased_progress,speed):','packet_gate(times,positions,native,progress,biased_progress,speed,gate):').replace('>10+TOL','>gate+TOL')
+-        tmp=dict(vars(p.rc));exec(packet,tmp);env['packet_gate']=tmp['packet_gate'];exec(old,env)
+-    exec(code,env)
+-    class Variant(p.ReceiptTrack):
+-        def paid(self,*args,**kwargs):
+-            self.result=env['paid'](self,*args,**kwargs)
+-            return self.result
+-    return Variant
++from functools import lru_cache
++def track_type(r):
++ return track(r.get('arm',r['method']))
++@lru_cache(None)
++def track(arm):
++ code=textwrap.dedent(inspect.getsource(p.m.Track.paid))
++ def replace(a,b):
++  nonlocal code
++  assert code.count(a)==1,a
++  code=code.replace(a,b)
++ env=dict(vars(p.m))
++ gate='float(np.clip(100/max(v[0],.1),6,14))' if arm=='GA' else '14.'
++ cg=gate if arm in ('G14','GC','GA') else '10.'
++ hg=gate if arm in ('G14','GH','GA') else '10.'
++ hint='None' if arm in ('HINT0','PE') else 'hint'
++ original=inspect.getsource(p.m.old_external)
++ old=original.replace('n,cov,hint):','n,cov,hint,gate):').replace(']>10:',']>gate:')
++ assert old!=original and ']>gate:' in old
++ exec(old,env)
++ replace('ex=old_external(h,n,cov,hint)',f'self.cg={cg};self.hg={hg}\n        ex='+('n' if arm=='PL' else f'old_external(h,n,cov,{hint},self.cg)'))
++ if arm=='PE':replace('self.old_gate.update(t,p,n,ex,local)','self.old_gate.update(t,p,n,ex,n)')
++ replace("bank=rc.external_packet(tlist,pos,n,rc.integral(v),rc.integral(np.maximum(0,v+local_v4['speed_bias'])),v[0])",
++  """self.bias=local_v4['speed_bias']
++    self.loc_ids=list(weights)
++    progress=rc.integral(v)
++    biased=rc.integral(np.maximum(0,v+self.bias))
++    bank=rc.external_packet(tlist,pos,n,progress,biased,v[0])""" if hg=='10.' else
++  """self.bias=local_v4['speed_bias']
++    self.loc_ids=list(weights)
++    bank=packet_gate(tlist,pos,n,rc.integral(v),rc.integral(np.maximum(0,v+self.bias)),v[0],self.hg)""")
++ if hg!='10.':
++  packet=inspect.getsource(p.panel.published_packet).replace('external_packet(times,positions,native,progress,biased_progress,speed):','packet_gate(times,positions,native,progress,biased_progress,speed,gate):').replace('>10+TOL','>gate+TOL')
++  assert '>gate+TOL' in packet
++  tmp=dict(vars(p.rc));exec(packet,tmp);env['packet_gate']=tmp['packet_gate']
++ exec(code,env)
++ class Variant(p.ReceiptTrack):
++  def paid(self,*args,**kwargs):
++   self.result=env['paid'](self,*args,**kwargs)
++   return self.result
++ return Variant
+--- /root/rivermind-data/run02/prev/outputs/WCL_AB_validation_run01/stress.py	2026-12-13 08:26:55.063035152 +0000
++++ code/stress.py	2026-12-13 08:38:00.154429029 +0000
+@@ -3,7 +3,7 @@
+ from functools import lru_cache
+ from scipy.spatial import cKDTree
+ from engine import angles
+-def family(w,seed,u):
++def old_family(w,seed,u):
+     rng=engine.rng_for('vtc_dec02_paired_v1',seed,u+1,w.cfg['seeds']['data_root'])
+     pars=w.cfg['data']['route_parameters']
+     for k in ['initial_azimuth_deg','initial_horizontal_range_m','initial_altitude_m','ellipse_semiaxes_m']:
+@@ -32,7 +32,7 @@
+         w.positions[:,1:]=w.positions[:,:1]+np.cumsum((v[:,1:]+v[:,:-1])*w.dt/2,axis=1)
+         w.velocities=v
+     elif shift!='NONE':raise ValueError(shift)
+-@lru_cache(8)
++@lru_cache(14)
+ def diagnostic_bank(mode,fam):
+     t=np.arange(9001)*.02
+     traces=[]
+@@ -41,9 +41,13 @@
+     for j in range(96):
+         rng=np.random.default_rng([20261211,71,j])
+         typ=(fam+1+(j%2 if mode=='FAMILY_HOLD' else 0))%3
++        if mode=='SAME96':typ=fam
++        elif mode=='BALANCED96':typ=j%3
++        elif mode not in ('FAMILY_HOLD','WRONG_FAMILY','FORK_OK96','FORK_BAD96'):raise ValueError(mode)
++        if mode in ('FAMILY_HOLD','WRONG_FAMILY'):assert typ!=fam
+         phase=t*2*np.pi/rng.uniform(40,75)+rng.uniform(0,2*np.pi)
+         a,b=rng.uniform(35,75,2)
+-        if mode=='COHERENT_WRONG':xyz=fork_path(t,-1)[0]*(1+rng.normal(0,.015))
++        if mode in ('FORK_OK96','FORK_BAD96'):xyz=fork_path(t,1 if mode=='FORK_OK96' else -1)[0]*(1+rng.normal(0,.015))
+         elif typ==0:xyz=np.c_[a*np.cos(phase),b*np.sin(phase),4*np.sin(2*phase)]
+         elif typ==1:xyz=np.c_[a*np.sin(phase),b*np.sin(2*phase)/2,5*np.sin(phase)]
+         else:
+@@ -69,3 +73,29 @@
+     xyz=w.truth(u,t)[0];shadow=np.interp(t,w.times,w.shadows[u])
+     snr=radio.snr(xyz,angles(pred),(32,32),shadow)
+     return bool(snr>=radio.threshold[0])
++from functools import lru_cache
++import inspect,textwrap
++def physical_hash(w):
++ h=hashlib.sha256()
++ for k in ('positions','velocities','noise','shadows','times'):h.update(np.ascontiguousarray(getattr(w,k)).tobytes())
++ return h.hexdigest()
++@lru_cache(4)
++def families(scene,seed):
++ w=world_for(scene,seed)
++ src=textwrap.dedent(inspect.getsource(engine.World._generate))
++ point="kind=shape or r.choice(['ellipse','figure8','scan'])"
++ assert src.count(point)==1
++ ids=[];env=dict(engine.World._generate.__globals__,record=ids.append)
++ exec(src.replace(point,point+";record(['ellipse','figure8','scan'].index(kind))"),env)
++ original=engine.World._generate
++ engine.World._generate=env['_generate']
++ try:
++  # Invoke the original generator in memory, including its independent shadow/noise streams.
++  import tempfile
++  with tempfile.TemporaryDirectory(dir=D) as td:
++   fn=FunctionType(world_for.__code__,dict(world_for.__globals__,__file__=td+'/engine.py'))
++   tagged=fn(scene,seed)
++ finally:engine.World._generate=original
++ before,after=physical_hash(w),physical_hash(tagged)
++ assert len(ids)==16 and before==after
++ return dict(labels=ids,old=[old_family(w,seed,u) for u in range(16)],random=[g==engine.GROUPS[5] for g in w.groups],before=before,after=after)

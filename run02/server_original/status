@@ -1,0 +1,11 @@
+#!/bin/bash
+source /root/rivermind-data/run02/env
+cd "$ROOT"
+date -u
+if test -e stage;then cat stage;fi;tail -2 prefix.log;tail -2 correction.log
+df -h /root "$ROOT" /dev/shm |awk '{print $(NF),$2,$4,$5}'
+for x in prep history monitor selected main;do if test -s "$x.pid";then ps -p $(cat "$x.pid") -o pid,etime,pcpu,rss,cmd --no-headers|cut -c1-130;fi;done
+for x in restore release selected history main;do if test -f "$x.log";then echo "$x"; tail -2 "$x.log" |cut -c1-180;fi;done
+if test -e "$OUT/historic/comparison.json";then "$PY" -c 'import json,os;print("verified",json.load(open(os.environ["OUT"]+"/historic/comparison.json"))["matched"],"/64")';fi
+tail -1 "$OUT/resources.jsonl"|cut -c1-230
+if test -f "$OUT/status.json";then cat "$OUT/status.json";fi

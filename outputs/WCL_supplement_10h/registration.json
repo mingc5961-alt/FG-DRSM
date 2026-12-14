@@ -1,0 +1,23 @@
+{
+ "utc": "2026-12-13T14:43:57.621167+00:00",
+ "files": {
+  "/root/rivermind-data/run02/outputs/WCL_supplement_10h/SUPPLEMENT.md": "3fcb0c868ab9912afd3baf2060fa1e2361d7fdb119c1fcd8b2982799271ae928",
+  "/root/rivermind-data/run02/outputs/WCL_supplement_10h/matrix.csv": "897d161e9d9679c5744d09f7d10dd20ca77d17a925359af2f9b9e78ffa803601",
+  "/root/rivermind-data/run02/outputs/WCL_supplement_10h/plan_extra.py": "7efe17b8b5ba2335e3dfde7f0a018b786466a4cc07e0bf93cf6aea6b36f753e9",
+  "/root/rivermind-data/run02/outputs/WCL_supplement_10h/register.py": "e117e3ef0b9bb102641fdba759ed79b197049a132fbf4c1126bdb1e4629ef166",
+  "/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/final_lock.json": "38f04e3a93e7671862476dd16151d6736890b9d58fdb4e56b38ca65c1aed5143",
+  "/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/worlds_TEST.json": "d19bb42074eb90d70076c51ca57aae97af4c4a435710f1b2deeaf1b5a5bff094",
+  "/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/eligibility.csv": "8dc01908e0c7af83340106c13f491481768a6f1416229b03e077aee477619a1b",
+  "/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/choices.json": "eae295cdc317f83947f5070913d37531ca4ecb49df30973f833f9a0b8c535e34",
+  "/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/latency.csv": "a7f976a9007ef618810c49e666a0cffdf4a379c12f6102de3c8004cb45442719",
+  "/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/locked_plan/design.json": "f5d970b490476497ea80ccf5a27f4aa13b30d11ed287a4c1db03fb15e79606f2",
+  "/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/locked_plan/matrix.csv": "efd24094f524517eedebbdc524881fcc7b26bbd051e9e13b083b9ed03b2d7c0d"
+ },
+ "classification": "added_exploratory_before_primary_unblinding",
+ "keys": 66048,
+ "reused": 3456,
+ "new": 62592,
+ "draws": 10000,
+ "seed": 20261213,
+ "workers": 16
+}

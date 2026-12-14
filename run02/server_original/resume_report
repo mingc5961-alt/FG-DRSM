@@ -1,0 +1,13 @@
+#!/bin/bash
+set -euo pipefail
+source /root/rivermind-data/run02/env
+cd "$ROOT"
+exec 8>main.lock
+flock 8
+echo $$ >main.pid
+cd "$OUT"
+"$PY" -B finalize_verified.py
+echo ARCHIVE > "$ROOT/stage"
+bash "$ROOT/archive"
+echo COMPLETE > "$ROOT/stage"
+date -u

@@ -1,3 +1,11 @@
+# WCL run02 v2 跨服务器交接
+
+**[从这里恢复并启动新实验](run02/README.md)** · [综合分析报告](delivery/WCL_run02_report.md) · [任务与验收记录](delivery/WCL_run02_progress.txt) · [完整数据 Release](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-ab-validation-run02-v2-20261214)
+
+本版本保留 192 对主验证种子，归档 113,156 项实算及 3,456 项复用记录。新服务器从上方恢复入口开始。下文保留 run01 和 v6 的历史说明。
+
+---
+
 > [WCL A/B 验证实验、结果清单与复现说明](outputs/WCL_AB_validation_run01/README.md) · [数据 Release](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-ab-validation-20261212)
 
 # FG-DRSM · WCL v6 服务器交接包

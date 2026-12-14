@@ -1,0 +1,32 @@
+/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/old/correct.py:12: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  old=pd.read_csv(A/'tune.csv.gz',dtype={'target':str},float_precision='round_trip')
+/root/rivermind-data/run02/outputs/WCL_AB_validation_run02_v2/old/correct.py:23: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  check=pd.read_csv(A/'calcheck.csv.gz',dtype={'target':str},float_precision='round_trip')
+archive hashes OK, conditional additions 0
+{
+  "profile": "light9",
+  "evaluation": {
+    "cells": 550,
+    "tasks": 30468,
+    "proxy_cpu_h": 48.531
+  },
+  "fixed_development": {
+    "cells": 228,
+    "tasks": 14592,
+    "proxy_cpu_h": 22.627
+  },
+  "edf_pool": {
+    "cells": 684,
+    "tasks": 43776,
+    "proxy_cpu_h": 67.3
+  },
+  "required_keys": 45060,
+  "minimum_keys": 49924,
+  "maximum_keys": 88836,
+  "development_score_ceiling": 97280,
+  "benchmark_calls": 550152
+}
+Design only. No experiments executed.
+trained 0
+trained L
+trained E

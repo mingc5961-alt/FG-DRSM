@@ -1,0 +1,4 @@
+export ROOT=/root/rivermind-data/run02
+export PLAN=$ROOT/WCL_run02_v2 OUT=$ROOT/outputs/WCL_AB_validation_run02_v2 FG_ROOT=$ROOT/v6 A=$ROOT/prev/outputs/WCL_AB_validation_run01 PY=$ROOT/venv/bin/python
+export AMOVFLY_LOCAL_DIR="$FG_ROOT/datasets/multilap_audit"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1

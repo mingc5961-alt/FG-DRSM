@@ -1,0 +1,11 @@
+#!/bin/bash
+set -eu
+source /root/rivermind-data/run02/env
+cd "$ROOT"
+if ! test -s progress.pid || ! kill -0 "$(cat progress.pid)" 2>/dev/null;then
+ mkdir -p /mnt/data
+ setsid -f bash -c 'echo $$ >progress.pid; exec "$PY" -Bu progress.py' </dev/null >>progress.log 2>&1
+fi
+setsid -f bash "$ROOT/supervise" </dev/null >>main.log 2>&1
+sleep 1
+./status

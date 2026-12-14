@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+source /root/rivermind-data/run02/env
+cd "$ROOT/outputs/WCL_supplement_10h"
+setsid -f bash supervisor </dev/null >>supplement.log 2>&1

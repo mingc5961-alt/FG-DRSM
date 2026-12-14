@@ -1,0 +1,56 @@
+2026-12-14T00:44:19.970708+00:00 planned 104
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/root/rivermind-data/run02/delivery/replay_audit.py", line 23, in compute
+    assert all(all(x.get(k)==y.get(k) for k in ['t','uid','d','L','branch','center','dw','pair']) for x,y in zip(e,old))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/rivermind-data/run02/delivery/replay_audit.py", line 53, in <module>
+    for i,x in enumerate(pool.map(compute,ks),1):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+AssertionError
+2026-12-14T00:45:21.200354+00:00 planned 104
+2026-12-14T00:45:36.437326+00:00 8
+2026-12-14T00:45:43.173636+00:00 16
+2026-12-14T00:45:44.680997+00:00 24
+2026-12-14T00:45:54.103283+00:00 32
+2026-12-14T00:45:56.388305+00:00 40
+2026-12-14T00:46:05.290874+00:00 48
+2026-12-14T00:46:08.232172+00:00 56
+2026-12-14T00:46:16.628634+00:00 64
+2026-12-14T00:46:19.537005+00:00 72
+2026-12-14T00:46:27.796248+00:00 80
+2026-12-14T00:46:30.766959+00:00 88
+2026-12-14T00:46:39.324783+00:00 96
+2026-12-14T00:46:42.321786+00:00 104
+            eligible    multi      low  miss_all  miss_multi  low_and_miss
+bank                                                                      
+FORK_BAD96   38544.0  37008.0  37008.0      33.0        33.0          33.0
+FORK_OK96    38544.0  37008.0  37008.0       0.0         0.0           0.0
+2026-12-14T00:46:42.468955+00:00 audit complete

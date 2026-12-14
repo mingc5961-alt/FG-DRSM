@@ -1,0 +1,54 @@
+#!/bin/bash
+set -euo pipefail
+source /root/rivermind-data/run02/env
+cd "$ROOT"
+exec 8>main.lock
+flock -n 8 || exit 1
+echo $$ > main.pid
+date -u
+cd "$OUT/code"
+stage(){
+ echo "$(date -u) $1"
+ echo "$1" > "$ROOT/stage"
+}
+retry(){
+ for sec in 10 30 90 300 600;do
+  if "$@"; then return 0;fi
+  echo "$(date -u) failed $* retry in $sec"
+  sleep "$sec"
+ done
+ "$@"
+}
+stage PREFIX_AND_MODELS
+while ! test -s "$OUT/old_raw/E.json";do
+ if ! kill -0 "$(cat "$ROOT/prefix.pid")" 2>/dev/null && ! grep -q 'all old prefixes OK' "$ROOT/prefix.log"; then
+  (cd "$OUT/old"; flock -n prefix.lock "$PY" -Bu prefixes.py) >>"$ROOT/prefix.log" 2>&1 || true
+ fi
+ if ! kill -0 "$(cat "$ROOT/correction.pid")" 2>/dev/null && grep -q 'all old prefixes OK' "$ROOT/prefix.log";then
+  (cd "$OUT/old"; flock -n correction.lock "$PY" -Bu correct.py) >>"$ROOT/correction.log" 2>&1 || true
+ fi
+ sleep 20
+done
+test -e "$OUT/historic/verified"
+test -s "$OUT/run01_shards.json"
+test ! -s "$OUT/seed_review.csv"
+stage FIT
+if [ ! -e "$OUT/timing_lock.json" ];then retry "$PY" -Bu fit.py;fi
+stage SMOKE
+if [ ! -e "$OUT/timing_lock.json" ];then retry "$PY" -Bu smoke.py;fi
+stage DATA
+until [ "$(find "$ROOT/run01_data/world_cache" -type f -name '*.npz'|wc -l)" -ge 422 ];do
+ if ! kill -0 "$(cat "$ROOT/selected.pid")" 2>/dev/null;then
+  "$PY" -Bu "$ROOT/selected.py" >>"$ROOT/selected.log" 2>&1 || true
+ fi
+ sleep 15
+done
+stage BENCHMARK
+retry "$PY" -Bu benchmark.py
+stage RUN
+retry "$PY" -Bu pipeline.py
+stage ACCEPT
+retry "$PY" -Bu "$OUT/finalize_verified.py" --validate
+stage ARCHIVE
+retry bash "$ROOT/archive"
+stage COMPLETE

@@ -1,0 +1,41 @@
+#!/bin/bash
+set -euo pipefail
+source /root/rivermind-data/run02/env
+cd "$OUT"
+test -s REPORT.md
+test -s accepted.json
+mkdir -p reproduce
+cp "$ROOT"/{start,supervise,status,archive,env,selected.py,receipt_audit.py,monitor.py,extra_live.py,progress.py,verify_selected.py,history.sh,correction.sh} reproduce/
+cp "$ROOT"/*.log reproduce/
+cp "$ROOT"/refs reproduce/
+cp -a "$PLAN" reproduce/
+cp "$ROOT"/START_RUN02.txt reproduce/
+: >reproduce/changes.patch
+for i in code/*.py old/*.py;do
+ base="$A/${i##*/}"
+ if test -f "$base";then diff -u "$base" "$i" >>reproduce/changes.patch || test $? = 1;fi
+done
+cat > reproduce/README.md <<'MD'
+# 本机复核
+保留两个指定提交和同一路径下的 Release 解压结果。先核验 SHA256SUMS，状态和续跑按以下命令执行。
+
+```bash
+source /root/rivermind-data/run02/env
+cd "$OUT"
+sha256sum -c SHA256SUMS
+"$ROOT/status"
+"$ROOT/start"
+```
+
+复算时先在隔离副本保留原始报告。主检验和探索性统计命令如下。
+
+```bash
+"$PY" -B "$PLAN/claims.py" "$OUT/locked_plan" evaluation.csv eligibility.csv --out inference_recheck
+"$PY" -B "$PLAN/tree_effects.py" "$OUT/locked_plan" evaluation.csv eligibility.csv tree_recheck.csv
+```
+
+逐任务分片位于 shards/冻结哈希/配置。JSON 保存签名、世界、计时、评分和校验，zst 解压后为事件数组，npz 为抽样时隙。原数据的发布清单在两个 Git 根及 run01 目录中。摘要包不包含完整数据。
+MD
+find . -type f ! -path './code/world_cache/*.npz' ! -name '*.lock' ! -name SHA256SUMS ! -name resources.jsonl ! -name 'summary.tar.gz*' -print0|sort -z|xargs -0 sha256sum > SHA256SUMS
+tar -czf summary.tar.gz REPORT.md accepted.json cells.csv budget.png schedule.csv sources.csv exploratory.csv by_day.csv leave_day.csv tree_effects.csv inference eligibility.csv check_groups.csv power.csv latency.csv final_lock.json environment.txt corrected_points.json old_raw/changes.csv historic/comparison.json reproduce/README.md
+sha256sum summary.tar.gz >summary.tar.gz.sha256

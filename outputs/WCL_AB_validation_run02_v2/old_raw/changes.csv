@@ -1,0 +1,10 @@
+key,old,new,changed,qualified,independent_check
+CQR:1.5:DEFAULT:DEFAULT,0.7,0.7,False,True,True
+CQR:1:DEFAULT:DEFAULT,0.7,0.7,False,True,True
+CQR:2:DEFAULT:DEFAULT,0.8,0.8,False,True,True
+CQR:5:DEFAULT:DEFAULT,0.9,0.9,False,True,True
+CQR:1.5:R16:433,0.25,0.25,False,True,False
+CQR:1.5:R16:849,0.7,0.7,False,True,False
+CQR:1.5:M8:433,0.4,0.4,False,True,False
+CQR:1.5:M8:849,0.7,0.7,False,True,False
+DQ:1.5:DEFAULT:DEFAULT,0.7,0.7,False,True,True
