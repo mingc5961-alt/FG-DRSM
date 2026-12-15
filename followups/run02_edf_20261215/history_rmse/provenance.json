@@ -1,0 +1,48 @@
+{
+  "versions": {
+    "37dba1cbbb35cbb4f9afb28f60a6cd65dbd66c6d": "c50c64d7313e58387ac69c6855148920e0f1eaa5",
+    "7442228dea195529ba0b2984bee2bf831d4e8eca": "c50c64d7313e58387ac69c6855148920e0f1eaa5",
+    "ff5b008b57d71e64a7dc3bbb12767b09c749d8ca": "c50c64d7313e58387ac69c6855148920e0f1eaa5"
+  },
+  "table": "outputs/WCL_v6_Full_Matrix_Expansion_20261209/tables_csv/center.csv",
+  "sha256": "dcfaf361438e53a7536b7b9e25a0038c7f577abf6c7ddd29d836946d50b9aaee",
+  "supplement_test": {
+    "chrono_gru_edf_v1": {
+      "rows": {
+        "C6": 384,
+        "C4": 384
+      },
+      "event_keys": [
+        "L",
+        "center",
+        "d",
+        "delay",
+        "input_sha",
+        "pair",
+        "queue",
+        "random",
+        "raw",
+        "t",
+        "uid"
+      ]
+    },
+    "chronos_c7_edf_v1": {
+      "rows": {
+        "C7": 384
+      },
+      "event_keys": [
+        "L",
+        "center",
+        "d",
+        "delay",
+        "input_sha",
+        "pair",
+        "queue",
+        "random",
+        "raw",
+        "t",
+        "uid"
+      ]
+    }
+  }
+}

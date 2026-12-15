@@ -1,0 +1,90 @@
+{
+  "cpu_binding": [
+    21
+  ],
+  "end": "2026-12-14T08:02:04.894111+00:00",
+  "loads": [
+    {
+      "21": 1.0,
+      "65": 0.0037705359547535178
+    },
+    {
+      "21": 1.0,
+      "65": 0.0026347790839076346
+    },
+    {
+      "21": 1.0,
+      "65": 0.0031118928426464576
+    },
+    {
+      "21": 1.0,
+      "65": 0.0040246847330291935
+    },
+    {
+      "21": 1.0,
+      "65": 0.0037556166588424977
+    },
+    {
+      "21": 1.0,
+      "65": 0.0032866054061305716
+    }
+  ],
+  "lock": "c0abf8510abc47736f24907ca03c40d358bdaa3db98fb1280c8b3c983939198d",
+  "pss": 1031444480,
+  "resources": {
+    "anon": 1456619520,
+    "cache": 51899224064,
+    "cap": 75161927680,
+    "current": 55242162176,
+    "free": 10649698304,
+    "inactive": 10896506880,
+    "load": [
+      5.11669921875,
+      5.3076171875,
+      5.17529296875
+    ],
+    "quota": 18.0,
+    "shmem": 8192
+  },
+  "rss_peak_kib": 1017168,
+  "sha": "5d2842eb2be02546964aedaf48b1ac7f4794f228ebd119977ad2d7e36547e017",
+  "start": "2026-12-14T07:47:11.891560+00:00",
+  "threads": {
+    "inter": 1,
+    "intra": 1,
+    "pools": [
+      {
+        "architecture": "Haswell",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.31.dev"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "user_api": "openmp",
+        "version": null
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "user_api": "openmp",
+        "version": null
+      },
+      {
+        "architecture": "Haswell",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.31.188.0"
+      }
+    ]
+  }
+}

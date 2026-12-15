@@ -1,3 +1,11 @@
+# run02 新增实验 · Chronos-2、GRU 与 EDF 闭环
+
+[实验设置与复核方法](followups/run02_edf_20261215/README.md) · [八种方法结果表](followups/run02_edf_20261215/C7/results/test_summary.csv) · [下载设置、结果与逐任务记录](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-run02-chronos-gru-edf-20261215)
+
+本分支新增冻结 Chronos-2、GRU 和 LoRA 微调 Chronos-2 的独立 EDF 对照，共 2,944 个正式任务。下方保留原 run02 交接说明。
+
+---
+
 # WCL run02 v2 跨服务器交接
 
 **[从这里恢复并启动新实验](run02/README.md)** · [综合分析报告](delivery/WCL_run02_report.md) · [任务与验收记录](delivery/WCL_run02_progress.txt) · [完整数据 Release](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-ab-validation-run02-v2-20261214)

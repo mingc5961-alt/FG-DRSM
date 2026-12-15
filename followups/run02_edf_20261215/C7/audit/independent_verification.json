@@ -1,0 +1,10 @@
+{
+  "actual": 896,
+  "accepted": "7fdbfc8727f0503a146fd84a121f572400a4d78216af4e159c31f884578391a7",
+  "check_cells": 4,
+  "test_groups": 16,
+  "paired_effects": 24,
+  "clock_n": 15282,
+  "verifier": "d9cab8e39f52243ba3ae4572d3899dce59cb85f4bc70f843f4d6e341d8e85ad4",
+  "date": "2026-12-14T20:44:36.065071+00:00"
+}

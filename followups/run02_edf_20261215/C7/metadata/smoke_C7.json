@@ -1,0 +1,163 @@
+{
+  "arm": "C7",
+  "batch_equivalent": false,
+  "checks": [
+    {
+      "centers": false,
+      "effective": true,
+      "events": true,
+      "hold_hash": true,
+      "max_center_abs_m": 8.392333984375e-05,
+      "mbps_diff": -1.4989893770689378e-09,
+      "order": [
+        0,
+        1
+      ],
+      "prefix_hash": true,
+      "same_events": false,
+      "same_failures": true,
+      "same_ledger": false,
+      "same_plan": false,
+      "same_summary": false,
+      "task": "FIT_C7_9623000_R16_EDF",
+      "uid_hash": true
+    },
+    {
+      "centers": false,
+      "effective": true,
+      "events": true,
+      "hold_hash": true,
+      "max_center_abs_m": 6.4849853515625e-05,
+      "mbps_diff": -3.9889187064545695e-08,
+      "order": [
+        0,
+        1
+      ],
+      "prefix_hash": true,
+      "same_events": false,
+      "same_failures": true,
+      "same_ledger": false,
+      "same_plan": false,
+      "same_summary": false,
+      "task": "FIT_C7_9623000_M8_EDF",
+      "uid_hash": true
+    },
+    {
+      "centers": false,
+      "effective": true,
+      "events": true,
+      "hold_hash": true,
+      "max_center_abs_m": 6.4849853515625e-05,
+      "mbps_diff": -3.9889187064545695e-08,
+      "order": [
+        1,
+        0
+      ],
+      "prefix_hash": true,
+      "same_events": false,
+      "same_failures": true,
+      "same_ledger": false,
+      "same_plan": false,
+      "same_summary": false,
+      "task": "FIT_C7_9623000_M8_EDF",
+      "uid_hash": true
+    },
+    {
+      "centers": false,
+      "effective": true,
+      "events": true,
+      "hold_hash": true,
+      "max_center_abs_m": 8.392333984375e-05,
+      "mbps_diff": -1.4989893770689378e-09,
+      "order": [
+        1,
+        0
+      ],
+      "prefix_hash": true,
+      "same_events": false,
+      "same_failures": true,
+      "same_ledger": false,
+      "same_plan": false,
+      "same_summary": false,
+      "task": "FIT_C7_9623000_R16_EDF",
+      "uid_hash": true
+    }
+  ],
+  "jobs": [
+    {
+      "arm": "C7",
+      "factor": 0.8,
+      "mode": "EDF",
+      "panel": "R16",
+      "seconds": 0.21,
+      "seed": 9623000,
+      "split": "FIT",
+      "task_id": "FIT_C7_9623000_R16_EDF",
+      "version": "fit"
+    },
+    {
+      "arm": "C7",
+      "factor": 0.8,
+      "mode": "EDF",
+      "panel": "M8",
+      "seconds": 0.21,
+      "seed": 9623000,
+      "split": "FIT",
+      "task_id": "FIT_C7_9623000_M8_EDF",
+      "version": "fit"
+    }
+  ],
+  "open_equal": true,
+  "pss": 479468544,
+  "seconds": [
+    283.368596632994,
+    283.22495446298853,
+    172.70492283900967,
+    170.54012195498217
+  ],
+  "threads": {
+    "inter": 1,
+    "intra": 1,
+    "pools": [
+      {
+        "architecture": "Haswell",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.31.dev"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "user_api": "openmp",
+        "version": null
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "user_api": "openmp",
+        "version": null
+      },
+      {
+        "architecture": "Haswell",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.31.188.0"
+      }
+    ]
+  },
+  "version": "bad7b5287d925e8e81572b5cd671fb304aa2739bdcb3b581f87ecd14b433e3b8",
+  "worker_pss": [
+    281504768,
+    281434112,
+    298033152,
+    297023488
+  ]
+}

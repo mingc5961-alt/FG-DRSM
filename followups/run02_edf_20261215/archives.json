@@ -1,0 +1,83 @@
+[
+  {
+    "name": "WCL_EDF_C4_CHECK.zip",
+    "experiment": "C6_C4",
+    "arm": "C4",
+    "stage": "CHECK",
+    "jobs": 256,
+    "bytes": 15728239,
+    "sha256": "5f1faaae5ce773bde4932ce5460dc70154027b34c9f0f848875d7c0c694bc2db"
+  },
+  {
+    "name": "WCL_EDF_C4_TEST.zip",
+    "experiment": "C6_C4",
+    "arm": "C4",
+    "stage": "TEST",
+    "jobs": 384,
+    "bytes": 24063211,
+    "sha256": "6cb5c9778f40f1ea6604929aeb5375d85c2270a3274369d42f85dd8cd6568a87"
+  },
+  {
+    "name": "WCL_EDF_C4_TUNE.zip",
+    "experiment": "C6_C4",
+    "arm": "C4",
+    "stage": "TUNE",
+    "jobs": 256,
+    "bytes": 15748793,
+    "sha256": "3411de2f87008aedb1754e33452cc81e94a0274d32be3180b4cf2e16d9bc7f96"
+  },
+  {
+    "name": "WCL_EDF_C6_CHECK.zip",
+    "experiment": "C6_C4",
+    "arm": "C6",
+    "stage": "CHECK",
+    "jobs": 256,
+    "bytes": 15650315,
+    "sha256": "0d17fd996ca04e2e98b999a63a00a163cb455eace4f94119d03a5c14ca4dac83"
+  },
+  {
+    "name": "WCL_EDF_C6_TEST.zip",
+    "experiment": "C6_C4",
+    "arm": "C6",
+    "stage": "TEST",
+    "jobs": 384,
+    "bytes": 23862181,
+    "sha256": "8b989fa12fe8bfb8022a680e53ece2391f9ba3fb7eb54515e6eaeaa6b0b96db5"
+  },
+  {
+    "name": "WCL_EDF_C6_TUNE.zip",
+    "experiment": "C6_C4",
+    "arm": "C6",
+    "stage": "TUNE",
+    "jobs": 512,
+    "bytes": 31594031,
+    "sha256": "d1fdddbe9425ccc06da21613ebe299099dfa1d18ae3e3c146b9e569f28787dad"
+  },
+  {
+    "name": "WCL_EDF_C7_CHECK.zip",
+    "experiment": "C7",
+    "arm": "C7",
+    "stage": "CHECK",
+    "jobs": 256,
+    "bytes": 15753291,
+    "sha256": "022b695e9b2c61896c76043243f23e88048e8493e79e3a1c08b53b1b84c788d7"
+  },
+  {
+    "name": "WCL_EDF_C7_TEST.zip",
+    "experiment": "C7",
+    "arm": "C7",
+    "stage": "TEST",
+    "jobs": 384,
+    "bytes": 24067395,
+    "sha256": "eea4909f484442d3c725a6ec5b1a850fa42220efdd3ee03811d698cecfce7d1b"
+  },
+  {
+    "name": "WCL_EDF_C7_TUNE.zip",
+    "experiment": "C7",
+    "arm": "C7",
+    "stage": "TUNE",
+    "jobs": 256,
+    "bytes": 15767056,
+    "sha256": "86d9700be4b52baf2f01468c27a8d651ea243599014caca3342d4cc55ef27be5"
+  }
+]

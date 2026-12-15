@@ -1,0 +1,38 @@
+{
+  "version": "0d6b87a06b972313041a5238e781135677b322bde30a4ad0cc8bd9607d08acd6",
+  "ready": false,
+  "source_sha256": "6eb158e9b161449af9baaddaee78c90ff1e219908f88981fa0f4c1e3f4a22ce1",
+  "requested": 128,
+  "executed_edf": 256,
+  "pruned_edf": 1024,
+  "choices": {
+    "C4.849.32x32": {
+      "selected": {
+        "request": [],
+        "scale": 0.9,
+        "tune_ok": 1,
+        "worst": 0.007277397260273972,
+        "T": 1.1007191780821919
+      },
+      "coarse": {
+        "request": [],
+        "scale": 0.9,
+        "tune_ok": 1,
+        "worst": 0.007277397260273972,
+        "T": 1.1007191780821919
+      }
+    },
+    "C6.849.32x32": {
+      "selected": {
+        "request": [
+          0.9
+        ]
+      },
+      "coarse": {
+        "request": [
+          0.9
+        ]
+      }
+    }
+  }
+}

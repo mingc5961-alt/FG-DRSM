@@ -1,0 +1,22 @@
+{
+  "version": "1b804a91eff4a8539ed356263734dc909ae486b5840b22ddb4aaad3a6d559c1a",
+  "ready": false,
+  "source_sha256": "383513d422143bb902633e2475f44e882d470cbd01187f74bc236887bb36583a",
+  "requested": 128,
+  "executed_edf": 0,
+  "pruned_edf": 0,
+  "choices": {
+    "C7.849.32x32": {
+      "selected": {
+        "request": [
+          1.0
+        ]
+      },
+      "coarse": {
+        "request": [
+          1.0
+        ]
+      }
+    }
+  }
+}

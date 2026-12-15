@@ -1,0 +1,5 @@
+Synthetic gate one passed, dispatched 256
+Synthetic gate two passed, dispatched 512
+Synthetic gate tie passed, dispatched 512
+Synthetic gate failure passed, dispatched 2304
+Manifest and gate tests passed. No experiment was run.
