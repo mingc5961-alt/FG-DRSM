@@ -1,0 +1,63 @@
+{
+  "B5": {
+    "n_historical_tasks": 900,
+    "event_sha256_match": 900,
+    "flight_result_match": 900,
+    "daily_numeric_max_abs_error": 0.0,
+    "old_absolute_stat_rows": 216,
+    "old_contrast_rows": 180,
+    "max_absolute_stat_error": 0.0,
+    "n_new_jobs_per_model": 398,
+    "opportunities_per_model": 21736,
+    "windows_per_model": 20855,
+    "bootstrap_draws": 10000,
+    "seed": 20261213
+  },
+  "v6": {
+    "n_flight_bank_combinations": 778,
+    "eligible_per_model": 13440,
+    "n_center_regression": 1575,
+    "n_nominal_regression": 875,
+    "n_new_center": 450,
+    "n_new_nominal": 250,
+    "bootstrap_draws": 4000,
+    "seed": 12072026
+  },
+  "software": {
+    "Python": "3.12.13",
+    "neural": "CPU FP32, AVX2, run03 C4-81 / C7-81",
+    "B5": "per observation",
+    "v6": "native v6 batch scoring"
+  },
+  "reference_hashes": {
+    "src-edf/outputs/WCL_AB_validation_run02_v2/report.py": "d8a98429b57cdafa1bae3c4ebe1ae3167b1a9237c70eb0ac85289b724d6fe53b",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/cells.csv": "7a68a022772f6f9191d56ea8e8942bc69ea67aea6df5f8390c1dacd8132c15e8",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/exploratory.csv": "af0cda355631f09a580cd47ce29928e13dabe6a3485c9ef4ca7cd4e55aee172d",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/per_day.csv": "07b086dd54db06265e145e7a5d342369ecc44f4587ca9ecc98c568bbd608067f",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/per_flights.jsonl.gz": "933a3fe00169dc3054adf13b3ef2dd207d48c380882eaf9641b3f40b6a45c32e",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/SHA256SUMS": "a2ef047aed4ba8c30a574e64fd8362d5f1728985fe6be93d180f1db11e73d26b",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/dispatched.json": "301a9455f595e51a957b9d739f69f16340449c2be98d6b07ba96c358c1c9661a",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/code/heads.py": "169d2b204950fce7bbed0ed44d077b72d7923d6da27a2630d71035da5a8b3d71",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/code/simulation.py": "177ae1125da4db8ee1cc6cb1fd4158f2bfa16d50dba3ebbd15faf29a7d065217",
+    "src-edf/outputs/WCL_AB_validation_run02_v2/code/flight.py": "b56803c2fa467696e735f0ac3c2f585bc654877a09b57fc58a35070b51a2976f",
+    "new/study/test_lock.json": "fc237082aa80e31a3174677a64e3cceb7722defb7b7257befee7a2e491f23e98",
+    "new/study/src/scoring.py": "de2e8da831d6918a2fa039bad8c963e296cb808153c4bfce9bff31f542d46043",
+    "new/study/src/analyze.py": "6bdabd990054bcc1dcd22fc5439b4025c46889b35e4f1ffd77318d6b42adde61",
+    "new/study/src/run03_service.py": "bc913f45e29f5fadef2436a994ad8b77bd8f6b39b3f9e318afe012110d35b437",
+    "new/study/src/study_config.py": "d57b79db5d951a2e68478357b88c5a2bcfb64ab4ff392110048564e0eb95ab5f",
+    "restored/v6/outputs/WCL_v6_Full_Matrix_Expansion_20261209/fixed_replay.py": "415c17a763d448ef8eb30d17108c8bde41d8c12d97c5550bbc3287f82275fb45",
+    "restored/v6/outputs/WCL_v6_Full_Matrix_Expansion_20261209/real_link.py": "c5db45c66a36c71b0dbff3c5bd84adf226b4f35701ce4b85b003aa4b60a54400",
+    "restored/v6/outputs/WCL_v6_Full_Matrix_Expansion_20261209/e1_tables.py": "8449e658c2145ac1cef365102beed929cde67225760126a434d23c254a9f4021",
+    "restored/v6/outputs/WCL_v6_Full_Matrix_Expansion_20261209/aggregate_results.py": "b362b39d1fe7a76b4ff0654b1b655c2e3561f6082a391b9fbd06da5df3c05d49",
+    "restored/v6/outputs/WCL_v6_Full_Matrix_Expansion_20261209/deep_replay.py": "0176128cd6434ad2b63bd4687ae8859c9e10b2bcf326761e8758240014311ff9",
+    "restored/v6/outputs/WCL_v6_Full_Matrix_Expansion_20261209/tables_csv/center.csv": "dcfaf361438e53a7536b7b9e25a0038c7f577abf6c7ddd29d836946d50b9aaee",
+    "restored/v6/outputs/WCL_v6_Full_Matrix_Expansion_20261209/tables_csv/open_nominal.csv": "6404cd34ea8a05fa2b2e18cccfbcb75b501d611ce98a45078798939b5b654a1e",
+    "restored/outputs/WCL_AB_validation_run02_v2/final_lock.json": "38f04e3a93e7671862476dd16151d6736890b9d58fdb4e56b38ca65c1aed5143",
+    "new/study/models/C4-81/inner.json": "78997abe90b3bfcb78c0e196411b830030a6d5f84b7d14f7d28787b2e9b4115f",
+    "new/study/models/C4-81/training.json": "56a860280ad5369b30794696a293ab65768c78a5e69c1a5c26ad237cba8e021b",
+    "new/study/models/C4-81/model.safetensors": "8cb753cc56be9c3743d48f2fefe43b340aec4bd76002bdca5542b436f2e6d699",
+    "new/study/models/C7-81/inner.json": "5e2ded5607a70da508ae821846168f62436df536057f7e9ae17160eefe8d1288",
+    "new/study/models/C7-81/training.json": "3806c4aa067e01190d829c48150880479a5a16fd6daf5225ac585c3d78e2ce3a",
+    "new/study/models/C7-81/model.safetensors": "8ada6c0971dd1583b6750d418667b6c85700ff26bc84f224eb020d4fd4cc88e3"
+  }
+}

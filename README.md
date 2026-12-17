@@ -1,3 +1,11 @@
+# WCL 实飞轨迹回放 · AMOVFLY 与 IDF_DS
+
+[实飞结果与统计口径](followups/flight_d81_20261217/README.md) · [八方法结果表](followups/flight_d81_20261217/flight_d81/results/summary_8.csv) · [下载 Excel、逐窗数据与复跑代码](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-flight-d81-20261217)
+
+本分支将冻结的 GRU-81 和 Chronos-81 接入 run02 B5 与 v6 实飞评测。两套协议分别提供合并表与仅新增行的 CSV。B5 的 900 个旧任务全部复现，F 的原始数值保持不变。
+
+---
+
 # WCL run03 · FG-DSRM、GRU 与 Chronos-2 LoRA
 
 [实验说明与六组结果](followups/run03_d81_20261217/README.md) · [中文报告](followups/run03_d81_20261217/study/REPORT.md) · [下载数据与权重](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-run03-d81-20261217)
