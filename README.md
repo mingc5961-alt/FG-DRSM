@@ -1,3 +1,11 @@
+# WCL run03 · FG-DSRM、GRU 与 Chronos-2 LoRA
+
+[实验说明与六组结果](followups/run03_d81_20261217/README.md) · [中文报告](followups/run03_d81_20261217/study/REPORT.md) · [下载数据与权重](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-run03-d81-20261217)
+
+在 run02 的 192 对世界上完成 2,304 场评测，比较固定观测下的波束指向、有效保持与 EDF 闭环净交付。两个神经模型各使用同一外库的 1,327,104 个训练窗口。F 的 768 场基准逐场核对一致。
+
+---
+
 # run02 新增实验 · Chronos-2、GRU 与 EDF 闭环
 
 [实验设置与复核方法](followups/run02_edf_20261215/README.md) · [八种方法结果表](followups/run02_edf_20261215/C7/results/test_summary.csv) · [下载设置、结果与逐任务记录](https://github.com/mingc5961-alt/FG-DRSM/releases/tag/wcl-run02-chronos-gru-edf-20261215)

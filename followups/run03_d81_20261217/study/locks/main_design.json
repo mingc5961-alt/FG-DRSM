@@ -1,0 +1,34 @@
+{
+  "approved_arms": "prior D81 primary opponents",
+  "arms": [
+    "F",
+    "C4-81",
+    "C7-81"
+  ],
+  "bootstrap_reps": 10000,
+  "clocks": [
+    "NA",
+    "HIST"
+  ],
+  "design": "primary same-bank comparison",
+  "fit_probe": "staging/parallel11.json",
+  "paired_seed": 20261213,
+  "pairs": 192,
+  "panels": [
+    "R16",
+    "M8"
+  ],
+  "planned": [
+    "OPEN center RMSE angle beam hit at 1,2,3,5,7,10s",
+    "OPEN mean L,d,T,U,O,R",
+    "EDF HIST G,Gmin,capacity,R,service"
+  ],
+  "primary_s": 3,
+  "request": "同外库训练的主模型对照",
+  "start": 9624000,
+  "test_count": 2304,
+  "test_gate": "first 48 integrity only",
+  "tune_check": "original protocol for two new weights",
+  "utc": "2026-12-17T05:45:10.273586+00:00",
+  "workers": 11
+}

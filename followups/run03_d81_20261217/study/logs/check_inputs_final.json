@@ -1,0 +1,13 @@
+{
+  "index": {
+    "TUNE": 128,
+    "CHECK": 128,
+    "TEST": 384,
+    "FIT": 64,
+    "timing": 6
+  },
+  "historical_rows": 3072,
+  "files_checked": 704,
+  "bank_checked": true,
+  "fresh_EDF": "6/6 matched"
+}

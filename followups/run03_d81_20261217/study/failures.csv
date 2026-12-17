@@ -1,0 +1,12 @@
+section,reason,source,arm,panel,target_pct,left,right,left_T,right_T,estimate_s,lo95,hi95,valid_pct,status
+restore,"Native CPU center mismatch at update 1, passed with AVX2",cpu_discrepancy.json,,,,,,,,,,,,
+restore,"Optional C7 event ZIP 404, archived event_sha matched",anchor_audit.csv,,,,,,,,,,,,
+preflight,Dependency and interface retries,EXPERIMENT_TRACKER.md,,,,,,,,,,,,
+scope,"Old training queue intentionally ended after C4-81, before TEST",logs/transition.log,,,,,,,,,,,,
+postflight,GPU original disabled-base check differed. Equal after freezing both. CPU exact. No retraining. Allocator peak missing.,logs/adapter-cpu.json,C7-81,,,,,,,,,,,
+curve,outside support,,,R16,1.5,C4-81,single,,,,,,0.0,outside support
+curve,outside support,,,R16,1.5,F,C4-81,1.8596828360680062,,,,,0.0,outside support
+curve,outside support,,,R16,1.5,C4-81,C7-81,,1.3422294332607627,,,,0.0,outside support
+curve,outside support,,,R16,2.0,C4-81,single,,,,,,0.0,outside support
+curve,outside support,,,R16,2.0,F,C4-81,1.9815991946037381,,,,,0.0,outside support
+curve,outside support,,,R16,2.0,C4-81,C7-81,,1.4390537595018977,,,,0.0,outside support
