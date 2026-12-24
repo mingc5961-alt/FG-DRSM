@@ -1,0 +1,11 @@
+{
+ "version":"OPEN-deadline-1", "arms":["F","CQR","SE","SL","K"],
+ "mode":"OPEN", "panels":["R16","M8"], "targets_pct":[1.5,1.0],
+ "primary_target_pct":1.5, "tune_fraction":0.8,
+ "objective":"maximize mean across panels of sum(min(d,L))/sum(N), then minimize worst OPEN risk and then alpha",
+ "eligibility":"Both OPEN panels. CHECK then TEST. Non-degenerate risk, observed and one-sided 95% basic bootstrap upper limit <= target. No retuning.",
+ "report":["T_s","R_pct","sum(T)/sum(L)","D_s","L_s","O_s","U_s","zero_pct"],
+ "contrasts":"F minus each other arm paired by seed. Pointwise 95% basic bootstrap intervals, descriptive only.",
+ "analysis":"Secondary analysis of previously used worlds. No EDF, traffic, neural inference or throughput-based selection.",
+ "upstream":"design.json", "simulation": "fixed 16-user RR, 180 s, 32x32, 20 ms grid, 10 s horizon, zero processing latency"
+}
