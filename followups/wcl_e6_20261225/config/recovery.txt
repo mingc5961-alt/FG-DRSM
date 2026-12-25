@@ -1,0 +1,3 @@
+2026-12-25 Fixed aggregation loaded a same-name legacy stats.py after run02 inserted a search path. No estimates were used. Added an explicit import of the unchanged and hash-verified code/stats.py to code/launch.py. Resume from validated outputs. Original runner in logs/runner-pre-import-fix.txt. See logs/fixed.log.
+00b3599c04cfaef4d84a05d9e7578bbe788cdf135ff3dfcd586415669e87a5c9  code/launch.py
+b4f594fde4a3829ff4c4c04524beeb0872cb76c6ece3668cc36dfe210fcb8bd3  RUN_COMMANDS.sh

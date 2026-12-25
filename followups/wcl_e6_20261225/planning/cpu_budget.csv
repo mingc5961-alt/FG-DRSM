@@ -1,0 +1,5 @@
+scenario,workers,tune_edf,check_edf,test_edf,total_edf,shared_open,sec_per_edf,sec_per_shared_open,overhead_factor,other_hours,worker_hours,elapsed_h
+fast,20,4608,3072,10752,18432,1024,6.5,20,1.15,0.35,38.97,2.59
+base,16,6144,3840,13440,23424,1024,7.5,25,1.2,0.5,55.91,4.69
+heavy,16,9216,4608,16128,29952,1024,9,35,1.25,0.75,84.84,7.38
+full_grid_no_reuse,12,31360,5376,16128,52864,1024,9,35,1.25,0.75,142.12,15.55

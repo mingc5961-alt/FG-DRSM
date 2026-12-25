@@ -1,0 +1,100 @@
+{
+  "scope": "Historical and development records for sizing only",
+  "git": "18a97bbb63c9f51afade80d9530170d6b544af1f",
+  "cal": {
+    "rows": 1920,
+    "distinct": 1440,
+    "mismatches": 1451,
+    "max_feature_diff": 8.847367283237872e-12
+  },
+  "resources": {
+    "snapshot_bytes": 13525470,
+    "path_mib": 4.896881103515625,
+    "slots": [
+      8,
+      21,
+      3,
+      4,
+      21,
+      3
+    ],
+    "pilot_rss_mib": 3795.953125,
+    "cpu": "2400000 100000",
+    "affinity": 256,
+    "memory_cap": 51539607552,
+    "disk_free": 52578054144
+  },
+  "pilot": [
+    {
+      "mode": "OPEN",
+      "cells": 4,
+      "windows": 3212,
+      "median_s": 5.895185807021335,
+      "max_s": 8.877704123035073,
+      "original_median_s": 5.695605736575089,
+      "groups": [
+        605,
+        436,
+        2036,
+        135
+      ]
+    },
+    {
+      "mode": "EDF",
+      "cells": 4,
+      "windows": 3212,
+      "median_s": 6.050103566609323,
+      "max_s": 6.205186516046524,
+      "original_median_s": 5.842561847879551,
+      "groups": [
+        634,
+        448,
+        2047,
+        83
+      ]
+    }
+  ],
+  "open_3": 13440,
+  "E5_F_rows": {
+    "TUNE_OPEN": 4480,
+    "TUNE_EDF": 4480,
+    "CHECK_OPEN": 768,
+    "CHECK_EDF": 768
+  },
+  "E5_F_files": 1536,
+  "E5_index_sha": "ede2dada7cb76904927757fcf718344b2412a4563b7a45166ead8d5a3f984ce0",
+  "E5_F_past_choices": [
+    [
+      0.5,
+      0.7
+    ],
+    [
+      1.0,
+      0.75
+    ],
+    [
+      1.5,
+      0.8
+    ],
+    [
+      2.0,
+      0.85
+    ],
+    [
+      3.0,
+      0.95
+    ],
+    [
+      5.0,
+      1.05
+    ]
+  ],
+  "recal_edf": {
+    "('SEL', 0.8)": 128,
+    "('F', 0.85)": 128,
+    "('NOE', 0.85)": 128,
+    "('NOE', 0.8)": 128,
+    "('SEL', 0.75)": 128
+  },
+  "flight_windows": 20855
+}

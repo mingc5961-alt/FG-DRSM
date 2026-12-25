@@ -1,0 +1,7 @@
+# E6 CPU reproduction
+
+The archived tables and tests can be inspected without the historical repository. For full replay, use the original server paths in planning/inputs.csv and the read-only run02 Python environment. No credentials, trained weights, raw bank or real flight files are included. Check SHA256SUMS inside each extracted bundle. Keep the two bundles separate.
+
+In an isolated replica at /data/E6_reuse_cpu create directories with `mkdir -p logs cache/{tmp,mpl,world_cache,dev} archive planning/{tmp,cache} results tables figures`. Use `bash start.sh` to start or resume the foreground controller as a detached job. Use `bash status.sh` for progress. All stages inherit one file lock. Never remove a running lock. Historical world paths are verified against the signed design. Compare tables and decisions, not tar timestamps.
+
+The controller reconstructs the donor pool from the isolated FIT inputs. For an independent replay in a clean replica retain the signed inputs, planning, code and scripts. Move the replica's generated config, design lock files and cache to a separate verification directory before re-running to regenerate and compare the design. Never alter the original run. Per-window NPZ files contain raw deadlines, common lifetimes, source weights, indices, mismatch codes, groups and center hashes. Use allow_pickle=False. Machine counts and methods are specified in design.lock.json. The EL/L/E/0 results in historical_only.csv are prior evidence only. No independently trained SEL tree was found.

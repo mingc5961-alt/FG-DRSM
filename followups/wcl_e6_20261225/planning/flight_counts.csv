@@ -1,0 +1,5 @@
+panel,bank,interval_s,days,flights,windows,zero_d
+AMOV,PAST_OTHER_UAV,3.4,17,181,9050,12
+AMOV,PAST_OTHER_UAV,6.7,17,181,4706,12
+IDF,SIM_BANK,3.4,8,18,4706,10
+IDF,SIM_BANK,6.7,8,18,2393,10

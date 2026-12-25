@@ -1,0 +1,24 @@
+{
+  "OPEN": {
+    "F": 6.09874652849976,
+    "plain": 5.773510643513873,
+    "SEL": 1.2708699605427682,
+    "NOE": 1.2866866884287447,
+    "Q": 2.605965767521411
+  },
+  "EDF": {
+    "F": 6.164064689422958,
+    "plain": 5.799476618063636
+  },
+  "diagnostics": {
+    "donor_positive_slots": 24672,
+    "local_positive_slots": 8975,
+    "no_route": 128,
+    "q_fallback_with_route": 49,
+    "q_wq_raw_differ": 733,
+    "quantile_diff_without_fallback": 684,
+    "route": 3084,
+    "wq_eq_min": 2291
+  },
+  "peak_mib": 3790.88671875
+}
